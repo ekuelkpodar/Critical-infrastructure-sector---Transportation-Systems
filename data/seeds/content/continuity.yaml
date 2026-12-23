@@ -1,0 +1,254 @@
+table: guidance_topics
+items:
+- slug: continuity-basics
+  name: Continuity planning basics
+  category: Planning
+  module: continuity
+  summary: Decide what must keep going, for how long, and with what.
+  details:
+    principles:
+    - Start with the service, not the computer
+    - Set a time limit for each outage
+    - Write down who decides
+    checklist:
+    - Name the five services that customers would miss first
+    - Give each one a manual fallback
+    - Print the plan
+    training_points:
+    - Ask staff what they would do in the first ten minutes
+  sources:
+  - nist-sp-800-34
+  - ready-continuity
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: dispatch-continuity
+  name: Keeping dispatch going
+  category: Service continuity
+  module: continuity
+  summary: How to keep loads moving when the dispatch system is down.
+  details:
+    principles:
+    - Safety checks never get skipped
+    - One list is the master list
+    - Phone calls get written down
+    checklist:
+    - Print open loads twice a day
+    - Agree a call-in time with drivers
+    - Number every paper form
+    training_points:
+    - Run one hour on paper every six months
+  sources:
+  - nist-sp-800-34
+  - ready-continuity
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: records-recovery
+  name: Recovering paper and digital records
+  category: Recovery
+  module: continuity
+  summary: How to turn a pile of forms back into a correct ledger.
+  details:
+    principles:
+    - Enter each form once
+    - Keep the original
+    - Explain every gap in the numbers
+    checklist:
+    - Sort oldest first
+    - Check for duplicates by ID
+    - Send mismatches to an independent reviewer
+    training_points:
+    - Practice with ten sample forms that include one duplicate
+  sources:
+  - nist-sp-800-184
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: customer-communication
+  name: Telling customers what is happening
+  category: Communication
+  module: continuity
+  summary: How to give clear, honest and accessible updates.
+  details:
+    principles:
+    - Say what is known and what is not
+    - Promise the next update, not the fix
+    - Use one page as the source
+    checklist:
+    - Prepare three templates
+    - Check them with a screen reader
+    - Say how you will never ask for payment
+    training_points:
+    - Rewrite a technical notice in plain words
+  sources:
+  - ready-continuity
+  - ic3-toll
+  - ada-title-ii
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: passenger-information-outage
+  name: Passenger information during an outage
+  category: Communication
+  module: continuity
+  summary: How riders find their way when screens or apps fail.
+  details:
+    principles:
+    - Paper and voice still work
+    - Accessible options come first
+    - Staff need the same information as riders
+    checklist:
+    - Keep printed timetables
+    - Give staff a one-page script
+    - List accessible alternatives
+    training_points:
+    - Walk through a station without a phone
+  sources:
+  - gtfs
+  - access-board-vehicles
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: fare-suspension
+  name: When to stop collecting fares
+  category: Service continuity
+  module: continuity
+  summary: How to decide on free travel during a system failure.
+  details:
+    principles:
+    - Decide the authority before the event
+    - Keep people moving safely
+    - Record the hours and the lost revenue
+    checklist:
+    - Name who can approve it
+    - Prepare the notice
+    - Agree a fallback count of boardings
+    training_points:
+    - Discuss the 2016 Muni decision
+  sources:
+  - sfmta-2016
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: payroll-continuity
+  name: Paying people on time
+  category: Service continuity
+  module: continuity
+  summary: How to pay staff and drivers when payroll records are unavailable.
+  details:
+    principles:
+    - People come first
+    - Pay a clear interim amount and correct it later
+    checklist:
+    - Keep the last approved pay file offline
+    - Agree the interim rule with staff representatives
+    training_points:
+    - Estimate one pay run without the system
+  sources:
+  - nist-sp-800-34
+  - ready-continuity
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: supplier-fallback
+  name: When a supplier fails
+  category: Suppliers
+  module: continuity
+  summary: How to work through a cloud, payment or network supplier outage.
+  details:
+    principles:
+    - Know who depends on whom
+    - Export data before you need it
+    checklist:
+    - List a fallback for each critical supplier
+    - Keep the support number offline
+    training_points:
+    - Ask one supplier how it would tell you
+  sources:
+  - nist-sp-800-161
+  - cisa-july-2024
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: exercise-design
+  name: Designing a tabletop exercise
+  category: Exercises
+  module: continuity
+  summary: How to run a useful two-hour discussion.
+  details:
+    principles:
+    - Pick one objective
+    - Use a made-up event
+    - Look for gaps, not blame
+    checklist:
+    - Write three updates to reveal in turn
+    - Choose a note taker
+    - Agree actions before people leave
+    training_points:
+    - Let the newest person speak first
+  sources:
+  - nist-sp-800-84
+  - cisa-tabletop
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: peak-season
+  name: Preparing for busy seasons
+  category: Planning
+  module: continuity
+  summary: How to get ready for holidays, harvest and events.
+  details:
+    principles:
+    - An outage in a busy week hurts more
+    - Freeze risky changes early
+    checklist:
+    - Move restore tests to before the peak
+    - Review staffing for manual work
+    training_points:
+    - Ask what went wrong last year
+  sources:
+  - ready-continuity
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: after-action-review
+  name: Learning after an event
+  category: Improvement
+  module: continuity
+  summary: How to turn an event into changes.
+  details:
+    principles:
+    - Facts first, opinions second
+    - Every action has an owner and a date
+    checklist:
+    - Hold the review within two weeks
+    - Publish a short summary to staff
+    training_points:
+    - Compare what the plan said with what people did
+  sources:
+  - nist-sp-800-61
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: mutual-aid
+  name: Help from partners
+  category: Planning
+  module: continuity
+  summary: How to agree help between organizations before it is needed.
+  details:
+    principles:
+    - Put it in writing
+    - Protect customer data when you share work
+    checklist:
+    - List what you could offer
+    - List what you would ask for
+    - Check insurance and licensing
+    training_points:
+    - Call a partner and test the contact list
+  sources:
+  - nist-sp-800-34
+  - ready-continuity
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'

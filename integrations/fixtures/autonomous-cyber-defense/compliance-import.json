@@ -1,0 +1,726 @@
+{
+ "framework": "Applied Insight transportation readiness controls",
+ "framework_version": "2026-12-23",
+ "data_label": "imported",
+ "note": "Educational control descriptions arranged by NIST CSF 2.0 function. Not a published standard and not a statement that anyone complies. Rules are listed for reading; check whether they apply to you.",
+ "controls": [
+  {
+   "control_ref": "accessible-notices",
+   "title": "Accessible notices",
+   "description": "Outage notices work for people with low vision or hearing, and for readers of other languages.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Customer service lead"
+  },
+  {
+   "control_ref": "backlog-plan",
+   "title": "Plan to clear the backlog",
+   "description": "After an outage, extra time or staff clear the queue, oldest first.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Operations manager"
+  },
+  {
+   "control_ref": "backup-alerts",
+   "title": "Alerts when a backup fails",
+   "description": "A missed or unusually small backup triggers a check.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "IT lead"
+  },
+  {
+   "control_ref": "central-logging",
+   "title": "Collect logs in one place",
+   "description": "Sign-ins and changes to important records are logged away from the system itself.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "IT lead"
+  },
+  {
+   "control_ref": "component-list",
+   "title": "Ask for a software component list",
+   "description": "Suppliers can say which components are in their product.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Purchasing lead"
+  },
+  {
+   "control_ref": "contact-list-offline",
+   "title": "Contact list on paper",
+   "description": "Key phone numbers are available without a computer.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Continuity lead"
+  },
+  {
+   "control_ref": "cyber-responsibility",
+   "title": "Named cyber lead",
+   "description": "One person is accountable for protecting records and services.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Senior manager"
+  },
+  {
+   "control_ref": "daily-totals",
+   "title": "Daily check of totals",
+   "description": "Orders, deliveries and invoices are compared each day.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Billing lead"
+  },
+  {
+   "control_ref": "data-inventory",
+   "title": "List of data and where it lives",
+   "description": "The organization knows what personal and business data it holds, and why.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Data owner"
+  },
+  {
+   "control_ref": "data-minimization",
+   "title": "Keep less data",
+   "description": "Personal data is deleted when it is no longer needed.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Data owner"
+  },
+  {
+   "control_ref": "duplicate-check",
+   "title": "Check for duplicate records",
+   "description": "The same delivery message received twice is counted once.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Billing lead"
+  },
+  {
+   "control_ref": "easy-reporting",
+   "title": "An easy way to report concerns",
+   "description": "Staff and customers know where to send a suspicious message.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Customer service lead"
+  },
+  {
+   "control_ref": "encryption",
+   "title": "Encrypt records in transit and at rest",
+   "description": "Laptops, phones, backups and connections are encrypted.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "IT lead"
+  },
+  {
+   "control_ref": "evidence-preservation",
+   "title": "Keep the evidence",
+   "description": "Affected systems and logs are kept for investigators.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Incident lead"
+  },
+  {
+   "control_ref": "exercise-program",
+   "title": "Regular exercises",
+   "description": "The plan is tested with a made-up event, and the results are written down.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Continuity lead"
+  },
+  {
+   "control_ref": "handoff-record",
+   "title": "Record each handoff",
+   "description": "Every handoff between carriers has a time, a count and two names.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Dispatch manager"
+  },
+  {
+   "control_ref": "impact-analysis",
+   "title": "Decide what must come back first",
+   "description": "Services are ranked by how quickly an outage causes harm.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Operations manager"
+  },
+  {
+   "control_ref": "incident-plan",
+   "title": "Written incident plan",
+   "description": "The first hour is written down: who decides, who calls and who records.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Continuity lead"
+  },
+  {
+   "control_ref": "least-privilege",
+   "title": "Access that fits the job",
+   "description": "People can open only what their role needs.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Data owner"
+  },
+  {
+   "control_ref": "leaver-process",
+   "title": "Remove access when people leave",
+   "description": "Accounts are closed on the last working day.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "HR lead"
+  },
+  {
+   "control_ref": "legal-duties",
+   "title": "Legal duties are known",
+   "description": "The organization knows which reporting and record rules apply to it.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Compliance lead"
+  },
+  {
+   "control_ref": "lessons-log",
+   "title": "Log of lessons learned",
+   "description": "Every incident and exercise leads to written changes.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Continuity lead"
+  },
+  {
+   "control_ref": "manual-intake-procedure",
+   "title": "Manual intake procedure",
+   "description": "When systems are down, staff record each receipt on a numbered form.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Operations manager"
+  },
+  {
+   "control_ref": "message-templates",
+   "title": "Prepared customer messages",
+   "description": "Plain messages for an outage, a delay and a correction are ready to use.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Customer service lead"
+  },
+  {
+   "control_ref": "multi-factor-sign-in",
+   "title": "Multi-factor sign-in",
+   "description": "Signing in needs more than a password, starting with e-mail, remote access and finance.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "IT lead"
+  },
+  {
+   "control_ref": "offline-backups",
+   "title": "Backups kept offline",
+   "description": "At least one copy of essential records cannot be reached from the main network.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "IT lead"
+  },
+  {
+   "control_ref": "paper-reconciliation",
+   "title": "Match paper to system records",
+   "description": "Every numbered form is entered once, checked and closed.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Billing lead"
+  },
+  {
+   "control_ref": "partner-check",
+   "title": "Check the identity of new partners",
+   "description": "New carriers, brokers and customers are checked against official records.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Dispatch manager"
+  },
+  {
+   "control_ref": "payment-change-callback",
+   "title": "Call back before changing payment details",
+   "description": "Any change to bank details is confirmed on a known phone number.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Finance manager"
+  },
+  {
+   "control_ref": "performance-review",
+   "title": "Regular review by leaders",
+   "description": "Leaders see open actions, test results and incidents.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Senior manager"
+  },
+  {
+   "control_ref": "policy-set",
+   "title": "Short, current policies",
+   "description": "Staff have short written rules for access, data, devices and incidents.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Operations manager"
+  },
+  {
+   "control_ref": "recovery-order",
+   "title": "Agreed order of recovery",
+   "description": "Staff know which service returns first and who confirms it.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Operations manager"
+  },
+  {
+   "control_ref": "recovery-test-records",
+   "title": "Test restoring records",
+   "description": "A sample of real record types is restored and checked.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "IT lead"
+  },
+  {
+   "control_ref": "recovery-updates",
+   "title": "Say when service is back",
+   "description": "Customers are told what works, what is delayed and how to correct an error.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Customer service lead"
+  },
+  {
+   "control_ref": "reporting-contacts",
+   "title": "Know whom to tell",
+   "description": "Contacts for law enforcement, regulators, insurers and partners are listed.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Compliance lead"
+  },
+  {
+   "control_ref": "risk-register",
+   "title": "Written list of risks",
+   "description": "The main risks to records, service and customers are written down and reviewed.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Senior manager"
+  },
+  {
+   "control_ref": "role-training",
+   "title": "Training for key roles",
+   "description": "Dispatch, billing and customer staff practice their part in an outage.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Operations manager"
+  },
+  {
+   "control_ref": "segregation-of-duties",
+   "title": "Separate duties for money and records",
+   "description": "The person who creates an invoice does not approve a change to it.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Finance manager"
+  },
+  {
+   "control_ref": "separate-office-and-operations",
+   "title": "Keep office and operating systems apart",
+   "description": "A problem in the office network should not reach systems that support safe movement.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "IT lead with the operations engineer"
+  },
+  {
+   "control_ref": "service-dependency-map",
+   "title": "Internal map of what depends on what",
+   "description": "Staff know which services stop when a system stops. The map is kept private.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Operations manager"
+  },
+  {
+   "control_ref": "sign-in-alerts",
+   "title": "Alerts for unusual sign-ins",
+   "description": "Someone is told when an account behaves oddly.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "IT lead"
+  },
+  {
+   "control_ref": "small-cell-rule",
+   "title": "Do not publish very small groups",
+   "description": "Public figures are withheld when too few people or firms are behind them.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Data owner"
+  },
+  {
+   "control_ref": "staff-training",
+   "title": "Short, regular training",
+   "description": "Staff practice spotting fake messages and reporting them.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "HR lead"
+  },
+  {
+   "control_ref": "standard-setup",
+   "title": "Standard secure setup",
+   "description": "Computers and phones start from one approved configuration.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "IT lead"
+  },
+  {
+   "control_ref": "stop-automatic-changes",
+   "title": "Pause automatic changes during a dispute",
+   "description": "No system changes a payment while a mismatch is under review.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Finance manager"
+  },
+  {
+   "control_ref": "supplier-register",
+   "title": "List of critical suppliers",
+   "description": "Every supplier that could stop work is listed, with a contact and a fallback.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Purchasing lead"
+  },
+  {
+   "control_ref": "supplier-status-watch",
+   "title": "Watch supplier status",
+   "description": "Someone follows notices from critical suppliers.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "IT lead"
+  },
+  {
+   "control_ref": "supplier-terms",
+   "title": "Security terms in contracts",
+   "description": "Contracts say how fast a supplier must report an incident and how data is returned.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Purchasing lead"
+  },
+  {
+   "control_ref": "system-inventory",
+   "title": "List of systems and owners",
+   "description": "Every system that holds important records is listed with an owner.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "IT lead"
+  },
+  {
+   "control_ref": "unique-accounts",
+   "title": "One account per person",
+   "description": "Nobody shares a sign-in.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "IT lead"
+  },
+  {
+   "control_ref": "update-in-stages",
+   "title": "Install updates in stages",
+   "description": "Updates go to a small group before everyone else.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "IT lead"
+  },
+  {
+   "control_ref": "version-history",
+   "title": "Keep every version of a record",
+   "description": "Corrections add a version. They do not replace the old one.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "Data owner"
+  },
+  {
+   "control_ref": "vulnerability-triage",
+   "title": "Sort software fixes by risk",
+   "description": "Known flaws are checked, and those already being used in attacks are fixed first.",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "owner": "IT lead"
+  }
+ ],
+ "obligations": [
+  {
+   "obligation_ref": "ada-vehicles",
+   "obligation_version": "2026-12-23",
+   "title": "Accessibility specifications for vehicles (49 CFR Part 38)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-49",
+   "scope": "Vehicle buyers and operators.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "air-carrier-operations",
+   "obligation_version": "2026-12-23",
+   "title": "Air carrier operating requirements (14 CFR Part 121)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-14",
+   "scope": "Scheduled airlines.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "air-disability",
+   "obligation_version": "2026-12-23",
+   "title": "Nondiscrimination on the basis of disability in air travel (14 CFR Part 382)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-14",
+   "scope": "Airlines and their contractors.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "airport-certification",
+   "obligation_version": "2026-12-23",
+   "title": "Certification of airports (14 CFR Part 139)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-14",
+   "scope": "Operators of covered airports.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "aviation-sms",
+   "obligation_version": "2026-12-23",
+   "title": "Safety Management Systems (14 CFR Part 5)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.federalregister.gov/",
+   "scope": "Airlines and other certificate holders named in the rule.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "bills-of-lading",
+   "obligation_version": "2026-12-23",
+   "title": "Receipts and bills (49 CFR Part 373)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-49",
+   "scope": "For-hire motor carriers.",
+   "requires": [
+    "handoff-record"
+   ]
+  },
+  {
+   "obligation_ref": "cargo-securement-rule",
+   "obligation_version": "2026-12-23",
+   "title": "Safe operation and cargo securement (49 CFR Part 392)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-49",
+   "scope": "Commercial motor carriers and drivers.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "cisa-cpg",
+   "obligation_version": "2026-12-23",
+   "title": "Cross-Sector Cybersecurity Performance Goals",
+   "kind": "voluntary_framework",
+   "jurisdiction": "United States",
+   "source_url": "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals",
+   "scope": "Any organization that needs a starting point.",
+   "requires": [
+    "multi-factor-sign-in",
+    "system-inventory"
+   ]
+  },
+  {
+   "obligation_ref": "contingency-planning-guide",
+   "obligation_version": "2026-12-23",
+   "title": "Contingency Planning Guide (NIST SP 800-34)",
+   "kind": "voluntary_framework",
+   "jurisdiction": "United States",
+   "source_url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+   "scope": "Continuity and IT staff.",
+   "requires": [
+    "impact-analysis",
+    "recovery-test-records"
+   ]
+  },
+  {
+   "obligation_ref": "eld-rule",
+   "obligation_version": "2026-12-23",
+   "title": "Electronic logging devices",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.federalregister.gov/",
+   "scope": "Carriers whose drivers must keep records of duty status.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "hazmat-rules",
+   "obligation_version": "2026-12-23",
+   "title": "Hazardous materials rules (49 CFR Parts 171 and 172)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-49",
+   "scope": "Anyone who offers or carries hazardous materials.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "hours-of-service",
+   "obligation_version": "2026-12-23",
+   "title": "Hours of service of drivers (49 CFR Part 395)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-49",
+   "scope": "Carriers and drivers in interstate commerce. Exceptions exist.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "mailability-and-mail-standards",
+   "obligation_version": "2026-12-23",
+   "title": "Domestic Mail Manual",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://pe.usps.com/text/dmm300/dmm300_landing.htm",
+   "scope": "Anyone who sends mail.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "maritime-cyber-rule",
+   "obligation_version": "2026-12-23",
+   "title": "Cybersecurity in the Marine Transportation System",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.federalregister.gov/",
+   "scope": "Owners and operators of covered vessels and facilities.",
+   "requires": [
+    "incident-plan",
+    "cyber-responsibility"
+   ]
+  },
+  {
+   "obligation_ref": "maritime-security",
+   "obligation_version": "2026-12-23",
+   "title": "Maritime security: general (33 CFR Part 101)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-33",
+   "scope": "Covered vessels and facilities.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "nist-csf-2",
+   "obligation_version": "2026-12-23",
+   "title": "NIST Cybersecurity Framework 2.0",
+   "kind": "voluntary_framework",
+   "jurisdiction": "United States",
+   "source_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "scope": "Any organization. It is voluntary unless a contract or rule requires it.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "ntd-reporting",
+   "obligation_version": "2026-12-23",
+   "title": "National Transit Database (49 CFR Part 630)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-49",
+   "scope": "Transit agencies that receive the listed funds.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "ocean-service-contracts",
+   "obligation_version": "2026-12-23",
+   "title": "Service contracts (46 CFR Part 530)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-46",
+   "scope": "Ocean carriers and their contract customers.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "pipeline-safety-gas",
+   "obligation_version": "2026-12-23",
+   "title": "Gas pipeline safety (49 CFR Part 192)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-49",
+   "scope": "Gas pipeline operators.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "pipeline-safety-liquids",
+   "obligation_version": "2026-12-23",
+   "title": "Hazardous liquid pipeline safety (49 CFR Part 195)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-49",
+   "scope": "Hazardous liquid pipeline operators.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "positive-train-control-rule",
+   "obligation_version": "2026-12-23",
+   "title": "Signal and train control systems (49 CFR Part 236)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-49",
+   "scope": "Railroads.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "postal-service-performance",
+   "obligation_version": "2026-12-23",
+   "title": "Service performance measurement (39 CFR Part 3055)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-39",
+   "scope": "The U.S. Postal Service.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "preservation-of-records",
+   "obligation_version": "2026-12-23",
+   "title": "Preservation of records (49 CFR Part 379)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-49",
+   "scope": "Motor carriers and brokers.",
+   "requires": [
+    "version-history",
+    "offline-backups"
+   ]
+  },
+  {
+   "obligation_ref": "property-brokers",
+   "obligation_version": "2026-12-23",
+   "title": "Brokers of property (49 CFR Part 371)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-49",
+   "scope": "Anyone who arranges truck freight for payment.",
+   "requires": [
+    "partner-check"
+   ]
+  },
+  {
+   "obligation_ref": "ptasp",
+   "obligation_version": "2026-12-23",
+   "title": "Public Transportation Agency Safety Plans (49 CFR Part 673)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.federalregister.gov/",
+   "scope": "Transit agencies that receive certain federal funds.",
+   "requires": [
+    "easy-reporting"
+   ]
+  },
+  {
+   "obligation_ref": "state-safety-oversight",
+   "obligation_version": "2026-12-23",
+   "title": "State Safety Oversight (49 CFR Part 674)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.federalregister.gov/",
+   "scope": "States with rail transit and the agencies they oversee.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "track-safety",
+   "obligation_version": "2026-12-23",
+   "title": "Track safety standards (49 CFR Part 213)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-49",
+   "scope": "Track owners.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "transit-ada",
+   "obligation_version": "2026-12-23",
+   "title": "Transportation services for people with disabilities (49 CFR Part 37)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.ecfr.gov/current/title-49",
+   "scope": "Transit agencies and private operators that serve the public.",
+   "requires": [
+    "accessible-notices"
+   ]
+  },
+  {
+   "obligation_ref": "transit-roadway-worker",
+   "obligation_version": "2026-12-23",
+   "title": "Rail Transit Roadway Worker Protection (49 CFR Part 671)",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.federalregister.gov/",
+   "scope": "Rail transit agencies and state oversight agencies.",
+   "requires": []
+  },
+  {
+   "obligation_ref": "tsa-pipeline-directives",
+   "obligation_version": "2026-12-23",
+   "title": "Pipeline cybersecurity directives",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.tsa.gov/sd-and-ea",
+   "scope": "Operators that TSA has notified.",
+   "requires": [
+    "reporting-contacts"
+   ]
+  },
+  {
+   "obligation_ref": "tsa-rail-directives",
+   "obligation_version": "2026-12-23",
+   "title": "Rail and transit cybersecurity directives",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.tsa.gov/sd-and-ea",
+   "scope": "Railroads and transit agencies named by TSA.",
+   "requires": [
+    "reporting-contacts",
+    "cyber-responsibility"
+   ]
+  },
+  {
+   "obligation_ref": "vgm",
+   "obligation_version": "2026-12-23",
+   "title": "Verified gross mass for packed containers",
+   "kind": "binding_law",
+   "jurisdiction": "United States",
+   "source_url": "https://www.imo.org/en/ourwork/safety/pages/verification-of-the-gross-mass.aspx",
+   "scope": "Shippers of export containers. Each country enforces it through its own law.",
+   "requires": []
+  }
+ ]
+}

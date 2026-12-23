@@ -1,0 +1,876 @@
+table: regulatory_documents
+items:
+- slug: hours-of-service
+  name: Hours of service of drivers (49 CFR Part 395)
+  category: Highway
+  summary: Limits how long most commercial truck and bus drivers may drive and work. For property-carrying drivers it includes an 11-hour driving limit within a 14-hour
+    window, after 10 hours off duty.
+  issuing_authority: Federal Motor Carrier Safety Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-49/part-395
+  versions: []
+  details:
+    who_should_check: Carriers and drivers in interstate commerce. Exceptions exist.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-49
+  related:
+  - RELATED_TO mode:highway-motor-carrier
+  last_verified: '2026-12-23'
+- slug: eld-rule
+  name: Electronic logging devices
+  category: Highway
+  summary: Requires many drivers to record duty time on an electronic device.
+  issuing_authority: Federal Motor Carrier Safety Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: '2015-12-16'
+  revision_date: null
+  effective_date: '2016-02-16'
+  legal_status: Binding
+  official_url: https://www.federalregister.gov/documents/2015/12/16/2015-31336/electronic-logging-devices-and-hours-of-service-supporting-documents
+  versions:
+  - label: Final rule, 80 FR 78292
+    date: '2015-12-16'
+    change_summary: Set the device requirement and the rules on supporting documents.
+  - label: Proposed change, 90 FR 22953
+    date: '2025-05-30'
+    change_summary: Would drop the requirement to carry the device manual in the vehicle. This entry was a proposal when it was checked.
+  details:
+    who_should_check: Carriers whose drivers must keep records of duty status.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - federal-register
+  - ecfr-49
+  related:
+  - RELATED_TO mode:highway-motor-carrier
+  last_verified: '2026-12-23'
+- slug: property-brokers
+  name: Brokers of property (49 CFR Part 371)
+  category: Highway
+  summary: Sets duties for freight brokers. It covers transaction records, which are kept for three years and which each party to a transaction may review.
+  issuing_authority: Federal Motor Carrier Safety Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-49/part-371
+  versions: []
+  details:
+    who_should_check: Anyone who arranges truck freight for payment.
+    relevant_controls:
+    - partner-check
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-49
+  - usc-49-13102
+  related:
+  - RELATED_TO mode:highway-motor-carrier
+  - RELATED_TO control:partner-check
+  last_verified: '2026-12-23'
+- slug: bills-of-lading
+  name: Receipts and bills (49 CFR Part 373)
+  category: Highway
+  summary: Lists what a motor carrier's bill of lading must show, such as the parties, packages, description and weight.
+  issuing_authority: Federal Motor Carrier Safety Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-49/part-373
+  versions: []
+  details:
+    who_should_check: For-hire motor carriers.
+    relevant_controls:
+    - handoff-record
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-49
+  related:
+  - RELATED_TO mode:highway-motor-carrier
+  - RELATED_TO control:handoff-record
+  last_verified: '2026-12-23'
+- slug: preservation-of-records
+  name: Preservation of records (49 CFR Part 379)
+  category: Highway
+  summary: Sets how long motor carriers and brokers keep records, and requires protection against loss and unauthorized changes.
+  issuing_authority: Federal Motor Carrier Safety Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-49/part-379
+  versions: []
+  details:
+    who_should_check: Motor carriers and brokers.
+    relevant_controls:
+    - version-history
+    - offline-backups
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-49
+  related:
+  - RELATED_TO mode:highway-motor-carrier
+  - RELATED_TO control:version-history
+  - RELATED_TO control:offline-backups
+  last_verified: '2026-12-23'
+- slug: cargo-securement-rule
+  name: Safe operation and cargo securement (49 CFR Part 392)
+  category: Highway
+  summary: Covers safe driving. It includes the duty to make sure cargo is properly spread and secured.
+  issuing_authority: Federal Motor Carrier Safety Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-49/part-392
+  versions: []
+  details:
+    who_should_check: Commercial motor carriers and drivers.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-49
+  related:
+  - RELATED_TO mode:highway-motor-carrier
+  last_verified: '2026-12-23'
+- slug: hazmat-rules
+  name: Hazardous materials rules (49 CFR Parts 171 and 172)
+  category: Several modes
+  summary: Sets descriptions, papers, marks, labels and training for hazardous materials in transport.
+  issuing_authority: Pipeline and Hazardous Materials Safety Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-49/part-172
+  versions: []
+  details:
+    who_should_check: Anyone who offers or carries hazardous materials.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-49
+  related:
+  - RELATED_TO mode:highway-motor-carrier
+  - RELATED_TO mode:freight-rail
+  - RELATED_TO mode:aviation
+  - RELATED_TO mode:maritime
+  last_verified: '2026-12-23'
+- slug: transit-ada
+  name: Transportation services for people with disabilities (49 CFR Part 37)
+  category: Transit
+  summary: Requires accessible public transportation and complementary paratransit.
+  issuing_authority: U.S. Department of Transportation
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-49/part-37
+  versions: []
+  details:
+    who_should_check: Transit agencies and private operators that serve the public.
+    relevant_controls:
+    - accessible-notices
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-49
+  - ada-title-ii
+  related:
+  - RELATED_TO mode:mass-transit-passenger-rail
+  - RELATED_TO control:accessible-notices
+  last_verified: '2026-12-23'
+- slug: ada-vehicles
+  name: Accessibility specifications for vehicles (49 CFR Part 38)
+  category: Transit
+  summary: Sets minimum accessibility specifications for buses, vans and rail cars.
+  issuing_authority: U.S. Department of Transportation
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-49/part-38
+  versions: []
+  details:
+    who_should_check: Vehicle buyers and operators.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-49
+  - access-board-vehicles
+  related:
+  - RELATED_TO mode:mass-transit-passenger-rail
+  last_verified: '2026-12-23'
+- slug: air-disability
+  name: Nondiscrimination on the basis of disability in air travel (14 CFR Part 382)
+  category: Aviation
+  summary: Sets airline duties to passengers with disabilities.
+  issuing_authority: U.S. Department of Transportation
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-14/part-382
+  versions: []
+  details:
+    who_should_check: Airlines and their contractors.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-14
+  related:
+  - RELATED_TO mode:aviation
+  last_verified: '2026-12-23'
+- slug: ptasp
+  name: Public Transportation Agency Safety Plans (49 CFR Part 673)
+  category: Transit
+  summary: Requires many transit agencies to have a safety plan based on safety management.
+  issuing_authority: Federal Transit Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: '2024-04-11'
+  revision_date: null
+  effective_date: '2024-05-13'
+  legal_status: Binding
+  official_url: https://www.federalregister.gov/documents/2024/04/11/2024-07514/public-transportation-agency-safety-plans
+  versions:
+  - label: Updated final rule, 89 FR 25694
+    date: '2024-04-11'
+    change_summary: Updated the safety plan requirements.
+  details:
+    who_should_check: Transit agencies that receive certain federal funds.
+    relevant_controls:
+    - easy-reporting
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - federal-register
+  - ecfr-49
+  related:
+  - RELATED_TO mode:mass-transit-passenger-rail
+  - RELATED_TO control:easy-reporting
+  last_verified: '2026-12-23'
+- slug: state-safety-oversight
+  name: State Safety Oversight (49 CFR Part 674)
+  category: Transit
+  summary: Sets how states oversee the safety of rail transit systems.
+  issuing_authority: Federal Transit Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: '2024-10-18'
+  revision_date: null
+  effective_date: '2025-01-01'
+  legal_status: Binding
+  official_url: https://www.federalregister.gov/documents/2024/10/18/2024-23866/state-safety-oversight
+  versions:
+  - label: Final rule, 89 FR 83956
+    date: '2024-10-18'
+    change_summary: Revised the oversight program rules.
+  details:
+    who_should_check: States with rail transit and the agencies they oversee.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - federal-register
+  - ecfr-49
+  related:
+  - RELATED_TO mode:mass-transit-passenger-rail
+  last_verified: '2026-12-23'
+- slug: transit-roadway-worker
+  name: Rail Transit Roadway Worker Protection (49 CFR Part 671)
+  category: Transit
+  summary: Sets minimum protections for people who work on or near rail transit track.
+  issuing_authority: Federal Transit Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: '2024-10-31'
+  revision_date: null
+  effective_date: '2024-12-02'
+  legal_status: Binding
+  official_url: https://www.federalregister.gov/documents/2024/10/31/2024-25042/rail-transit-roadway-worker-protection
+  versions: []
+  details:
+    who_should_check: Rail transit agencies and state oversight agencies.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - federal-register
+  - ecfr-49
+  related:
+  - RELATED_TO mode:mass-transit-passenger-rail
+  last_verified: '2026-12-23'
+- slug: ntd-reporting
+  name: National Transit Database (49 CFR Part 630)
+  category: Transit
+  summary: Requires recipients of certain federal funds to report service, finance and safety data.
+  issuing_authority: Federal Transit Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-49/part-630
+  versions: []
+  details:
+    who_should_check: Transit agencies that receive the listed funds.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-49
+  - fta-ntd-annual
+  related:
+  - RELATED_TO mode:mass-transit-passenger-rail
+  last_verified: '2026-12-23'
+- slug: aviation-sms
+  name: Safety Management Systems (14 CFR Part 5)
+  category: Aviation
+  summary: Requires certain aviation organizations to run a safety management system.
+  issuing_authority: Federal Aviation Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: '2024-04-26'
+  revision_date: null
+  effective_date: '2024-05-28'
+  legal_status: Binding
+  official_url: https://www.federalregister.gov/documents/2024/04/26/2024-08669/safety-management-systems
+  versions:
+  - label: Final rule, 89 FR 33068
+    date: '2024-04-26'
+    change_summary: Updated and expanded the requirement.
+  details:
+    who_should_check: Airlines and other certificate holders named in the rule.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - federal-register
+  - ecfr-14
+  related:
+  - RELATED_TO mode:aviation
+  last_verified: '2026-12-23'
+- slug: air-carrier-operations
+  name: Air carrier operating requirements (14 CFR Part 121)
+  category: Aviation
+  summary: Sets operating rules for scheduled airlines, covering crew, maintenance and records.
+  issuing_authority: Federal Aviation Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-14/part-121
+  versions: []
+  details:
+    who_should_check: Scheduled airlines.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-14
+  related:
+  - RELATED_TO mode:aviation
+  last_verified: '2026-12-23'
+- slug: airport-certification
+  name: Certification of airports (14 CFR Part 139)
+  category: Aviation
+  summary: Sets safety requirements for airports that serve certain airline flights.
+  issuing_authority: Federal Aviation Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-14/part-139
+  versions: []
+  details:
+    who_should_check: Operators of covered airports.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-14
+  related:
+  - RELATED_TO mode:aviation
+  last_verified: '2026-12-23'
+- slug: maritime-cyber-rule
+  name: Cybersecurity in the Marine Transportation System
+  category: Maritime
+  summary: Sets minimum cybersecurity requirements for certain U.S. vessels and port facilities.
+  issuing_authority: U.S. Coast Guard
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: '2025-01-17'
+  revision_date: null
+  effective_date: '2025-07-16'
+  legal_status: Binding
+  official_url: https://www.federalregister.gov/documents/2025/01/17/2025-00708/cybersecurity-in-the-marine-transportation-system
+  versions:
+  - label: Proposed rule, 89 FR 13404
+    date: '2024-02-22'
+    change_summary: Proposed the requirements.
+  - label: Final rule, 90 FR 6298
+    date: '2025-01-17'
+    change_summary: Adopted the requirements. They took effect on July 16, 2025, and some duties are phased in.
+  details:
+    who_should_check: Owners and operators of covered vessels and facilities.
+    relevant_controls:
+    - incident-plan
+    - cyber-responsibility
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - federal-register
+  - ecfr-33
+  related:
+  - RELATED_TO mode:maritime
+  - RELATED_TO control:incident-plan
+  - RELATED_TO control:cyber-responsibility
+  last_verified: '2026-12-23'
+- slug: maritime-security
+  name: 'Maritime security: general (33 CFR Part 101)'
+  category: Maritime
+  summary: Sets the general framework for vessel and port facility security.
+  issuing_authority: U.S. Coast Guard
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-33/part-101
+  versions: []
+  details:
+    who_should_check: Covered vessels and facilities.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-33
+  related:
+  - RELATED_TO mode:maritime
+  last_verified: '2026-12-23'
+- slug: ocean-service-contracts
+  name: Service contracts (46 CFR Part 530)
+  category: Maritime
+  summary: Sets filing rules for contracts between ocean carriers and shippers.
+  issuing_authority: Federal Maritime Commission
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-46/part-530
+  versions: []
+  details:
+    who_should_check: Ocean carriers and their contract customers.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-46
+  related:
+  - RELATED_TO mode:maritime
+  last_verified: '2026-12-23'
+- slug: vgm
+  name: Verified gross mass for packed containers
+  category: Maritime
+  summary: The shipper must declare the verified weight of a packed container before it is loaded on a ship.
+  issuing_authority: International Maritime Organization
+  jurisdiction: International
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: '2016-07-01'
+  legal_status: Binding
+  official_url: https://www.imo.org/en/ourwork/safety/pages/verification-of-the-gross-mass.aspx
+  versions: []
+  details:
+    who_should_check: Shippers of export containers. Each country enforces it through its own law.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - imo-vgm
+  related:
+  - RELATED_TO mode:maritime
+  last_verified: '2026-12-23'
+- slug: pipeline-safety-gas
+  name: Gas pipeline safety (49 CFR Part 192)
+  category: Pipeline
+  summary: Sets minimum federal safety standards for gas pipelines.
+  issuing_authority: Pipeline and Hazardous Materials Safety Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-49/part-192
+  versions: []
+  details:
+    who_should_check: Gas pipeline operators.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-49
+  related:
+  - RELATED_TO mode:pipeline
+  last_verified: '2026-12-23'
+- slug: pipeline-safety-liquids
+  name: Hazardous liquid pipeline safety (49 CFR Part 195)
+  category: Pipeline
+  summary: Sets safety standards for pipelines that carry hazardous liquids and carbon dioxide.
+  issuing_authority: Pipeline and Hazardous Materials Safety Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-49/part-195
+  versions: []
+  details:
+    who_should_check: Hazardous liquid pipeline operators.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-49
+  related:
+  - RELATED_TO mode:pipeline
+  last_verified: '2026-12-23'
+- slug: tsa-pipeline-directives
+  name: Pipeline cybersecurity directives
+  category: Pipeline
+  summary: Requires named pipeline operators to report cyber incidents and carry out security measures.
+  issuing_authority: Transportation Security Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: '2026-05-01'
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.tsa.gov/sd-and-ea
+  versions:
+  - label: Earlier letters in the series
+    date: null
+    change_summary: Superseded. TSA replaces each directive with a new letter when it is renewed.
+  - label: SD Pipeline-2021-01G
+    date: '2026-01-15'
+    change_summary: Listed as current when checked.
+  - label: SD Pipeline-2021-02G
+    date: '2026-05-01'
+    change_summary: Listed as current when checked.
+  details:
+    who_should_check: Operators that TSA has notified.
+    relevant_controls:
+    - reporting-contacts
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - tsa-directives
+  related:
+  - RELATED_TO mode:pipeline
+  - RELATED_TO control:reporting-contacts
+  last_verified: '2026-12-23'
+- slug: tsa-rail-directives
+  name: Rail and transit cybersecurity directives
+  category: Rail and transit
+  summary: Requires certain railroads and transit agencies to report cyber incidents and carry out security measures.
+  issuing_authority: Transportation Security Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: '2026-05-01'
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.tsa.gov/sd-and-ea
+  versions:
+  - label: Earlier letters in the series
+    date: null
+    change_summary: Superseded by the letters below.
+  - label: SD 1580-21-01E and SD 1582-21-01E
+    date: '2026-01-15'
+    change_summary: Listed as current when checked.
+  - label: SD 1580/82-2022-01E
+    date: '2026-05-01'
+    change_summary: Listed as current when checked.
+  details:
+    who_should_check: Railroads and transit agencies named by TSA.
+    relevant_controls:
+    - reporting-contacts
+    - cyber-responsibility
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - tsa-directives
+  related:
+  - RELATED_TO mode:freight-rail
+  - RELATED_TO mode:mass-transit-passenger-rail
+  - RELATED_TO control:reporting-contacts
+  - RELATED_TO control:cyber-responsibility
+  last_verified: '2026-12-23'
+- slug: tsa-surface-cyber-proposal
+  name: Enhancing Surface Cyber Risk Management
+  category: Pipeline, rail and highway
+  summary: Would require some pipeline, rail, transit and bus operators to run a cyber risk management program.
+  issuing_authority: Transportation Security Administration
+  jurisdiction: United States
+  doc_type: proposed_rule
+  publication_date: '2024-11-07'
+  revision_date: null
+  effective_date: null
+  legal_status: Proposed, not in force
+  official_url: https://www.federalregister.gov/documents/2024/11/07/2024-24704/enhancing-surface-cyber-risk-management
+  versions:
+  - label: Proposed rule, 89 FR 88488
+    date: '2024-11-07'
+    change_summary: Published for comment. No final rule was found on December 23, 2026.
+  details:
+    who_should_check: Operators who want to follow what may come. It creates no duty today.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - federal-register
+  related:
+  - RELATED_TO mode:pipeline
+  - RELATED_TO mode:freight-rail
+  - RELATED_TO mode:mass-transit-passenger-rail
+  - RELATED_TO mode:highway-motor-carrier
+  last_verified: '2026-12-23'
+- slug: circia-proposal
+  name: Cyber incident reporting for critical infrastructure
+  category: All modes
+  summary: Would set deadlines for reporting major cyber incidents and ransom payments to CISA.
+  issuing_authority: Cybersecurity and Infrastructure Security Agency
+  jurisdiction: United States
+  doc_type: proposed_rule
+  publication_date: '2024-04-04'
+  revision_date: null
+  effective_date: null
+  legal_status: Proposed, not in force
+  official_url: https://www.federalregister.gov/documents/2024/04/04/2024-06526/cyber-incident-reporting-for-critical-infrastructure-act-circia-reporting-requirements
+  versions:
+  - label: Proposed rule, 89 FR 23644
+    date: '2024-04-04'
+    change_summary: Published for comment. No final rule was found on December 23, 2026.
+  details:
+    who_should_check: Critical infrastructure organizations.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - federal-register
+  related: []
+  last_verified: '2026-12-23'
+- slug: positive-train-control-rule
+  name: Signal and train control systems (49 CFR Part 236)
+  category: Rail
+  summary: Sets rules for signal and train control systems, including positive train control.
+  issuing_authority: Federal Railroad Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-49/part-236
+  versions: []
+  details:
+    who_should_check: Railroads.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-49
+  related:
+  - RELATED_TO mode:freight-rail
+  - RELATED_TO mode:mass-transit-passenger-rail
+  last_verified: '2026-12-23'
+- slug: track-safety
+  name: Track safety standards (49 CFR Part 213)
+  category: Rail
+  summary: Sets minimum safety requirements for railroad track.
+  issuing_authority: Federal Railroad Administration
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-49/part-213
+  versions: []
+  details:
+    who_should_check: Track owners.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-49
+  related:
+  - RELATED_TO mode:freight-rail
+  last_verified: '2026-12-23'
+- slug: mailability-and-mail-standards
+  name: Domestic Mail Manual
+  category: Postal
+  summary: Sets the standards for mailing in the United States. Federal regulations incorporate it by reference (39 CFR Part 111).
+  issuing_authority: U.S. Postal Service
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://pe.usps.com/text/dmm300/dmm300_landing.htm
+  versions: []
+  details:
+    who_should_check: Anyone who sends mail.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - usps-dmm
+  - ecfr-39
+  related:
+  - RELATED_TO mode:postal-shipping
+  last_verified: '2026-12-23'
+- slug: postal-service-performance
+  name: Service performance measurement (39 CFR Part 3055)
+  category: Postal
+  summary: Requires the Postal Service to report on its service performance.
+  issuing_authority: Postal Regulatory Commission
+  jurisdiction: United States
+  doc_type: regulation
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Binding
+  official_url: https://www.ecfr.gov/current/title-39/part-3055
+  versions: []
+  details:
+    who_should_check: The U.S. Postal Service.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ecfr-39
+  - prc-about
+  related:
+  - RELATED_TO mode:postal-shipping
+  last_verified: '2026-12-23'
+- slug: nist-csf-2
+  name: NIST Cybersecurity Framework 2.0
+  category: All modes
+  summary: 'Groups cybersecurity work into six functions: Govern, Identify, Protect, Detect, Respond and Recover.'
+  issuing_authority: National Institute of Standards and Technology
+  jurisdiction: United States
+  doc_type: voluntary_standard
+  publication_date: '2024-02-26'
+  revision_date: null
+  effective_date: null
+  legal_status: Guidance
+  official_url: https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
+  versions:
+  - label: Version 1.1
+    date: '2018-04-16'
+    change_summary: Superseded.
+  - label: Version 2.0
+    date: '2024-02-26'
+    change_summary: Added the Govern function and widened the audience to all organizations.
+  details:
+    who_should_check: Any organization. It is voluntary unless a contract or rule requires it.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - nist-csf-2
+  related: []
+  last_verified: '2026-12-23'
+- slug: cisa-cpg
+  name: Cross-Sector Cybersecurity Performance Goals
+  category: All modes
+  summary: A short list of high-impact security actions, useful for small organizations.
+  issuing_authority: Cybersecurity and Infrastructure Security Agency
+  jurisdiction: United States
+  doc_type: guidance
+  publication_date: null
+  revision_date: null
+  effective_date: null
+  legal_status: Guidance
+  official_url: https://www.cisa.gov/cross-sector-cybersecurity-performance-goals
+  versions: []
+  details:
+    who_should_check: Any organization that needs a starting point.
+    relevant_controls:
+    - multi-factor-sign-in
+    - system-inventory
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - cisa-cpg
+  related:
+  - RELATED_TO control:multi-factor-sign-in
+  - RELATED_TO control:system-inventory
+  last_verified: '2026-12-23'
+- slug: contingency-planning-guide
+  name: Contingency Planning Guide (NIST SP 800-34)
+  category: All modes
+  summary: Explains how to plan for the loss of information systems.
+  issuing_authority: National Institute of Standards and Technology
+  jurisdiction: United States
+  doc_type: guidance
+  publication_date: 2010-05
+  revision_date: null
+  effective_date: null
+  legal_status: Guidance
+  official_url: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
+  versions: []
+  details:
+    who_should_check: Continuity and IT staff.
+    relevant_controls:
+    - impact-analysis
+    - recovery-test-records
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - nist-sp-800-34
+  related:
+  - RELATED_TO control:impact-analysis
+  - RELATED_TO control:recovery-test-records
+  last_verified: '2026-12-23'
+- slug: presidential-policy-directive-21
+  name: Presidential Policy Directive 21
+  category: Policy history
+  summary: Set the 16 critical infrastructure sectors in 2013. National Security Memorandum 22 replaced it in 2024.
+  issuing_authority: The White House
+  jurisdiction: United States
+  doc_type: guidance
+  publication_date: '2013-02-12'
+  revision_date: null
+  effective_date: null
+  legal_status: Superseded
+  official_url: https://obamawhitehouse.archives.gov/the-press-office/2013/02/12/presidential-policy-directive-critical-infrastructure-security-and-resil
+  versions:
+  - label: PPD-21
+    date: '2013-02-12'
+    change_summary: Superseded.
+  - label: NSM-22
+    date: '2024-04-30'
+    change_summary: Replaced PPD-21 and kept the 16 sectors.
+  details:
+    who_should_check: Readers of older documents.
+    relevant_controls: []
+    note: A summary for learning. Read the official text and ask a qualified adviser what applies to you.
+  sources:
+  - ppd-21
+  - nsm-22
+  related: []
+  last_verified: '2026-12-23'

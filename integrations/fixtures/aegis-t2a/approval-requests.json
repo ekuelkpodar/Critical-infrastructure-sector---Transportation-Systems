@@ -1,0 +1,104 @@
+[
+ {
+  "title": "Review a receipt and invoice that disagree",
+  "description": "Fictional administrative example. One fictional invoice. No amount changes until a person decides.",
+  "approval_type": "action",
+  "agent_id": "9c96d0c6-63b7-588a-b32a-70d3e290756b",
+  "agent_name": "example-assistant (fictional)",
+  "action": "review_document_difference",
+  "resource": "document:FICTIONAL-SHIPMENT-1",
+  "payload": {
+   "receipt_total": "1750.00",
+   "invoice_total": "1800.00",
+   "currency": "USD",
+   "execute": false
+  },
+  "context": {
+   "synthetic": true,
+   "decision": "a named person must approve"
+  },
+  "risk_level": "low",
+  "risk_factors": [
+   "financial_record"
+  ],
+  "impact_scope": "One fictional invoice. No amount changes until a person decides.",
+  "ttl_seconds": 86400,
+  "notification_channels": [],
+  "metadata": {
+   "source": "applied-insight-transportation",
+   "synthetic": true
+  },
+  "tags": [
+   "synthetic",
+   "approval-only",
+   "administrative"
+  ]
+ },
+ {
+  "title": "Publish a corrected glossary entry",
+  "description": "Fictional administrative example. One fictional public page.",
+  "approval_type": "action",
+  "agent_id": "9c96d0c6-63b7-588a-b32a-70d3e290756b",
+  "agent_name": "example-assistant (fictional)",
+  "action": "publish_revision",
+  "resource": "record:FICTIONAL-GLOSSARY-ENTRY",
+  "payload": {
+   "field": "summary",
+   "revision": 2,
+   "execute": false
+  },
+  "context": {
+   "synthetic": true,
+   "decision": "a named person must approve"
+  },
+  "risk_level": "low",
+  "risk_factors": [
+   "public_content"
+  ],
+  "impact_scope": "One fictional public page.",
+  "ttl_seconds": 86400,
+  "notification_channels": [],
+  "metadata": {
+   "source": "applied-insight-transportation",
+   "synthetic": true
+  },
+  "tags": [
+   "synthetic",
+   "approval-only",
+   "administrative"
+  ]
+ },
+ {
+  "title": "Move a paper backlog into the records system",
+  "description": "Fictional administrative example. Sixty fictional paper forms, checked against their numbers.",
+  "approval_type": "action",
+  "agent_id": "9c96d0c6-63b7-588a-b32a-70d3e290756b",
+  "agent_name": "example-assistant (fictional)",
+  "action": "enter_paper_records",
+  "resource": "queue:FICTIONAL-BACKLOG",
+  "payload": {
+   "forms": 60,
+   "execute": false
+  },
+  "context": {
+   "synthetic": true,
+   "decision": "a named person must approve"
+  },
+  "risk_level": "low",
+  "risk_factors": [
+   "record_integrity"
+  ],
+  "impact_scope": "Sixty fictional paper forms, checked against their numbers.",
+  "ttl_seconds": 86400,
+  "notification_channels": [],
+  "metadata": {
+   "source": "applied-insight-transportation",
+   "synthetic": true
+  },
+  "tags": [
+   "synthetic",
+   "approval-only",
+   "administrative"
+  ]
+ }
+]

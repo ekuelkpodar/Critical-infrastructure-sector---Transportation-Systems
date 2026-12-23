@@ -1,0 +1,26 @@
+{
+  "notice": "Synthetic, hand-calculated teaching fixtures. Never use as observed statistics.",
+  "freight": [
+    {"name": "follow a load", "tons": "12", "legs": [["truck", "40"], ["rail", "600"], ["truck", "60"]], "expect": {"shipments": 1, "cargo_short_tons": "12", "loaded_legs": 3, "modal_transfers": 2, "loaded_miles": "700", "ton_miles": "8400", "truck": "1200", "rail": "7200"}},
+    {"name": "direct truck, hypothetical distance", "tons": "12", "legs": [["truck", "650"]], "expect": {"shipments": 1, "cargo_short_tons": "12", "loaded_legs": 1, "modal_transfers": 0, "loaded_miles": "650", "ton_miles": "7800", "truck": "7800"}},
+    {"name": "rail leg ten miles longer", "tons": "12", "legs": [["truck", "40"], ["rail", "610"], ["truck", "60"]], "expect": {"shipments": 1, "cargo_short_tons": "12", "loaded_legs": 3, "modal_transfers": 2, "loaded_miles": "710", "ton_miles": "8520", "truck": "1200", "rail": "7320"}}
+  ],
+  "dispatch": [
+    {"name": "Load A", "input": {"offered_revenue": "1800", "loaded_miles": "600", "empty_miles": "100", "variable_cost_per_mile": "1.50", "fixed_allocation": "200", "fuel_surcharge": "0", "surcharge_included": true}, "expect": {"revenue_per_loaded_mile": "3.00", "revenue_per_total_mile": "2.57", "empty_share_percent": "14.29", "variable_cost": "1050.00", "contribution": "750.00", "total_cost": "1250.00", "surplus": "550.00"}},
+    {"name": "Load B", "input": {"offered_revenue": "1700", "loaded_miles": "600", "empty_miles": "20", "variable_cost_per_mile": "1.50", "fixed_allocation": "200", "fuel_surcharge": "0", "surcharge_included": true}, "expect": {"revenue_per_loaded_mile": "2.83", "revenue_per_total_mile": "2.74", "empty_share_percent": "3.23", "variable_cost": "930.00", "contribution": "770.00", "total_cost": "1130.00", "surplus": "570.00"}},
+    {"name": "included surcharge is not added again", "input": {"offered_revenue": "1800", "loaded_miles": "600", "empty_miles": "100", "variable_cost_per_mile": "1.50", "fixed_allocation": "200", "fuel_surcharge": "150", "surcharge_included": true}, "expect": {"surplus": "550.00"}},
+    {"name": "separate surcharge is added once", "input": {"offered_revenue": "1650", "loaded_miles": "600", "empty_miles": "100", "variable_cost_per_mile": "1.50", "fixed_allocation": "200", "fuel_surcharge": "150", "surcharge_included": false}, "expect": {"surplus": "550.00"}},
+    {"name": "zero loaded miles", "input": {"offered_revenue": "100", "loaded_miles": "0", "empty_miles": "50", "variable_cost_per_mile": "1.50", "fixed_allocation": "0", "fuel_surcharge": "0", "surcharge_included": true}, "expect": {"revenue_per_loaded_mile": null, "revenue_per_total_mile": "2.00", "surplus": "25.00"}},
+    {"name": "zero total miles", "input": {"offered_revenue": "100", "loaded_miles": "0", "empty_miles": "0", "variable_cost_per_mile": "1.50", "fixed_allocation": "20", "fuel_surcharge": "0", "surcharge_included": true}, "expect": {"revenue_per_loaded_mile": null, "revenue_per_total_mile": null, "empty_share_percent": null, "surplus": "80.00"}},
+    {"name": "missing fixed cost", "input": {"offered_revenue": "1800", "loaded_miles": "600", "empty_miles": "100", "variable_cost_per_mile": "1.50", "fixed_allocation": null, "fuel_surcharge": "0", "surcharge_included": true}, "expect": {"contribution": "750.00", "total_cost": null, "surplus": null}},
+    {"name": "exact cents", "input": {"offered_revenue": "0.30", "loaded_miles": "1", "empty_miles": "0", "variable_cost_per_mile": "0.10", "fixed_allocation": "0.20", "fuel_surcharge": "0", "surcharge_included": true}, "expect": {"surplus": "0.00"}}
+  ],
+  "passenger": [
+    {"name": "one traveler", "travelers": 1, "legs": [["bus", "3"], ["rail", "7"]], "expect": {"linked_journeys": 1, "unlinked_trips": 2, "transfers": 1, "passenger_miles": "10"}},
+    {"name": "four travelers", "travelers": 4, "legs": [["bus", "3"], ["rail", "7"]], "expect": {"linked_journeys": 4, "unlinked_trips": 8, "transfers": 4, "passenger_miles": "40"}},
+    {"name": "four travelers, direct", "travelers": 4, "legs": [["direct", "10"]], "expect": {"linked_journeys": 4, "unlinked_trips": 4, "transfers": 0, "passenger_miles": "40"}}
+  ],
+  "backlog": {"input": {"initial": 30, "arrivals": 15, "constrained_capacity": 10, "constrained_days": 4, "recovery_capacity": 25}, "pending": [30, 35, 40, 45, 50, 40, 30, 20, 10, 0], "recovery_days": 5, "alternative": {"accepted_per_day": 8, "pending_after": 22, "deferred_after": 28, "outstanding_after": 50, "recovery_days": 5}},
+  "teu": [{"boxes": [[20, 2]], "teu": "2", "count": 2}, {"boxes": [[40, 1]], "teu": "2", "count": 1}],
+  "emissions": {"kg_co2e": "240", "ton_miles": "1200", "expect": "0.2"}
+}

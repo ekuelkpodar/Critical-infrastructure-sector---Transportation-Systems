@@ -1,0 +1,308 @@
+table: assessment_templates
+items:
+- slug: transport-readiness
+  name: Transportation readiness self-check
+  category: Self-assessment
+  summary: 52 questions about evidence in 13 areas. It helps a team decide what to do next.
+  details:
+    disclaimer: This is a learning tool. It is not an audit, a certification or legal advice. Your answers are private to you.
+    scale:
+    - '1 :: Starting :: Discussed, but nothing written.'
+    - '2 :: Partly done :: Done in places or by some people.'
+    - '3 :: Done :: Written down and followed.'
+    - '4 :: Checked :: Followed, and someone checks it.'
+    - '5 :: Improving :: Checked, tested and improved from results.'
+    domains:
+    - key: governance
+      name: Governance
+      role: Senior manager
+      first: Name one person who is accountable for records and continuity.
+      read_more: /defense/cyber-responsibility
+      practices:
+      - key: governance-1
+        text: Is one person accountable for protecting records and services?
+        evidence: Role description with a signature
+        role: Senior manager
+      - key: governance-2
+        text: Do leaders review risks and overdue actions at least every quarter?
+        evidence: Dated meeting notes
+        role: Senior manager
+      - key: governance-3
+        text: Are the legal duties that apply to you listed and checked by a qualified person?
+        evidence: List of duties with a review date
+        role: Senior manager
+      - key: governance-4
+        text: Is there a budget line for security and continuity work?
+        evidence: Approved budget
+        role: Senior manager
+    - key: asset-stewardship
+      name: Asset stewardship
+      role: IT lead
+      first: List every system that holds loads, passengers, payroll or payments.
+      read_more: /defense/system-inventory
+      practices:
+      - key: asset-stewardship-1
+        text: Is there a current list of systems and their owners?
+        evidence: Inventory with last check date
+        role: IT lead
+      - key: asset-stewardship-2
+        text: Do you know which data is personal, where it is kept and why?
+        evidence: Data list with purpose
+        role: IT lead
+      - key: asset-stewardship-3
+        text: Are old devices wiped and removed from the list?
+        evidence: Disposal record
+        role: IT lead
+      - key: asset-stewardship-4
+        text: Can you tell which systems are past their support date?
+        evidence: Support dates in the inventory
+        role: IT lead
+    - key: workforce
+      name: Workforce readiness
+      role: HR lead
+      first: Choose a deputy for each key role.
+      read_more: /defense/role-training
+      practices:
+      - key: workforce-1
+        text: Does every key role have a trained deputy?
+        evidence: Role list with deputies
+        role: HR lead
+      - key: workforce-2
+        text: Do staff practice reporting suspicious messages?
+        evidence: Reporting figures
+        role: HR lead
+      - key: workforce-3
+        text: Do new staff learn the outage procedure in their first month?
+        evidence: Induction record
+        role: HR lead
+      - key: workforce-4
+        text: Is there a way to raise concerns without blame?
+        evidence: Reports and replies
+        role: HR lead
+    - key: access
+      name: Access
+      role: IT lead
+      first: Turn on multi-factor sign-in for e-mail and finance.
+      read_more: /defense/multi-factor-sign-in
+      practices:
+      - key: access-1
+        text: Is multi-factor sign-in used for e-mail, remote access and finance?
+        evidence: Coverage report
+        role: IT lead
+      - key: access-2
+        text: Does each person have their own account?
+        evidence: Account list matched to staff
+        role: IT lead
+      - key: access-3
+        text: Is access removed on the last working day?
+        evidence: Last five leaver records
+        role: IT lead
+      - key: access-4
+        text: Is access reviewed against job roles?
+        evidence: Dated access review
+        role: IT lead
+    - key: privacy
+      name: Privacy
+      role: Data owner
+      first: Find one personal field that you no longer need and stop collecting it.
+      read_more: /defense/data-minimization
+      practices:
+      - key: privacy-1
+        text: Is personal data deleted on a schedule?
+        evidence: Deletion log
+        role: Data owner
+      - key: privacy-2
+        text: Are published figures checked so that no person or small firm can be identified?
+        evidence: Release checklist
+        role: Data owner
+      - key: privacy-3
+        text: Do people know what is collected about them?
+        evidence: Current privacy notice
+        role: Data owner
+      - key: privacy-4
+        text: Is location or trip history limited to those who need it?
+        evidence: Access list
+        role: Data owner
+    - key: data-integrity
+      name: Data integrity
+      role: Billing lead
+      first: Compare yesterday's deliveries with yesterday's invoices.
+      read_more: /defense/daily-totals
+      practices:
+      - key: data-integrity-1
+        text: Are orders, deliveries and invoices compared regularly?
+        evidence: Totals sheet with differences explained
+        role: Billing lead
+      - key: data-integrity-2
+        text: Are duplicate messages found before billing?
+        evidence: Duplicate report
+        role: Billing lead
+      - key: data-integrity-3
+        text: Do corrections keep the earlier version?
+        evidence: Version history of one record
+        role: Billing lead
+      - key: data-integrity-4
+        text: Does someone independent decide mismatches?
+        evidence: Review decisions with names
+        role: Billing lead
+    - key: supplier-assurance
+      name: Supplier assurance
+      role: Purchasing lead
+      first: List the suppliers that could stop your work tomorrow.
+      read_more: /defense/supplier-register
+      practices:
+      - key: supplier-assurance-1
+        text: Is there a list of critical suppliers with a fallback for each?
+        evidence: Supplier register
+        role: Purchasing lead
+      - key: supplier-assurance-2
+        text: Do key contracts state how fast you will be told about an incident?
+        evidence: Contract clause
+        role: Purchasing lead
+      - key: supplier-assurance-3
+        text: Are new carriers, brokers and customers checked against official records?
+        evidence: Check record
+        role: Purchasing lead
+      - key: supplier-assurance-4
+        text: Can you get your data back if a supplier closes?
+        evidence: Successful export
+        role: Purchasing lead
+    - key: service-maintenance
+      name: Service maintenance
+      role: Operations manager
+      first: List overdue maintenance and decide on each item.
+      read_more: /safety/inspection-and-maintenance
+      practices:
+      - key: service-maintenance-1
+        text: Are inspections done on schedule?
+        evidence: Schedule and completion record
+        role: Operations manager
+      - key: service-maintenance-2
+        text: Is every defect closed, or accepted by a named person?
+        evidence: Defect list
+        role: Operations manager
+      - key: service-maintenance-3
+        text: Are software fixes sorted by risk and tracked?
+        evidence: Fix list with dates
+        role: Operations manager
+      - key: service-maintenance-4
+        text: Do you look for repeating problems?
+        evidence: Trend review
+        role: Operations manager
+    - key: monitoring
+      name: Monitoring
+      role: IT lead
+      first: Check who would be told if last night's backup failed.
+      read_more: /defense/backup-alerts
+      practices:
+      - key: monitoring-1
+        text: Are sign-ins and record changes logged away from the main system?
+        evidence: Log coverage list
+        role: IT lead
+      - key: monitoring-2
+        text: Does someone look at alerts within one working day?
+        evidence: Alert record
+        role: IT lead
+      - key: monitoring-3
+        text: Do failed backups trigger a check?
+        evidence: Last failure and follow-up
+        role: IT lead
+      - key: monitoring-4
+        text: Do you follow status notices from key suppliers?
+        evidence: Notice log
+        role: IT lead
+    - key: response
+      name: Response
+      role: Continuity lead
+      first: Print the first page of the incident plan.
+      read_more: /defense/incident-plan
+      practices:
+      - key: response-1
+        text: Is there a written plan for the first hour?
+        evidence: Plan with version date
+        role: Continuity lead
+      - key: response-2
+        text: Are key contacts available without a computer?
+        evidence: Printed list
+        role: Continuity lead
+      - key: response-3
+        text: Are customer messages ready, plain and accessible?
+        evidence: Approved templates
+        role: Continuity lead
+      - key: response-4
+        text: Is it clear who must be told, and by when?
+        evidence: Reporting sheet
+        role: Continuity lead
+    - key: dispatch-continuity
+      name: Dispatch continuity
+      role: Dispatch manager
+      first: Run one hour of intake on paper.
+      read_more: /continuity/dispatch-continuity
+      practices:
+      - key: dispatch-continuity-1
+        text: Can loads or trips be handled without the main system?
+        evidence: Drill record
+        role: Dispatch manager
+      - key: dispatch-continuity-2
+        text: Are open loads or duties printed or exported every day?
+        evidence: Yesterday's export
+        role: Dispatch manager
+      - key: dispatch-continuity-3
+        text: Do drivers know how to report when the app is down?
+        evidence: Driver instructions
+        role: Dispatch manager
+      - key: dispatch-continuity-4
+        text: Are paper forms numbered and accounted for?
+        evidence: Form register
+        role: Dispatch manager
+    - key: recovery-exercises
+      name: Recovery exercises
+      role: IT lead
+      first: Restore one file and check it.
+      read_more: /defense/recovery-test-records
+      practices:
+      - key: recovery-exercises-1
+        text: Have you restored real record types from backup in the last quarter?
+        evidence: Restore report
+        role: IT lead
+      - key: recovery-exercises-2
+        text: Is at least one backup out of reach of the main network?
+        evidence: Storage record
+        role: IT lead
+      - key: recovery-exercises-3
+        text: Have you practiced with a made-up outage this year?
+        evidence: Exercise report
+        role: IT lead
+      - key: recovery-exercises-4
+        text: Do you know how long it would take to clear a week's backlog?
+        evidence: Backlog estimate
+        role: IT lead
+    - key: continuous-improvement
+      name: Continuous improvement
+      role: Senior manager
+      first: Close the oldest open action.
+      read_more: /continuity/after-action-review
+      practices:
+      - key: continuous-improvement-1
+        text: Does each event or exercise lead to actions with owners?
+        evidence: Action list
+        role: Senior manager
+      - key: continuous-improvement-2
+        text: Are actions closed on time?
+        evidence: Closing dates
+        role: Senior manager
+      - key: continuous-improvement-3
+        text: Do you compare results with last year?
+        evidence: Trend note
+        role: Senior manager
+      - key: continuous-improvement-4
+        text: Do front-line staff see what changed because of their reports?
+        evidence: Staff update
+        role: Senior manager
+  sources:
+  - nist-csf-2
+  - cisa-cpg
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'

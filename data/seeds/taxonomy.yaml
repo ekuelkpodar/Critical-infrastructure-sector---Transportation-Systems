@@ -1,0 +1,18 @@
+# NAICS 2022 sector 48-49 with its subsectors and selected industry groups. Titles follow the Census Bureau's list.
+system: NAICS2022
+industries:
+  - {code: "48-49", title: Transportation and Warehousing, level: 2, description: "The statistical sector closest to this critical-infrastructure sector. It is a proxy: private truck fleets, publicly run transit and road agencies are mostly classified elsewhere.", examples: [Airlines, Trucking companies, Warehouses]}
+  - {code: "481", title: Air Transportation, level: 3, parent: "48-49", description: "Airlines and air charter that carry passengers or cargo for hire.", examples: [Scheduled passenger airlines, Air cargo carriers]}
+  - {code: "482", title: Rail Transportation, level: 3, parent: "48-49", description: "Line-haul and short-line railroads. Most railroad jobs are missing from QCEW.", examples: [Freight railroads]}
+  - {code: "483", title: Water Transportation, level: 3, parent: "48-49", description: "Deep-sea, coastal, Great Lakes and inland water carriage of people or cargo.", examples: [Barge lines, Ferry operators]}
+  - {code: "484", title: Truck Transportation, level: 3, parent: "48-49", description: "For-hire trucking. A retailer's own trucks are not here; they are counted in retail.", examples: [Truckload carriers, Less-than-truckload carriers, Household goods movers]}
+  - {code: "4841", title: General Freight Trucking, level: 4, parent: "484", description: "Trucking of a wide range of goods, usually palletized or in containers.", examples: [Local general freight, Long-distance truckload]}
+  - {code: "4842", title: Specialized Freight Trucking, level: 4, parent: "484", description: "Trucking that needs special equipment.", examples: [Tank trucks, Flatbeds, Refrigerated trucks]}
+  - {code: "485", title: Transit and Ground Passenger Transportation, level: 3, parent: "48-49", description: "Private operators of buses, taxis, school buses and similar services. Transit run by a public agency is government in the ownership data.", examples: [School bus companies, Taxi services, Charter buses]}
+  - {code: "486", title: Pipeline Transportation, level: 3, parent: "48-49", description: "Companies that move crude oil, products or natural gas by pipeline for others.", examples: [Natural gas transmission, Refined product pipelines]}
+  - {code: "487", title: Scenic and Sightseeing Transportation, level: 3, parent: "48-49", description: "Trips taken for the ride itself.", examples: [Harbor tours, Heritage railways]}
+  - {code: "488", title: Support Activities for Transportation, level: 3, parent: "48-49", description: "Services that help carriers, including freight arrangement.", examples: [Freight brokers and forwarders, Airport operations, Port and harbor operations]}
+  - {code: "4885", title: Freight Transportation Arrangement, level: 4, parent: "488", description: "Businesses that arrange freight without carrying it themselves.", examples: [Freight brokers, Freight forwarders, Customs brokers]}
+  - {code: "491", title: Postal Service, level: 3, parent: "48-49", description: "The Postal Service and its contractors. Postal employees are federal, so private-ownership data shows very little here.", examples: [U.S. Postal Service, Contract post offices]}
+  - {code: "492", title: Couriers and Messengers, level: 3, parent: "48-49", description: "Express parcel networks and local messengers.", examples: [Express parcel carriers, Local delivery services]}
+  - {code: "493", title: Warehousing and Storage, level: 3, parent: "48-49", description: "Storage and handling of goods, sometimes with light work such as labeling.", examples: [General warehouses, Refrigerated storage]}

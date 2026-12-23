@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Transportation Atlas: picture tour</title>
+<style>
+:root { color-scheme: light dark; --bg:#f4f6fa; --fg:#111c30; --muted:#4d5a70; --card:#fff; --line:#d8dee9; --note:#fff3d1; --notefg:#4a3500; --link:#1452a8 }
+@media (prefers-color-scheme: dark) { :root { --bg:#0b1220; --fg:#e9eef7; --muted:#a9b5c9; --card:#131c2e; --line:#27324a; --note:#3a2d0c; --notefg:#ffe6a6; --link:#8fbcff } }
+body { margin:0; background:var(--bg); color:var(--fg); font:1rem/1.6 system-ui,sans-serif }
+main { max-width:72rem; margin:auto; padding:2rem 1rem 4rem }
+h1 { font-size:clamp(1.6rem,4vw,2.4rem); line-height:1.2; margin:0 0 .5rem }
+p { max-width:42rem }
+a { color:var(--link) }
+.note { background:var(--note); color:var(--notefg); border-radius:.6rem; padding:.8rem 1rem; max-width:none }
+.grid { display:grid; gap:1.5rem; grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr)); margin-top:2rem }
+figure { margin:0; background:var(--card); border:1px solid var(--line); border-radius:.7rem; overflow:hidden }
+img { display:block; width:100%; height:auto }
+figcaption { padding:.8rem 1rem; color:var(--muted) }
+figcaption strong { display:block; color:var(--fg) }
+pre { background:var(--card); border:1px solid var(--line); border-radius:.6rem; padding:1rem; overflow:auto; max-width:42rem }
+</style>
+</head>
+<body>
+<main>
+<h1>Transportation Systems Intelligence Atlas</h1>
+<p>How do goods and people move, and how do you count them once?</p>
+<p class="note"><strong>These are pictures, not the live app.</strong> Nothing here can be clicked through, and the numbers were current on December 23, 2026. To use the app, run it on your computer.</p>
+<pre>pnpm run setup
+pnpm dev:api      # first terminal
+pnpm dev:web      # second terminal, then open http://localhost:3000</pre>
+<div class="grid">
+<figure><a href="screenshots/home.png"><img src="screenshots/home.png" width="1360" height="860" loading="lazy" alt="Screenshot: Start with a question. One shipment, dated national measures and the seven modes."></a><figcaption><strong>Start with a question</strong> One shipment, dated national measures and the seven modes.</figcaption></figure>
+<figure><a href="screenshots/overview.png"><img src="screenshots/overview.png" width="1360" height="860" loading="lazy" alt="Screenshot: National overview. Every measure shows its unit, place, period and source."></a><figcaption><strong>National overview</strong> Every measure shows its unit, place, period and source.</figcaption></figure>
+<figure><a href="screenshots/freight-journey.png"><img src="screenshots/freight-journey.png" width="1360" height="860" loading="lazy" alt="Screenshot: Follow a load. Step 5 of 11. The cargo is on its second trip and still weighs 12 tons."></a><figcaption><strong>Follow a load</strong> Step 5 of 11. The cargo is on its second trip and still weighs 12 tons.</figcaption></figure>
+<figure><a href="screenshots/passenger-journey.png"><img src="screenshots/passenger-journey.png" width="1360" height="860" loading="lazy" alt="Screenshot: Passenger journey. Four travelers, eight boardings, 40 passenger-miles."></a><figcaption><strong>Passenger journey</strong> Four travelers, eight boardings, 40 passenger-miles.</figcaption></figure>
+<figure><a href="screenshots/load-comparison.png"><img src="screenshots/load-comparison.png" width="1360" height="860" loading="lazy" alt="Screenshot: Compare two loads. The lower offer can leave more money, because of the empty miles."></a><figcaption><strong>Compare two loads</strong> The lower offer can leave more money, because of the empty miles.</figcaption></figure>
+<figure><a href="screenshots/state-atlas.png"><img src="screenshots/state-atlas.png" width="1360" height="860" loading="lazy" alt="Screenshot: State atlas. Georgia selected. State totals only."></a><figcaption><strong>State atlas</strong> Georgia selected. State totals only.</figcaption></figure>
+<figure><a href="screenshots/tabletop.png"><img src="screenshots/tabletop.png" width="1360" height="860" loading="lazy" alt="Screenshot: Records outage exercise. A receipt and an invoice disagree while the system is down."></a><figcaption><strong>Records outage exercise</strong> A receipt and an invoice disagree while the system is down.</figcaption></figure>
+<figure><a href="screenshots/encyclopedia.png"><img src="screenshots/encyclopedia.png" width="1360" height="860" loading="lazy" alt="Screenshot: Encyclopedia. 62 vehicles, places, services and cargo units."></a><figcaption><strong>Encyclopedia</strong> 62 vehicles, places, services and cargo units.</figcaption></figure>
+<figure><a href="screenshots/labs.png"><img src="screenshots/labs.png" width="1360" height="860" loading="lazy" alt="Screenshot: Four labs. Change one made-up number and see what happens."></a><figcaption><strong>Four labs</strong> Change one made-up number and see what happens.</figcaption></figure>
+<figure><a href="screenshots/defense.png"><img src="screenshots/defense.png" width="1360" height="860" loading="lazy" alt="Screenshot: Defense practices. 53 controls, each with an owner, evidence and a review interval."></a><figcaption><strong>Defense practices</strong> 53 controls, each with an owner, evidence and a review interval.</figcaption></figure>
+<figure><a href="screenshots/graph.png"><img src="screenshots/graph.png" width="1360" height="860" loading="lazy" alt="Screenshot: Knowledge graph. How ideas, rules and practices connect."></a><figcaption><strong>Knowledge graph</strong> How ideas, rules and practices connect.</figcaption></figure>
+<figure><a href="screenshots/academy.png"><img src="screenshots/academy.png" width="1360" height="860" loading="lazy" alt="Screenshot: Academy. 24 short courses with quizzes. No account needed."></a><figcaption><strong>Academy</strong> 24 short courses with quizzes. No account needed.</figcaption></figure>
+</div>
+</main>
+</body>
+</html>

@@ -1,0 +1,581 @@
+table: glossary_terms
+items:
+- slug: ton-mile
+  name: Ton-mile
+  category: Freight
+  summary: One ton of freight moved one mile.
+  details:
+    example: 12 tons moved 700 miles is 8,400 ton-miles.
+    common_mistake: Adding tons across legs. The cargo is counted once; the activity adds up.
+  sources:
+  - faf5-guide
+  related:
+  - MEASURED_BY metric:freight-ton-miles
+  last_verified: '2026-12-23'
+- slug: short-ton
+  name: Short ton
+  category: Freight
+  summary: 2,000 pounds. This is the ton used in most U.S. freight data.
+  details:
+    example: A 24,000-pound load is 12 short tons.
+    common_mistake: Mixing it with the metric tonne, which is about 2,205 pounds.
+  sources:
+  - nist-hb44
+  related: []
+  last_verified: '2026-12-23'
+- slug: shipment
+  name: Shipment
+  category: Freight
+  summary: Goods moved from one shipper to one receiver under one set of papers.
+  details:
+    example: 20 pallets on one bill of lading are one shipment.
+  sources:
+  - census-cfs
+  related:
+  - RELATED_TO concept:shipment
+  last_verified: '2026-12-23'
+- slug: handling-unit
+  name: Handling unit
+  category: Freight
+  summary: One piece that is lifted and moved as a whole, such as a pallet or crate.
+  details:
+    example: A shipment of 20 pallets has 20 handling units.
+  sources:
+  - ecfr-49
+  related:
+  - RELATED_TO concept:handling-unit
+  last_verified: '2026-12-23'
+- slug: leg
+  name: Leg
+  category: Freight
+  summary: One part of a trip, by one vehicle.
+  details:
+    example: Truck, train, truck is three legs.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - RELATED_TO concept:leg
+  last_verified: '2026-12-23'
+- slug: intermodal
+  name: Intermodal
+  category: Freight
+  summary: Moving goods in the same container or trailer by more than one mode.
+  details:
+    example: A container goes by ship, train and truck.
+  sources:
+  - bic
+  related:
+  - RELATED_TO archetype:container
+  last_verified: '2026-12-23'
+- slug: teu
+  name: TEU
+  category: Freight
+  summary: Twenty-foot equivalent unit. A way to add up containers of different lengths.
+  details:
+    example: Two 20-foot boxes are 2 TEU. So is one 40-foot box.
+    common_mistake: Turning TEU into tons. A box can be full or empty.
+  sources:
+  - bic
+  related:
+  - RELATED_TO archetype:container
+  last_verified: '2026-12-23'
+- slug: tare-weight
+  name: Tare weight
+  category: Freight
+  summary: The weight of an empty container or vehicle.
+  details:
+    example: Gross weight minus tare weight is the weight of the cargo and packing.
+  sources:
+  - imo-vgm
+  related: []
+  last_verified: '2026-12-23'
+- slug: verified-gross-mass
+  name: Verified gross mass
+  category: Freight
+  summary: The total weight of a packed container, which must be declared before it is loaded on a ship.
+  details:
+    example: Weigh the packed box, or weigh the contents and add the tare weight.
+  sources:
+  - imo-vgm
+  related: []
+  last_verified: '2026-12-23'
+- slug: drayage
+  name: Drayage
+  category: Freight
+  summary: A short truck trip that moves a container to or from a port or rail terminal.
+  details:
+    example: The first 40 miles of a load that then goes by rail.
+  sources:
+  - applied-insight-editorial
+  related:
+  - RELATED_TO mode:highway-motor-carrier
+  last_verified: '2026-12-23'
+- slug: bill-of-lading
+  name: Bill of lading
+  category: Freight
+  summary: The document that lists the goods and records that the carrier received them.
+  details:
+    example: It names the sender, the receiver, the packages and the weight.
+  sources:
+  - ecfr-49
+  related:
+  - RELATED_TO concept:bill-of-lading
+  last_verified: '2026-12-23'
+- slug: waybill
+  name: Waybill
+  category: Freight
+  summary: A railroad's record of a shipment and its route instructions.
+  details:
+    example: A sample of waybills is used to produce national rail statistics.
+  sources:
+  - stb-waybill
+  related:
+  - RELATED_TO mode:freight-rail
+  last_verified: '2026-12-23'
+- slug: consignee
+  name: Consignee
+  category: Freight
+  summary: The person or business due to receive the goods.
+  details:
+    example: The receiving clerk signs for the consignee.
+  sources:
+  - ecfr-49
+  related: []
+  last_verified: '2026-12-23'
+- slug: consignor
+  name: Consignor
+  category: Freight
+  summary: The person or business sending the goods.
+  details:
+    example: Often the same as the shipper.
+  sources:
+  - ecfr-49
+  related: []
+  last_verified: '2026-12-23'
+- slug: commodity-group
+  name: Commodity group
+  category: Freight
+  summary: A category of goods used in freight statistics.
+  details:
+    example: Cereal grains and pharmaceuticals are two groups.
+  sources:
+  - faf5-guide
+  - census-cfs
+  related: []
+  last_verified: '2026-12-23'
+- slug: carload
+  name: Carload
+  category: Freight
+  summary: One loaded railcar.
+  details:
+    example: A train of 100 loaded cars is 100 carloads.
+  sources:
+  - bts-mts
+  related:
+  - MEASURED_BY metric:rail-carloads
+  last_verified: '2026-12-23'
+- slug: unlinked-passenger-trip
+  name: Unlinked passenger trip
+  category: Passengers
+  summary: One boarding of one transit vehicle.
+  details:
+    example: A bus then a train is two unlinked trips.
+    common_mistake: Reading boardings as people.
+  sources:
+  - fta-ntd-annual
+  related:
+  - MEASURED_BY metric:transit-boardings
+  last_verified: '2026-12-23'
+- slug: linked-trip
+  name: Linked trip
+  category: Passengers
+  summary: One whole journey, however many vehicles it takes.
+  details:
+    example: A bus then a train is one linked trip.
+  sources:
+  - fta-ntd-annual
+  related:
+  - RELATED_TO concept:journey
+  last_verified: '2026-12-23'
+- slug: enplanement
+  name: Enplanement
+  category: Passengers
+  summary: One passenger boarding one flight.
+  details:
+    example: A trip with one connection is two enplanements.
+  sources:
+  - faa-enplanements
+  related:
+  - MEASURED_BY metric:airline-enplanements
+  last_verified: '2026-12-23'
+- slug: passenger-mile
+  name: Passenger-mile
+  category: Passengers
+  summary: One passenger carried one mile.
+  details:
+    example: 4 people who each travel 10 miles make 40 passenger-miles.
+  sources:
+  - fta-ntd-annual
+  related:
+  - MEASURED_BY metric:transit-passenger-miles
+  last_verified: '2026-12-23'
+- slug: vehicle-revenue-mile
+  name: Vehicle revenue mile
+  category: Passengers
+  summary: One mile driven by a transit vehicle while it is available to passengers.
+  details:
+    example: Driving back empty to the garage does not count.
+  sources:
+  - fta-ntd-annual
+  related:
+  - MEASURED_BY metric:transit-vehicle-revenue-miles
+  last_verified: '2026-12-23'
+- slug: vehicle-revenue-hour
+  name: Vehicle revenue hour
+  category: Passengers
+  summary: One hour that a transit vehicle is in service, including time waiting at the end of a route.
+  details:
+    example: A bus in service for 8 hours adds 8.
+  sources:
+  - fta-ntd-annual
+  related: []
+  last_verified: '2026-12-23'
+- slug: fare-recovery-ratio
+  name: Fare recovery ratio
+  category: Passengers
+  summary: The share of operating cost paid by fares.
+  details:
+    example: $20 in fares against $100 in cost is 20%.
+    common_mistake: Treating it as a grade. Many services exist for reasons other than fares.
+  sources:
+  - fta-ntd-annual
+  related: []
+  last_verified: '2026-12-23'
+- slug: paratransit
+  name: Paratransit
+  category: Passengers
+  summary: Booked, accessible service for people who cannot use regular routes.
+  details:
+    example: A lift-equipped van picks up a rider at home.
+  sources:
+  - ecfr-49
+  related:
+  - RELATED_TO archetype:demand-response-service
+  last_verified: '2026-12-23'
+- slug: load-factor
+  name: Load factor
+  category: Passengers
+  summary: How much of the capacity on offer was used.
+  details:
+    example: 80 of 100 seats filled over the same distance is 80%.
+  sources:
+  - bts-mts
+  related: []
+  last_verified: '2026-12-23'
+- slug: headway
+  name: Headway
+  category: Passengers
+  summary: The time between vehicles on the same route.
+  details:
+    example: A bus every 10 minutes has a 10-minute headway.
+  sources:
+  - gtfs
+  related: []
+  last_verified: '2026-12-23'
+- slug: deadhead
+  name: Deadhead
+  category: Dispatch and money
+  summary: Miles driven without a paying load or passengers.
+  details:
+    example: 100 empty miles to reach a pickup.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - RELATED_TO concept:empty-miles
+  last_verified: '2026-12-23'
+- slug: loaded-mile
+  name: Loaded mile
+  category: Dispatch and money
+  summary: A mile driven with a paying load.
+  details:
+    example: 600 miles from pickup to delivery.
+  sources:
+  - applied-insight-synthetic
+  related: []
+  last_verified: '2026-12-23'
+- slug: rate-per-mile
+  name: Rate per mile
+  category: Dispatch and money
+  summary: The pay for a load divided by miles. Always ask which miles.
+  details:
+    example: $1,800 is $3.00 per loaded mile but $2.57 per total mile when 100 miles are empty.
+  sources:
+  - applied-insight-synthetic
+  related: []
+  last_verified: '2026-12-23'
+- slug: variable-cost
+  name: Variable cost
+  category: Dispatch and money
+  summary: A cost that rises with each mile, such as fuel and tires.
+  details:
+    example: $1.50 a mile for 700 miles is $1,050.
+  sources:
+  - applied-insight-synthetic
+  related: []
+  last_verified: '2026-12-23'
+- slug: fixed-cost
+  name: Fixed cost
+  category: Dispatch and money
+  summary: A cost that is owed whether or not the truck moves, such as insurance.
+  details:
+    example: A share of the monthly payment is assigned to each load.
+  sources:
+  - applied-insight-synthetic
+  related: []
+  last_verified: '2026-12-23'
+- slug: contribution
+  name: Contribution
+  category: Dispatch and money
+  summary: What is left after variable costs, before fixed costs.
+  details:
+    example: $1,800 minus $1,050 leaves $750.
+    common_mistake: Calling it profit. Fixed costs still have to be paid.
+  sources:
+  - applied-insight-synthetic
+  related: []
+  last_verified: '2026-12-23'
+- slug: fuel-surcharge
+  name: Fuel surcharge
+  category: Dispatch and money
+  summary: An extra charge that follows the price of diesel.
+  details:
+    example: A load may pay $1,600 plus a $200 surcharge.
+    common_mistake: Adding it again when the offer already includes it.
+  sources:
+  - applied-insight-synthetic
+  - bts-mts
+  related: []
+  last_verified: '2026-12-23'
+- slug: detention
+  name: Detention
+  category: Dispatch and money
+  summary: A charge for keeping a truck waiting beyond the agreed time.
+  details:
+    example: The first two hours are free, then an hourly charge applies.
+  sources:
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: accessorial-charge
+  name: Accessorial charge
+  category: Dispatch and money
+  summary: A charge for something beyond the basic haul.
+  details:
+    example: Detention, lift-gate service or a second stop.
+  sources:
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: broker
+  name: Broker
+  category: Dispatch and money
+  summary: A business that arranges transport for payment without being the carrier.
+  details:
+    example: A broker finds a carrier for a shipper's load.
+    common_mistake: Confusing the broker with the carrier, which is responsible for moving the goods.
+  sources:
+  - ecfr-49
+  - usc-49-13102
+  related:
+  - RELATED_TO concept:broker-role
+  last_verified: '2026-12-23'
+- slug: motor-carrier
+  name: Motor carrier
+  category: Dispatch and money
+  summary: A business that provides truck or bus transport for payment.
+  details:
+    example: A trucking company with 12 trucks.
+  sources:
+  - usc-49-13102
+  related:
+  - RELATED_TO mode:highway-motor-carrier
+  last_verified: '2026-12-23'
+- slug: hours-of-service
+  name: Hours of service
+  category: Dispatch and money
+  summary: Federal limits on how long a commercial driver may drive and work.
+  details:
+    example: A dispatcher checks remaining hours before offering a load.
+  sources:
+  - ecfr-49
+  related:
+  - RELATED_TO regulation:hours-of-service
+  last_verified: '2026-12-23'
+- slug: settlement
+  name: Settlement
+  category: Dispatch and money
+  summary: Paying the carrier or driver after the paperwork is matched.
+  details:
+    example: The invoice is paid once proof of delivery is on file.
+  sources:
+  - applied-insight-editorial
+  related:
+  - RELATED_TO concept:settlement
+  last_verified: '2026-12-23'
+- slug: median
+  name: Median
+  category: Data
+  summary: The middle value when all values are put in order.
+  details:
+    example: Half of drivers earn more than the median wage and half earn less.
+    common_mistake: Comparing a median with an average. A few very high values pull an average up.
+  sources:
+  - bls-api
+  related: []
+  last_verified: '2026-12-23'
+- slug: suppressed-value
+  name: Suppressed value
+  category: Data
+  summary: A figure that was withheld to protect the people or firms behind it.
+  details:
+    example: A state with two reporting agencies.
+    common_mistake: Reading a blank as zero.
+  sources:
+  - bls-qcew
+  related: []
+  last_verified: '2026-12-23'
+- slug: fiscal-year
+  name: Fiscal year
+  category: Data
+  summary: A 12-month period used for budgets. It may not start in January.
+  details:
+    example: Federal fiscal year 2025 ended on September 30, 2025.
+  sources:
+  - usps-facts
+  related: []
+  last_verified: '2026-12-23'
+- slug: constant-dollars
+  name: Constant dollars
+  category: Data
+  summary: Money adjusted to the prices of one year, so that inflation does not distort a trend.
+  details:
+    example: Freight value in 2017 dollars.
+  sources:
+  - faf5-guide
+  related: []
+  last_verified: '2026-12-23'
+- slug: seasonal-adjustment
+  name: Seasonal adjustment
+  category: Data
+  summary: Removing a pattern that repeats every year, such as holiday parcel jobs.
+  details:
+    example: Monthly job figures are usually shown after adjustment.
+  sources:
+  - bls-api
+  related: []
+  last_verified: '2026-12-23'
+- slug: naics
+  name: NAICS
+  category: Data
+  summary: The North American system that sorts businesses by what they mainly do.
+  details:
+    example: Transportation and warehousing is NAICS 48-49.
+  sources:
+  - census-naics
+  related: []
+  last_verified: '2026-12-23'
+- slug: provenance
+  name: Provenance
+  category: Data
+  summary: The record of where a figure came from and how it was handled.
+  details:
+    example: Source, period, unit, retrieval date and version.
+  sources:
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: release-vintage
+  name: Release vintage
+  category: Data
+  summary: Which edition of a dataset a figure came from.
+  details:
+    example: FAF5.7.1 and FAF5.6 are two vintages.
+    common_mistake: Joining two editions into one trend.
+  sources:
+  - faf5-guide
+  related: []
+  last_verified: '2026-12-23'
+- slug: proof-of-delivery
+  name: Proof of delivery
+  category: Records and continuity
+  summary: A record that shows the goods arrived, when, and who accepted them.
+  details:
+    example: A signed receipt, on paper or on screen.
+  sources:
+  - applied-insight-editorial
+  related:
+  - RELATED_TO concept:proof-of-delivery
+  last_verified: '2026-12-23'
+- slug: reconciliation
+  name: Reconciliation
+  category: Records and continuity
+  summary: Comparing two records and explaining every difference.
+  details:
+    example: The receipt says 18 pallets and the invoice says 20.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - RELATED_TO concept:reconciliation
+  last_verified: '2026-12-23'
+- slug: backlog
+  name: Backlog
+  category: Records and continuity
+  summary: Work that has arrived but is not finished.
+  details:
+    example: 30 receipts waiting to be matched.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - RELATED_TO simulation:paperwork-continuity
+  last_verified: '2026-12-23'
+- slug: recovery-time-objective
+  name: Recovery time objective
+  category: Records and continuity
+  summary: The longest a service should be unavailable before the harm is unacceptable.
+  details:
+    example: Dispatch records must be back within 4 hours.
+  sources:
+  - nist-sp-800-34
+  related: []
+  last_verified: '2026-12-23'
+- slug: recovery-point-objective
+  name: Recovery point objective
+  category: Records and continuity
+  summary: How much recent data an organization can afford to lose.
+  details:
+    example: With hourly backups, up to one hour of records.
+  sources:
+  - nist-sp-800-34
+  related: []
+  last_verified: '2026-12-23'
+- slug: tabletop-exercise
+  name: Tabletop exercise
+  category: Records and continuity
+  summary: A discussion in which people talk through a made-up event and test their plan.
+  details:
+    example: The dispatcher, biller and manager discuss a records outage.
+  sources:
+  - nist-sp-800-84
+  - cisa-tabletop
+  related: []
+  last_verified: '2026-12-23'
+- slug: chain-of-custody
+  name: Chain of custody
+  category: Records and continuity
+  summary: The record of who held the goods, and when.
+  details:
+    example: Each handoff has a name, a time and a count.
+  sources:
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'

@@ -1,0 +1,331 @@
+table: incidents
+items:
+- slug: faa-notam-2023
+  name: FAA notice system outage
+  category: Records and data
+  summary: A safety notice system failed, and U.S. departures were paused for part of a morning.
+  date: '2023-01-11'
+  incident_category: Records and data
+  investigation_status: Preliminary agency review
+  official_url: https://www.faa.gov/newsroom/faa-notam-statement
+  lessons:
+  - lesson: A backup that copies a mistake straight away is not a full backup.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: 'Atlas suggestion: keep a manual way to issue the most important notices.'
+    kind: defensive_recommendation
+    evidence_status: unverified
+  details:
+    documented_facts:
+    - The system that sends safety notices to flight crews failed.
+    - A nationwide pause on departures was lifted at about 8:50 a.m. Eastern time.
+    consequences: Departures were paused, and delays spread through the day.
+    findings:
+    - The FAA's preliminary review said contract staff unintentionally deleted files while correcting the link between the live database and its backup.
+    - The FAA found no evidence of a cyberattack.
+    unknowns:
+    - The FAA statement used here is a preliminary review.
+    remediation: The FAA said it made repairs and took steps to make the system more resilient.
+  sources:
+  - faa-notam
+  - applied-insight-editorial
+  related:
+  - RELATED_TO mode:aviation
+  last_verified: '2026-12-23'
+- slug: fern-hollow-2022
+  name: Fern Hollow Bridge collapse
+  category: Maintenance
+  summary: A bridge in Pittsburgh collapsed after years of repeated maintenance recommendations.
+  date: '2022-01-28'
+  incident_category: Maintenance
+  investigation_status: Final report published
+  official_url: https://www.ntsb.gov/investigations/Pages/HWY22MH003.aspx
+  lessons:
+  - lesson: Finding a defect helps only if someone is made to fix it.
+    kind: safety_lesson
+    evidence_status: verified
+  - lesson: 'Atlas suggestion: report the age of every open defect to leaders.'
+    kind: safety_lesson
+    evidence_status: unverified
+  details:
+    documented_facts:
+    - The 447-foot bridge fell about 100 feet into a park.
+    - Vehicles, including a bus, were on the bridge.
+    consequences: People were injured and the road was closed until the bridge was replaced.
+    findings:
+    - A tie plate failed because of corrosion and section loss.
+    - Inspections had repeatedly recommended maintenance, and the city did not act on it.
+    unknowns:
+    - This summary does not estimate the risk of any other bridge.
+    remediation: The investigators made recommendations to federal and state agencies.
+  sources:
+  - ntsb-hwy22mh003
+  - applied-insight-editorial
+  related:
+  - RELATED_TO mode:highway-motor-carrier
+  last_verified: '2026-12-23'
+- slug: key-bridge-2024
+  name: Dali and the Francis Scott Key Bridge
+  category: Vessel power loss
+  summary: A container ship lost power, struck a bridge pier in Baltimore, and the bridge collapsed.
+  date: '2024-03-26'
+  incident_category: Vessel power loss
+  investigation_status: Final report published
+  official_url: https://www.ntsb.gov/investigations/Pages/DCA24MM031.aspx
+  lessons:
+  - lesson: A very small assembly error can have very large effects.
+    kind: safety_lesson
+    evidence_status: verified
+  - lesson: 'Atlas suggestion: give crews on a structure a direct way to receive an urgent warning.'
+    kind: safety_lesson
+    evidence_status: unverified
+  details:
+    documented_facts:
+    - The contact happened at about 1:29 a.m.
+    - Six members of a road crew on the bridge died.
+    consequences: More than 34,000 vehicles a day had to use other roads, and the port channel was blocked for a time.
+    findings:
+    - Investigators traced the first power loss to a loose signal wire. A label on the wire had stopped it from being fully seated.
+    - The bridge lacked protection that could have reduced the damage.
+    unknowns:
+    - This summary leaves out structural detail and does not discuss other bridges.
+    remediation: Investigators recommended risk assessments of bridges and better inspection of electrical connections.
+  sources:
+  - ntsb-dca24mm031
+  - applied-insight-editorial
+  related:
+  - RELATED_TO mode:maritime
+  - RELATED_TO mode:highway-motor-carrier
+  last_verified: '2026-12-23'
+- slug: metrorail-derailment-2021
+  name: Metrorail derailment near Rosslyn
+  category: Maintenance data
+  summary: A subway train derailed after its wheels had moved outward on an axle.
+  date: '2021-10-12'
+  incident_category: Maintenance data
+  investigation_status: Final report published
+  official_url: https://www.ntsb.gov/investigations/Pages/RRD22LR001.aspx
+  lessons:
+  - lesson: One defect is a repair. A pattern of defects is a warning.
+    kind: safety_lesson
+    evidence_status: verified
+  - lesson: 'Atlas suggestion: ask each quarter which defect is appearing more often.'
+    kind: safety_lesson
+    evidence_status: unverified
+  details:
+    documented_facts:
+    - There were 187 passengers on the train.
+    - The derailment happened on the Blue Line in Virginia.
+    consequences: Everyone on board was taken to a nearby station. One passenger was treated in hospital and released.
+    findings:
+    - The wheels had moved out of position on the axle.
+    - Staff knew of earlier cases, but the organization did not analyze the trend.
+    unknowns:
+    - This summary gives no measurements or repair instructions.
+    remediation: The report describes the actions taken and recommended after the derailment.
+  sources:
+  - ntsb-rrd22lr001
+  - applied-insight-editorial
+  related:
+  - RELATED_TO mode:mass-transit-passenger-rail
+  last_verified: '2026-12-23'
+- slug: east-palestine-2023
+  name: East Palestine derailment
+  category: Hazardous materials
+  summary: A freight train carrying hazardous materials derailed in Ohio, and residents were evacuated.
+  date: '2023-02-03'
+  incident_category: Hazardous materials
+  investigation_status: Final report published
+  official_url: https://www.ntsb.gov/investigations/Pages/RRD23MR005.aspx
+  lessons:
+  - lesson: Decision makers need to hear when experts disagree.
+    kind: safety_lesson
+    evidence_status: verified
+  - lesson: Responders need correct cargo information quickly.
+    kind: safety_lesson
+    evidence_status: verified
+  details:
+    documented_facts:
+    - 38 railcars derailed.
+    - About 2,000 residents were told to leave a one-mile area.
+    - Responders vented and burned vinyl chloride from five tank cars on February 6.
+    consequences: The community was disrupted for a long time. No injuries were reported in the derailment.
+    findings:
+    - An overheated wheel bearing caused the derailment.
+    - The person in charge of the response had not been told that the product's shipper disagreed with the advice to vent and burn.
+    unknowns:
+    - Long-term effects are outside the investigation report.
+    remediation: Investigators made recommendations on detectors, tank cars, information for responders and training.
+  sources:
+  - ntsb-rrd23mr005
+  - applied-insight-editorial
+  related:
+  - RELATED_TO mode:freight-rail
+  last_verified: '2026-12-23'
+- slug: colonial-2021
+  name: Colonial Pipeline ransomware
+  category: Cyber incident
+  summary: A pipeline company shut down its lines as a precaution after ransomware reached its business systems.
+  date: '2021-05-07'
+  incident_category: Cyber incident
+  investigation_status: Government summary
+  official_url: https://www.energy.gov/ceser/colonial-pipeline-cyber-incident
+  lessons:
+  - lesson: 'Atlas suggestion: know whether you can operate safely while billing and scheduling are down.'
+    kind: defensive_recommendation
+    evidence_status: unverified
+  - lesson: 'Atlas suggestion: decide in advance who may stop and restart service.'
+    kind: defensive_recommendation
+    evidence_status: unverified
+  details:
+    documented_facts:
+    - The company learned of the attack on May 7, 2021 and paused operations.
+    - The FBI named the DarkSide group on May 10.
+    - Service had restarted by May 13.
+    consequences: Some areas ran short of fuel, and government agencies eased transport rules for a time.
+    findings:
+    - The company stopped the pipeline as a precaution.
+    unknowns:
+    - The source used here does not publish a full technical account.
+    remediation: TSA issued security directives for pipelines in 2021.
+  sources:
+  - doe-colonial
+  - tsa-directives
+  - applied-insight-editorial
+  related:
+  - RELATED_TO mode:pipeline
+  last_verified: '2026-12-23'
+- slug: postal-network-change-2025
+  name: Postal network change and service in rural areas
+  category: Service performance
+  summary: The postal regulator advised that a plan to change the mail network had significant problems, especially for rural areas.
+  date: '2025-01-31'
+  incident_category: Service performance
+  investigation_status: Advisory opinion issued
+  official_url: https://www.prc.gov/press-releases
+  lessons:
+  - lesson: Check the effect on rural customers before changing a network.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: 'Atlas suggestion: publish service results by area type while a change is under way.'
+    kind: defensive_recommendation
+    evidence_status: unverified
+  details:
+    documented_facts:
+    - The Postal Regulatory Commission issued its advisory opinion on January 31, 2025.
+    - In March 2026 the Commission said that service performance had continued to lag in fiscal year 2025.
+    consequences: Some customers would wait longer for mail.
+    findings:
+    - The Commission found significant problems with the plan, especially for rural areas.
+    unknowns:
+    - An advisory opinion does not bind the Postal Service.
+    - This is a service case. It is not an accident or a cyber incident.
+    remediation: The Commission recommended changes. The Postal Service decides how to respond.
+  sources:
+  - prc-press
+  - prc-about
+  - applied-insight-editorial
+  related:
+  - RELATED_TO mode:postal-shipping
+  last_verified: '2026-12-23'
+- slug: muni-ransomware-2016
+  name: Muni ransomware and open fare gates
+  category: Administrative continuity
+  summary: Ransomware hit office computers at San Francisco's transit agency. Buses and trains kept running.
+  date: '2016-11-25'
+  incident_category: Administrative continuity
+  investigation_status: Agency statement
+  official_url: https://www.sfmta.com/blog/update-sfmta-ransomware-attack
+  lessons:
+  - lesson: Keeping office and operating systems apart lets service continue.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Working backups remove the pressure to pay.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: 'Atlas suggestion: decide beforehand who may stop fare collection.'
+    kind: defensive_recommendation
+    evidence_status: unverified
+  details:
+    documented_facts:
+    - About 900 office computers were affected.
+    - Ticket machines and fare gates were turned off as a precaution until 9 a.m. on Sunday.
+    consequences: Riders traveled without paying at some stations for part of the weekend.
+    findings:
+    - The agency said transit operations and safety were not affected.
+    - It said payroll kept working and that it did not consider paying a ransom.
+    - It restored systems from backups.
+    unknowns:
+    - The agency's own update is the only source used here.
+    remediation: The agency restored its computers from backups.
+  sources:
+  - sfmta-2016
+  - applied-insight-editorial
+  related:
+  - RELATED_TO mode:mass-transit-passenger-rail
+  last_verified: '2026-12-23'
+- slug: toll-smishing-2024
+  name: Fake toll payment texts
+  category: Customer communications
+  summary: Criminals sent texts that pretended to come from toll services and asked for payment.
+  date: '2024-04-12'
+  incident_category: Customer communications
+  investigation_status: Public service announcement
+  official_url: https://www.ic3.gov/PSA/2024/PSA240412
+  lessons:
+  - lesson: 'Atlas suggestion: say clearly how you contact customers, and how you never do.'
+    kind: defensive_recommendation
+    evidence_status: unverified
+  - lesson: Customers should go to the official site themselves instead of using a link in a text.
+    kind: defensive_recommendation
+    evidence_status: verified
+  details:
+    documented_facts:
+    - The FBI's complaint center reported more than 2,000 complaints since early March 2024.
+    - The messages appeared to move from state to state and copied at least three states' services.
+    consequences: People risked losing money and personal details. Real toll agencies had to answer worried customers.
+    findings:
+    - The texts claimed that a small toll was unpaid and linked to a fake site.
+    unknowns:
+    - Complaint counts show reports, not all victims.
+    remediation: The FBI told people to check their account on the toll service's real website and delete the texts.
+  sources:
+  - ic3-toll
+  - applied-insight-editorial
+  related:
+  - RELATED_TO mode:highway-motor-carrier
+  last_verified: '2026-12-23'
+- slug: software-update-outage-2024
+  name: Faulty security software update
+  category: Administrative continuity
+  summary: A faulty update to widely used security software crashed Windows computers around the world.
+  date: '2024-07-19'
+  incident_category: Administrative continuity
+  investigation_status: Government alert
+  official_url: https://www.cisa.gov/news-events/alerts/2024/07/19/widespread-it-outage-due-crowdstrike-update
+  lessons:
+  - lesson: 'Atlas suggestion: install updates in stages, and keep a manual process for customers.'
+    kind: defensive_recommendation
+    evidence_status: unverified
+  - lesson: Expect scams that use an outage as bait.
+    kind: defensive_recommendation
+    evidence_status: verified
+  details:
+    documented_facts:
+    - The outage affected Windows 10 and later systems.
+    - CISA said it was not caused by malicious cyber activity.
+    consequences: Airlines and other services had to cancel, delay or use manual steps.
+    findings:
+    - A defect in an update from the supplier caused the crashes.
+    - CISA warned that criminals used the outage for phishing.
+    unknowns:
+    - CISA's alert does not measure the effect on each transport mode.
+    remediation: The supplier withdrew the update and gave recovery instructions.
+  sources:
+  - cisa-july-2024
+  - applied-insight-editorial
+  related:
+  - RELATED_TO mode:aviation
+  - RELATED_TO mode:mass-transit-passenger-rail
+  - RELATED_TO mode:postal-shipping
+  last_verified: '2026-12-23'

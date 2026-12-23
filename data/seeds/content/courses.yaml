@@ -1,0 +1,1380 @@
+table: learning_courses
+items:
+- slug: aviation-primer
+  name: Aviation in 15 minutes
+  category: Mode primers
+  level: beginner
+  summary: Who does what in air travel, and why passenger counts surprise people.
+  details:
+    objectives:
+    - Name four aviation roles
+    - Explain an enplanement
+    - Read a passenger total correctly
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: Who makes a flight happen
+    body:
+    - An airline sells the seat and operates the flight. An airport runs the terminal and airfield. Air traffic controllers keep aircraft safely apart. Mechanics
+      decide whether an aircraft is fit to fly.
+    - Each of these has its own records. When one set of records is unavailable, a flight can be stuck even though the aircraft and crew are ready.
+    key_terms:
+    - term: Enplanement
+      definition: One passenger boarding one flight.
+    - term: Load factor
+      definition: The share of available seating capacity that paying passengers used.
+    see_also:
+    - /modes/aviation
+  - slug: worked-example
+    title: Counting one traveler
+    body:
+    - Sam flies from a small city to a large airport, changes planes and flies on. Sam boards twice, so this is two enplanements.
+    - Sam comes home the same way, which makes four enplanements for one round trip by one person.
+    - So a national total of enplanements is always larger than the number of trips, and much larger than the number of people.
+    key_terms: []
+    see_also:
+    - /passengers
+  quiz:
+  - q: A trip has one connection in each direction. How many enplanements is the round trip?
+    options:
+    - '1'
+    - '2'
+    - '4'
+    answer: 2
+    explain: Two flights out and two flights back make four.
+  - q: Who keeps aircraft safely apart?
+    options:
+    - Ground handlers
+    - Air traffic controllers
+    - The travel agent
+    answer: 1
+    explain: Air traffic controllers do this.
+  - q: Enplanements rose by 5%. What do we know?
+    options:
+    - 5% more people flew
+    - People boarded flights 5% more often
+    - Fares rose by 5%
+    answer: 1
+    explain: The measure counts boardings. It does not count people.
+  sources:
+  - faa-enplanements
+  - faa-atc
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: highway-primer
+  name: Highways and trucking in 15 minutes
+  category: Mode primers
+  level: beginner
+  summary: How a load of freight finds a truck, and which miles pay.
+  details:
+    objectives:
+    - Tell a shipper, broker, carrier and dispatcher apart
+    - Explain empty miles
+    - Read a rate per mile
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: Four jobs behind one load
+    body:
+    - The shipper has the goods. A broker may be paid to find a carrier. The carrier takes responsibility for the goods. The dispatcher plans the driver, the time
+      and the miles.
+    - One company can do more than one of these jobs, but the responsibilities stay different.
+    key_terms:
+    - term: Deadhead
+      definition: Miles driven without a paying load.
+    - term: Carrier
+      definition: The business responsible for moving the goods.
+    see_also:
+    - /modes/highway-motor-carrier
+  - slug: worked-example
+    title: Which miles pay
+    body:
+    - A load pays $1,800 for 600 miles, so it looks like $3.00 a mile.
+    - The truck must drive 100 empty miles to reach the pickup. Over 700 total miles, the rate is about $2.57.
+    - Both figures are correct. Always ask whether a rate uses loaded miles or total miles.
+    key_terms: []
+    see_also:
+    - /dispatch
+  quiz:
+  - q: Who takes responsibility for moving the goods?
+    options:
+    - The broker
+    - The carrier
+    - The receiver
+    answer: 1
+    explain: The broker arranges. The carrier moves.
+  - q: A load pays $900 for 300 loaded miles, with 50 empty miles. What is the rate per total mile?
+    options:
+    - $3.00
+    - About $2.57
+    - $2.00
+    answer: 1
+    explain: $900 divided by 350 miles is about $2.57.
+  - q: Do empty miles cost money?
+    options:
+    - 'Yes'
+    - No, because there is no load
+    answer: 0
+    explain: Fuel, tires and driver time are still used.
+  sources:
+  - ecfr-49
+  - usc-49-13102
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: maritime-primer
+  name: Ships, ports and barges in 15 minutes
+  category: Mode primers
+  level: beginner
+  summary: How sea and river freight works, and why containers are counted three ways.
+  details:
+    objectives:
+    - Tell boxes, TEU and weight apart
+    - Name three port roles
+    - Explain why empty containers matter
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: Bulk and boxes
+    body:
+    - Some ships carry loose goods such as grain or oil. Others carry containers. Barges carry heavy goods along rivers.
+    - A port authority often owns the land. A terminal operator moves the cargo. The vessel operator runs the ship.
+    key_terms:
+    - term: TEU
+      definition: Twenty-foot equivalent unit.
+    - term: Terminal operator
+      definition: The business that moves cargo between ship and shore.
+    see_also:
+    - /modes/maritime
+  - slug: worked-example
+    title: Counting the same cargo three ways
+    body:
+    - A ship unloads two 20-foot boxes and one 40-foot box. That is 3 containers and 4 TEU.
+    - One of the boxes is empty. The TEU count does not show that.
+    - To know the weight, someone has to weigh the boxes. You cannot work it out from TEU.
+    key_terms: []
+    see_also:
+    - /encyclopedia/container
+  quiz:
+  - q: How many TEU are three 40-foot boxes?
+    options:
+    - '3'
+    - '6'
+    - It depends on the weight
+    answer: 1
+    explain: Each 40-foot box is 2 nominal TEU.
+  - q: A port handled more TEU this year. Did it handle more tons?
+    options:
+    - 'Yes'
+    - 'No'
+    - We cannot tell from TEU
+    answer: 2
+    explain: More of the boxes may have been empty or light.
+  - q: Who declares the weight of a packed export container?
+    options:
+    - The shipper
+    - The truck driver
+    - The port authority
+    answer: 0
+    explain: The shipper must provide the verified gross mass.
+  sources:
+  - bic
+  - imo-vgm
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: transit-primer
+  name: Public transit in 15 minutes
+  category: Mode primers
+  level: beginner
+  summary: How buses and trains serve a city, and what a boarding means.
+  details:
+    objectives:
+    - Explain a boarding and a journey
+    - Name three kinds of transit service
+    - Say why accessible service matters
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: More than buses and trains
+    body:
+    - Fixed routes run to a timetable. Demand-response service is booked, and it includes paratransit for people who cannot use fixed routes. Ferries and commuter
+      trains also count as transit.
+    - Agencies report how much service they ran and how many times people boarded.
+    key_terms:
+    - term: Unlinked trip
+      definition: One boarding.
+    - term: Paratransit
+      definition: Booked, accessible service.
+    see_also:
+    - /modes/mass-transit-passenger-rail
+  - slug: worked-example
+    title: A bus and a train
+    body:
+    - Ana takes a bus for 3 miles and a train for 7 miles. That is one journey, two boardings and 10 passenger-miles.
+    - If four people do the same, it is four journeys, eight boardings and 40 passenger-miles.
+    key_terms: []
+    see_also:
+    - /passengers
+  quiz:
+  - q: Six people each take two buses. How many boardings?
+    options:
+    - '6'
+    - '8'
+    - '12'
+    answer: 2
+    explain: Six people times two buses.
+  - q: A new direct route replaces two buses. Boardings fall. Did fewer people travel?
+    options:
+    - 'Yes'
+    - Not necessarily
+    answer: 1
+    explain: Each person now boards once instead of twice.
+  - q: Which service must be booked?
+    options:
+    - Fixed route
+    - Demand response
+    answer: 1
+    explain: Demand-response trips are requested.
+  sources:
+  - fta-ntd-annual
+  - ecfr-49
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: pipeline-primer
+  name: Pipelines in 15 minutes
+  category: Mode primers
+  level: beginner
+  summary: What pipelines carry, who runs them and what mileage really measures.
+  details:
+    objectives:
+    - Name three things pipelines carry
+    - Tell transmission and distribution apart
+    - Explain why miles are not volume
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: A network with few vehicles
+    body:
+    - Pipelines carry natural gas, crude oil and fuels. Large lines cover long distances. Local gas systems bring gas to homes.
+    - The pipeline company often does not own the product. Shippers pay for transport under a published tariff.
+    key_terms:
+    - term: Tariff
+      definition: The published price and terms.
+    - term: Distribution
+      definition: Local delivery to customers.
+    see_also:
+    - /modes/pipeline
+  - slug: worked-example
+    title: Miles are not volume
+    body:
+    - Line A is 100 miles long and moved 5,000 tons. Line B is 300 miles long and moved 1,000 tons.
+    - Line B has more miles. Line A moved more product. These are made-up numbers, but the point holds for real statistics.
+    key_terms: []
+    see_also:
+    - /encyclopedia/gas-transmission-pipeline
+  quiz:
+  - q: A country adds 10% more pipeline miles. What do we know?
+    options:
+    - 10% more product moved
+    - The system got longer
+    answer: 1
+    explain: Miles measure infrastructure.
+  - q: Who usually owns the oil in a common-carrier pipeline?
+    options:
+    - The shipper
+    - The pipeline company
+    answer: 0
+    explain: The pipeline sells transport.
+  - q: Which system reaches homes?
+    options:
+    - Transmission
+    - Distribution
+    answer: 1
+    explain: Distribution is local delivery.
+  sources:
+  - ecfr-49
+  - faf5-guide
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: freight-rail-primer
+  name: Freight rail in 15 minutes
+  category: Mode primers
+  level: beginner
+  summary: How railroads move heavy goods and containers, and how that is counted.
+  details:
+    objectives:
+    - Tell a carload and an intermodal unit apart
+    - Explain interchange
+    - Say what the Surface Transportation Board does
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: Two kinds of rail traffic
+    body:
+    - Carload traffic uses whole railcars for goods such as grain, chemicals or lumber. Intermodal traffic moves containers and trailers that also travel by truck.
+    - Several railroads can handle one shipment. Handing cars over is called interchange.
+    key_terms:
+    - term: Carload
+      definition: One loaded railcar.
+    - term: Interchange
+      definition: Passing cars from one railroad to another.
+    see_also:
+    - /modes/freight-rail
+  - slug: worked-example
+    title: Do not add them up
+    body:
+    - A train carries 50 loaded hopper cars and 80 containers. That is 50 carloads and 80 intermodal units.
+    - It is not 130 of anything. A container on a railcar is a smaller unit than a loaded hopper.
+    key_terms: []
+    see_also:
+    - /freight
+  quiz:
+  - q: Can you add carloads and intermodal units?
+    options:
+    - 'Yes'
+    - 'No'
+    answer: 1
+    explain: They measure different things.
+  - q: One railcar carries four containers. How many intermodal units?
+    options:
+    - '1'
+    - '4'
+    answer: 1
+    explain: Each container is one unit.
+  - q: Which agency oversees rail rates and service?
+    options:
+    - Surface Transportation Board
+    - Federal Aviation Administration
+    answer: 0
+    explain: The STB covers rail economics.
+  sources:
+  - stb
+  - aar-facts
+  - bts-mts
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: postal-primer
+  name: Mail and parcels in 15 minutes
+  category: Mode primers
+  level: beginner
+  summary: How an item reaches your door, and why scans are not deliveries.
+  details:
+    objectives:
+    - Follow a parcel through its stages
+    - Tell scans and deliveries apart
+    - Say what Postal Service data leaves out
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: From sender to door
+    body:
+    - An item is accepted, sorted, moved, sorted again and delivered. It may ride in a van, a truck and a plane.
+    - The U.S. Postal Service serves every community. Private parcel carriers choose their own service areas and prices.
+    key_terms:
+    - term: Delivery point
+      definition: One address or box.
+    - term: Last mile
+      definition: The final leg to the door.
+    see_also:
+    - /modes/postal-shipping
+  - slug: worked-example
+    title: One parcel, six scans
+    body:
+    - A parcel is scanned at acceptance, two sorting centers, a delivery office, on the van and at the door.
+    - That is six scans and one delivery. If the last message is sent twice, it is still one delivery.
+    key_terms: []
+    see_also:
+    - /encyclopedia/parcel
+  quiz:
+  - q: A parcel has seven scans. How many deliveries?
+    options:
+    - '1'
+    - '7'
+    answer: 0
+    explain: Scans follow the item. They do not multiply it.
+  - q: Can Postal Service totals show how many parcels all carriers delivered?
+    options:
+    - 'Yes'
+    - 'No'
+    answer: 1
+    explain: They cover only the Postal Service.
+  - q: Who reviews postal prices and service?
+    options:
+    - Postal Regulatory Commission
+    - Coast Guard
+    answer: 0
+    explain: The PRC is the regulator.
+  sources:
+  - usps-facts
+  - prc-about
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: intermodal-transfers
+  name: Following a load between modes
+  category: Skills
+  level: beginner
+  summary: How goods change vehicle and keep one identity.
+  details:
+    objectives:
+    - List what is checked at a handoff
+    - Explain why cargo is not recounted
+    - Read a bill of lading
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: What happens at a handoff
+    body:
+    - Two people check the seal, the count and the condition, then both sign. Responsibility passes from one carrier to the next.
+    - The bill of lading stays the same. The vehicle, the driver and the carrier can all change.
+    key_terms:
+    - term: Handoff
+      definition: The moment responsibility changes.
+    see_also:
+    - /freight
+  - slug: worked-example
+    title: Truck, train, truck
+    body:
+    - A 12-ton load goes 40 miles by truck, 600 by rail and 60 by truck.
+    - There is 1 shipment, 3 legs and 2 transfers. The cargo is 12 tons from start to finish, never 36.
+    key_terms: []
+    see_also:
+    - /encyclopedia/container
+  quiz:
+  - q: Three legs have how many transfers?
+    options:
+    - '2'
+    - '3'
+    - '4'
+    answer: 0
+    explain: There is one transfer between each pair of legs.
+  - q: The box is moved to another truck. Is it a new shipment?
+    options:
+    - 'Yes'
+    - 'No'
+    answer: 1
+    explain: The papers and the goods are the same.
+  - q: The count is one pallet short at a handoff. What next?
+    options:
+    - Sign and sort it out later
+    - Write the shortage down before signing
+    answer: 1
+    explain: Once it is signed as complete, the shortage is hard to trace.
+  sources:
+  - ecfr-49
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: freight-accounting
+  name: Tons, ton-miles and value
+  category: Skills
+  level: professional
+  summary: Three freight measures that answer three different questions.
+  details:
+    objectives:
+    - Calculate ton-miles
+    - Pick the right measure
+    - Avoid double counting
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: Three questions
+    body:
+    - Tons tell you how much was moved. Ton-miles tell you how much moving was done. Value tells you what the goods were worth, not what the transport cost.
+    - Heavy, cheap goods lead in tons. Light, costly goods lead in value.
+    key_terms:
+    - term: Ton-mile
+      definition: One ton moved one mile.
+    see_also:
+    - /freight
+  - slug: worked-example
+    title: Working it out
+    body:
+    - 12 tons over 40, 600 and 60 miles is 480 + 7,200 + 720 = 8,400 ton-miles.
+    - Truck did 1,200 and rail did 7,200. Rail had about 86% of the ton-miles and 33% of the legs.
+    key_terms: []
+    see_also:
+    - /lab?model=intermodal-accounting
+  quiz:
+  - q: 20 tons move 150 miles. How many ton-miles?
+    options:
+    - '170'
+    - 3,000
+    - 30,000
+    answer: 1
+    explain: 20 times 150.
+  - q: Which measure suits a study of road wear and fuel use?
+    options:
+    - Value
+    - Ton-miles
+    answer: 1
+    explain: It includes distance.
+  - q: Freight value is $2 billion. Is that what carriers earned?
+    options:
+    - 'Yes'
+    - 'No'
+    answer: 1
+    explain: It is the value of the goods.
+  sources:
+  - faf5-guide
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: dispatch-economics-course
+  name: What a load really leaves
+  category: Skills
+  level: professional
+  summary: Work out revenue, cost and surplus for a load.
+  details:
+    objectives:
+    - Calculate cost for total miles
+    - Separate contribution from surplus
+    - Handle a fuel surcharge correctly
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: Costs follow all the miles
+    body:
+    - Variable costs such as fuel rise with every mile, empty or loaded. Fixed costs such as insurance are owed even if the truck stays parked.
+    - Contribution is revenue minus variable cost. Surplus is what remains after a share of fixed cost.
+    key_terms:
+    - term: Contribution
+      definition: Revenue minus variable cost.
+    - term: Surplus
+      definition: Contribution minus assigned fixed cost.
+    see_also:
+    - /dispatch
+  - slug: worked-example
+    title: Two offers
+    body:
+    - Load A pays $1,800 with 600 loaded and 100 empty miles. At $1.50 a mile and $200 fixed, the surplus is $550.
+    - Load B pays $1,700 with 600 loaded and 20 empty miles. The surplus is $570.
+    - B pays $100 less and leaves $20 more.
+    key_terms: []
+    see_also:
+    - /lab?model=empty-mile-economics
+  quiz:
+  - q: Revenue is $1,000, there are 400 total miles and each costs $1.50. What is the contribution?
+    options:
+    - $400
+    - $600
+    - $1,000
+    answer: 0
+    explain: $1,000 minus $600.
+  - q: An offer says "fuel surcharge included". What do you do?
+    options:
+    - Add the surcharge again
+    - Leave the total alone
+    answer: 1
+    explain: Adding it would count it twice.
+  - q: The variable cost is unknown. What is the surplus?
+    options:
+    - The full revenue
+    - Unknown
+    answer: 1
+    explain: Missing is not zero.
+  sources:
+  - applied-insight-synthetic
+  - ecfr-49
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: passenger-counting-course
+  name: Counting passengers fairly
+  category: Skills
+  level: professional
+  summary: Boardings, journeys and passenger-miles side by side.
+  details:
+    objectives:
+    - Convert between boardings and journeys when transfers are known
+    - Explain why modes are not added
+    - Judge a ridership claim
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: Count what, exactly?
+    body:
+    - Transit counts boardings. Airlines count enplanements. Neither is a count of people.
+    - Agencies estimate journeys from surveys or transfer data. Without that, a boarding total cannot be turned into journeys.
+    key_terms:
+    - term: Linked trip
+      definition: One whole journey.
+    see_also:
+    - /passengers
+  - slug: worked-example
+    title: Same people, different totals
+    body:
+    - 'Four travelers use a bus and a train: 4 journeys, 8 boardings, 40 passenger-miles.'
+    - 'On a direct bus of the same length: 4 journeys, 4 boardings, 40 passenger-miles.'
+    - Boardings halved. Travel did not change.
+    key_terms: []
+    see_also:
+    - /lab?model=passenger-counting
+  quiz:
+  - q: Which figure stayed the same when the direct bus replaced the transfer?
+    options:
+    - Boardings
+    - Passenger-miles
+    answer: 1
+    explain: The distance traveled did not change.
+  - q: Can you add airline enplanements to transit boardings?
+    options:
+    - 'Yes'
+    - 'No'
+    answer: 1
+    explain: They describe very different events.
+  - q: Boardings are 10,000 and transfers are unknown. How many people traveled?
+    options:
+    - 5,000
+    - 10,000
+    - We cannot say
+    answer: 2
+    explain: The count alone does not show it.
+  sources:
+  - fta-ntd-annual
+  - faa-enplanements
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: trade-and-transport
+  name: Trade and transport
+  category: Skills
+  level: professional
+  summary: How imports and exports appear in transport data.
+  details:
+    objectives:
+    - Tell trade value from transport cost
+    - Explain the domestic part of an import trip
+    - Spot a double count
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: Where the border fits
+    body:
+    - An import may cross an ocean by ship and then the country by rail and truck. Trade data values the goods at the border. Freight data may cover only the domestic
+      part.
+    - So trade value and freight tons can move in different directions.
+    key_terms:
+    - term: Transborder freight
+      definition: Trade with Canada and Mexico, by mode.
+    see_also:
+    - /economy
+  - slug: worked-example
+    title: One imported load
+    body:
+    - Machines worth $400,000 arrive by ship, go 700 miles by rail and 30 by truck.
+    - Trade data shows $400,000 once. Domestic freight data counts the tons once and adds ton-miles for 730 miles.
+    key_terms: []
+    see_also:
+    - /freight
+  quiz:
+  - q: Does trade value tell you the freight bill?
+    options:
+    - 'Yes'
+    - 'No'
+    answer: 1
+    explain: It is the value of the goods.
+  - q: An import moves by rail and then by truck inside the country. How often are its tons counted in total tons?
+    options:
+    - Once
+    - Twice
+    answer: 0
+    explain: It is one shipment.
+  - q: Trade value rose 8%, and prices rose 8%. What happened to volume?
+    options:
+    - It rose 8%
+    - It may not have changed
+    answer: 1
+    explain: The price change could explain it all.
+  sources:
+  - census-trade
+  - faf5-guide
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: economic-statistics
+  name: Reading economic statistics
+  category: Skills
+  level: beginner
+  summary: Averages, medians, index numbers and prices.
+  details:
+    objectives:
+    - Tell an average from a median
+    - Read an index
+    - Use constant dollars for trends
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: Four habits
+    body:
+    - Check the unit. Check the period. Check who is left out. Check whether money is adjusted for inflation.
+    - An index shows change from a base year. An index of 120 means 20% above the base. It does not mean 120 of anything.
+    key_terms:
+    - term: Median
+      definition: The middle value.
+    - term: Index
+      definition: A number that shows change from a base period.
+    see_also:
+    - /economy
+  - slug: worked-example
+    title: Average or median
+    body:
+    - Five drivers earn $40,000, $45,000, $50,000, $55,000 and $160,000.
+    - The average is $70,000. The median is $50,000. The median is closer to what most of them earn.
+    key_terms: []
+    see_also:
+    - /workforce
+  quiz:
+  - q: Pay is 30, 40 and 80. What is the median?
+    options:
+    - '40'
+    - '50'
+    - '80'
+    answer: 0
+    explain: It is the middle value. The average is 50.
+  - q: An index goes from 100 to 110. What is the change?
+    options:
+    - 10%
+    - 110%
+    answer: 0
+    explain: It is 10% above the base.
+  - q: Which suits a 20-year trend in spending?
+    options:
+    - Current dollars
+    - Constant dollars
+    answer: 1
+    explain: Constant dollars remove inflation.
+  sources:
+  - bls-api
+  - bts-tet
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: transport-careers
+  name: Work in transportation
+  category: Skills
+  level: beginner
+  summary: Jobs, pay and routes into the sector.
+  details:
+    objectives:
+    - Name jobs beyond driving
+    - Read employment data by industry and occupation
+    - Know what the data leaves out
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: Industry and occupation
+    body:
+    - Industry data counts everyone who works for a transport business, including its accountants. Occupation data counts people by what they do, including truck
+      drivers who work for shops.
+    - Self-employed drivers and postal workers are often missing from private-employer data.
+    key_terms:
+    - term: Occupation
+      definition: What a person does.
+    - term: Industry
+      definition: What the employer mainly does.
+    see_also:
+    - /workforce
+  - slug: worked-example
+    title: Counting a driver
+    body:
+    - Lee drives a truck for a supermarket chain. Occupation data counts Lee as a truck driver. Industry data counts Lee in retail.
+    - Neither is wrong. They answer different questions.
+    key_terms: []
+    see_also:
+    - /ecosystem
+  quiz:
+  - q: A mechanic works for a bus company. Which industry?
+    options:
+    - Transportation
+    - Repair
+    answer: 0
+    explain: Industry follows the employer.
+  - q: Do private-employer counts include self-employed drivers?
+    options:
+    - 'Yes'
+    - 'No'
+    answer: 1
+    explain: They cover employees of private employers.
+  - q: Can you add the two counts?
+    options:
+    - 'Yes'
+    - 'No'
+    answer: 1
+    explain: Many people are in both.
+  sources:
+  - bls-qcew
+  - bls-api
+  - onet-drivers
+  - onet-dispatchers
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: energy-and-transport
+  name: Energy and transport
+  category: Skills
+  level: beginner
+  summary: Why each sector depends on the other.
+  details:
+    objectives:
+    - Give an example in each direction
+    - Tell fuel use from fuel carried
+    - Read a fuel price chart
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: Two-way dependence
+    body:
+    - Trucks, planes and ships burn fuel. Pipelines, trains and ships also carry fuel. A problem on one side can reach the other.
+    - 'Batteries change part of the picture: vehicles then depend on the power grid.'
+    key_terms:
+    - term: Fuel surcharge
+      definition: A charge that follows the diesel price.
+    see_also:
+    - /dependencies
+  - slug: worked-example
+    title: What a price change does
+    body:
+    - A truck gets 6.5 miles a gallon. At $4.00 a gallon, 650 miles use 100 gallons and cost $400.
+    - At $4.50 the same trip costs $450. A fuel surcharge is one way to share that change.
+    key_terms: []
+    see_also:
+    - /economy
+  quiz:
+  - q: A truck gets 7 miles a gallon. How much fuel for 350 miles?
+    options:
+    - 50 gallons
+    - 70 gallons
+    answer: 0
+    explain: 350 divided by 7.
+  - q: A pipeline moves gasoline. Is that fuel use by transport?
+    options:
+    - 'Yes'
+    - No, it is freight
+    answer: 1
+    explain: The gasoline is cargo.
+  - q: Does an electric bus end dependence on energy?
+    options:
+    - 'Yes'
+    - 'No'
+    answer: 1
+    explain: It depends on electricity instead.
+  sources:
+  - cisa-energy-sector
+  - bts-mts
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: environmental-accounting
+  name: Counting emissions fairly
+  category: Skills
+  level: professional
+  summary: Match emissions to the same activity, boundary and year.
+  details:
+    objectives:
+    - Calculate an intensity
+    - List what a boundary includes
+    - Reject an unfair comparison
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: Same boundary, same activity
+    body:
+    - An intensity divides emissions by activity, for example kilograms per ton-mile. Both numbers must cover the same trips, the same year and the same gases.
+    - Fuel burned in the vehicle is one boundary. Making the fuel or the electricity is another. State which one you used.
+    key_terms:
+    - term: CO2e
+      definition: Several greenhouse gases expressed as the same warming effect as carbon dioxide.
+    see_also:
+    - /environment
+  - slug: worked-example
+    title: A made-up fleet
+    body:
+    - 240 kg of CO2e over 1,200 short ton-miles is 0.2 kg per ton-mile.
+    - This is a teaching number. It is not a published factor and must not be used for a real fleet.
+    key_terms: []
+    see_also:
+    - /freight
+  quiz:
+  - q: 300 kg over 1,000 ton-miles gives what intensity?
+    options:
+    - 0.3 kg per ton-mile
+    - 3 kg per ton-mile
+    answer: 0
+    explain: 300 divided by 1,000.
+  - q: One figure counts tailpipe emissions, and the other includes making the fuel. Compare them?
+    options:
+    - 'Yes'
+    - 'No'
+    answer: 1
+    explain: The boundaries differ.
+  - q: Is a mode's share of national emissions an intensity?
+    options:
+    - 'Yes'
+    - 'No'
+    answer: 1
+    explain: A share has no activity in it.
+  sources:
+  - epa-transport-ghg
+  - epa-factors
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: accessible-transport
+  name: Accessible transport
+  category: Skills
+  level: beginner
+  summary: What makes a whole trip possible for everyone.
+  details:
+    objectives:
+    - Follow a trip step by step
+    - Name three accessibility features
+    - Explain paratransit
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: A trip is a chain
+    body:
+    - Finding information, reaching the stop, boarding, riding, changing and arriving all have to work. One broken elevator can stop the whole trip.
+    - Accessible design also helps people with luggage, strollers or tired legs.
+    key_terms:
+    - term: Paratransit
+      definition: Booked service for people who cannot use fixed routes.
+    see_also:
+    - /passengers
+  - slug: worked-example
+    title: Checking one trip
+    body:
+    - Jo uses a wheelchair. The bus has a ramp, but the stop has no paved area. Jo cannot board.
+    - The bus counts as accessible. The trip is not.
+    key_terms: []
+    see_also:
+    - /regulations/transit-ada
+  quiz:
+  - q: Every bus has a ramp. Is every trip accessible?
+    options:
+    - 'Yes'
+    - 'No'
+    answer: 1
+    explain: Stops, sidewalks and information matter too.
+  - q: A delay is announced only by loudspeaker. Who is left out?
+    options:
+    - People who are deaf or hard of hearing
+    - Nobody
+    answer: 0
+    explain: Give the same message on screens.
+  - q: Is paratransit the same as a taxi?
+    options:
+    - 'Yes'
+    - 'No'
+    answer: 1
+    explain: It is a public service with legal requirements.
+  sources:
+  - ecfr-49
+  - access-board-vehicles
+  - access-board-prowag
+  - ada-title-ii
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: safety-culture
+  name: Safety culture
+  category: Skills
+  level: beginner
+  summary: Why people who report problems prevent accidents.
+  details:
+    objectives:
+    - Describe a reporting culture
+    - Explain a trend review
+    - Learn from a real investigation
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: Finding problems early
+    body:
+    - Most accidents have warning signs. In a good safety culture people report them, someone replies, and repeated problems are looked at together.
+    - Punishing honest mistakes makes the reports stop. It does not make the mistakes stop.
+    key_terms:
+    - term: Near miss
+      definition: An event that could have caused harm but did not.
+    see_also:
+    - /safety
+  - slug: worked-example
+    title: A pattern nobody joined up
+    body:
+    - Investigators of a 2021 subway derailment found that staff knew of earlier wheel problems, but the organization had not analyzed the trend.
+    - Each defect was handled as a single repair. Together they were a warning.
+    key_terms: []
+    see_also:
+    - /cases/metrorail-derailment-2021
+  quiz:
+  - q: Reports fall to zero. Is that good news?
+    options:
+    - 'Yes'
+    - Not necessarily
+    answer: 1
+    explain: People may have stopped reporting.
+  - q: Three similar defects in a month. What next?
+    options:
+    - Repair each one
+    - Repair them and look for a common cause
+    answer: 1
+    explain: A pattern needs its own review.
+  - q: Who should get a reply to a report?
+    options:
+    - The person who made it
+    - Nobody
+    answer: 0
+    explain: A reply shows that reporting is worth it.
+  sources:
+  - faa-sms
+  - ntsb-rrd22lr001
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: cyber-governance
+  name: Cyber basics for transport managers
+  category: Skills
+  level: professional
+  summary: What a manager should ask for, without technical detail.
+  details:
+    objectives:
+    - Use the six CSF functions
+    - Ask for evidence
+    - Set priorities for a small organization
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: Six functions
+    body:
+    - Govern, Identify, Protect, Detect, Respond and Recover. A manager does not need to configure anything, but should ask who owns each one and how they know that
+      it works.
+    - Start with multi-factor sign-in, offline backups and a tested manual procedure.
+    key_terms:
+    - term: CSF
+      definition: The NIST Cybersecurity Framework.
+    see_also:
+    - /defense
+  - slug: worked-example
+    title: Asking for evidence
+    body:
+    - A manager asks, "Are we backed up?" and hears "Yes."
+    - A better question is, "When did we last restore dispatch records, and how long did it take?" The answer can be checked.
+    key_terms: []
+    see_also:
+    - /assessment
+  quiz:
+  - q: Which is evidence?
+    options:
+    - '"We are secure"'
+    - A dated restore report
+    answer: 1
+    explain: It can be checked.
+  - q: Which function covers who is accountable?
+    options:
+    - Govern
+    - Detect
+    answer: 0
+    explain: Govern covers roles, policy and oversight.
+  - q: Is CSF 2.0 a law?
+    options:
+    - 'Yes'
+    - No, it is voluntary guidance
+    answer: 1
+    explain: A contract or rule may still require it.
+  sources:
+  - nist-csf-2
+  - cisa-cpg
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: vendor-assurance
+  name: Checking suppliers
+  category: Skills
+  level: professional
+  summary: How to know what a supplier failure would do to you.
+  details:
+    objectives:
+    - Rank suppliers by impact
+    - Ask four key questions
+    - Plan a fallback
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: Four questions
+    body:
+    - What stops if this supplier stops? How fast will they tell us? Can we get our data out? What do we do in the meantime?
+    - A supplier can be small and still be critical.
+    key_terms:
+    - term: Fallback
+      definition: What you do when the usual way is not available.
+    see_also:
+    - /defense/supplier-register
+  - slug: worked-example
+    title: Two suppliers
+    body:
+    - Supplier A provides office coffee. Supplier B provides the phone app that records deliveries.
+    - B costs less than A, but B stops billing within a day. B needs a fallback and a test.
+    key_terms: []
+    see_also:
+    - /continuity/supplier-fallback
+  quiz:
+  - q: What decides whether a supplier is critical?
+    options:
+    - How much you spend
+    - What stops without them
+    answer: 1
+    explain: Impact matters more than cost.
+  - q: A supplier says it has never had an outage. Do you still need a fallback?
+    options:
+    - 'Yes'
+    - 'No'
+    answer: 0
+    explain: The past does not guarantee the future.
+  - q: When should you test the data export?
+    options:
+    - Before you need it
+    - During the outage
+    answer: 0
+    explain: During an outage it may not work.
+  sources:
+  - nist-sp-800-161
+  - cisa-july-2024
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: data-quality
+  name: Trusting your data
+  category: Skills
+  level: professional
+  summary: Duplicates, gaps and corrections in transport records.
+  details:
+    objectives:
+    - Find duplicates by ID
+    - Treat missing values correctly
+    - Correct without erasing
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: Three rules
+    body:
+    - Compare IDs, not descriptions. Leave a missing value empty and say why. Keep the old version when you correct a record.
+    - An empty cell can mean withheld, unavailable or not yet reported. A zero means that someone measured none.
+    key_terms:
+    - term: Duplicate
+      definition: The same event recorded more than once.
+    see_also:
+    - /defense/duplicate-check
+  - slug: worked-example
+    title: Three messages, two deliveries
+    body:
+    - The system receives delivery messages D-1, D-2 and D-1 again. There are two deliveries.
+    - If the second D-1 has a different time, keep both and ask someone to check. Do not choose one silently.
+    key_terms: []
+    see_also:
+    - /sources
+  quiz:
+  - q: A state shows a blank. Should you add it as zero?
+    options:
+    - 'Yes'
+    - 'No'
+    answer: 1
+    explain: Blank is not zero.
+  - q: Two messages have one ID. How many deliveries?
+    options:
+    - '1'
+    - '2'
+    answer: 0
+    explain: It is one event reported twice.
+  - q: How should a wrong receipt be fixed?
+    options:
+    - Overwrite it
+    - Add a corrected version and keep the first
+    answer: 1
+    explain: The history shows what changed and why.
+  sources:
+  - nist-csf-2
+  - bls-qcew
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: continuity-planning
+  name: Working through an outage
+  category: Skills
+  level: professional
+  summary: Paper intake, backlogs and recovery.
+  details:
+    objectives:
+    - Estimate a backlog
+    - Decide how fast it will clear
+    - Plan a manual intake
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: A backlog keeps growing
+    body:
+    - If 15 receipts arrive each day and you can process 10, the pile grows by 5 a day. It does not matter how hard people work.
+    - After the system is back, you need spare capacity, or the pile never shrinks.
+    key_terms:
+    - term: Backlog
+      definition: Work that has arrived but is not finished.
+    see_also:
+    - /continuity
+  - slug: worked-example
+    title: Four slow days
+    body:
+    - You start with 30 receipts. 15 arrive each day and 10 are processed, for 4 days. You end with 50.
+    - Then you can process 25 a day. The pile falls by 10 a day and clears in 5 days.
+    key_terms: []
+    see_also:
+    - /lab?model=paperwork-continuity
+  quiz:
+  - q: Start at 20, 12 arrive and 8 are done each day. What is left after 5 days?
+    options:
+    - '40'
+    - '20'
+    - '60'
+    answer: 0
+    explain: 20 plus 5 times 4.
+  - q: Capacity equals arrivals. When does the backlog clear?
+    options:
+    - In 5 days
+    - Never
+    answer: 1
+    explain: It stays the same size.
+  - q: Seven receipts are deferred. Are they done?
+    options:
+    - 'Yes'
+    - 'No'
+    answer: 1
+    explain: They stay in the count until they are finished.
+  sources:
+  - nist-sp-800-34
+  - ready-continuity
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: network-thinking
+  name: Thinking in networks
+  category: Skills
+  level: professional
+  summary: Read a dependency map without overclaiming.
+  details:
+    objectives:
+    - Read the direction of a link
+    - Tell a link from a cause
+    - Say what a map cannot show
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: What a link means
+    body:
+    - 'A link says that one thing provides something to another. The direction matters: energy supplies fuel to transportation is a different claim from the reverse.'
+    - A two-way link needs evidence for each direction.
+    key_terms:
+    - term: Dependency
+      definition: A need for something that another party provides.
+    see_also:
+    - /dependencies
+  - slug: worked-example
+    title: Two claims, one line
+    body:
+    - '"Energy supplies transportation" is supported by the energy sector''s own description. "Transportation supplies energy" needs its own support, such as fuel
+      being delivered by pipeline, rail and ship.'
+    - A map with many links does not show which one matters most. That would need data about size and timing.
+    key_terms: []
+    see_also:
+    - /cases
+  quiz:
+  - q: A sector has the most links. Is it the most important?
+    options:
+    - 'Yes'
+    - The map does not show that
+    answer: 1
+    explain: Counting links is not measuring importance.
+  - q: There is evidence for A to B only. Draw it both ways?
+    options:
+    - 'Yes'
+    - 'No'
+    answer: 1
+    explain: Each direction needs evidence.
+  - q: Why does this Atlas leave out real sites?
+    options:
+    - To avoid showing weak points
+    - To save space
+    answer: 0
+    explain: It uses sector-level links and made-up examples.
+  sources:
+  - cisa-sectors
+  - cisa-energy-sector
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: uncertainty
+  name: Living with uncertainty
+  category: Skills
+  level: professional
+  summary: Estimates, revisions and honest ranges.
+  details:
+    objectives:
+    - Tell an estimate from a count
+    - Explain a revision
+    - Refuse an invalid trend
+    further_reading: []
+  modules:
+  - slug: main-idea
+    title: Not all numbers are equal
+    body:
+    - Some figures are counts. Some come from surveys. Freight flows are modeled. A good source says which.
+    - Revisions are normal. New data replaces early estimates. An older download may no longer match.
+    key_terms:
+    - term: Vintage
+      definition: The edition of a dataset.
+    see_also:
+    - /sources
+  - slug: worked-example
+    title: Two editions
+    body:
+    - Edition 4 of a freight model gives 100 for 2012. Edition 5, with a new base year and new methods, gives 115 for 2017.
+    - You cannot say that freight grew by 15%. Some or all of the change may come from the method.
+    key_terms: []
+    see_also:
+    - /freight
+  quiz:
+  - q: Two editions use different base years. Can you join them?
+    options:
+    - 'Yes'
+    - 'No'
+    answer: 1
+    explain: The method changed as well as the world.
+  - q: A published figure changed last month. Was the first one a mistake?
+    options:
+    - Always
+    - Not necessarily
+    answer: 1
+    explain: It may have been an early estimate.
+  - q: What should go with a modeled figure?
+    options:
+    - A note that it is an estimate
+    - Nothing
+    answer: 0
+    explain: Readers need to know how it was made.
+  sources:
+  - nist-tn1297
+  - faf5-guide
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'

@@ -1,0 +1,296 @@
+table: threat_categories
+items:
+- slug: ransomware
+  name: Ransomware
+  category: Administrative and data threats
+  summary: Criminals lock files or copy data and demand payment.
+  details:
+    what_it_can_do:
+    - Dispatch, billing and payroll records become unavailable
+    - Private data may be published
+    - Staff fall back to paper
+    how_to_prevent_it:
+    - Keep offline backups
+    - Require multi-factor sign-in
+    - Patch systems that face the internet
+    how_to_notice_it:
+    - Many files change at once
+    - Backup jobs fail
+    - Users cannot open shared files
+    first_response:
+    - Disconnect affected computers but do not wipe them
+    - Call the incident lead and preserve evidence
+    - Move to the manual intake procedure
+    what_staff_should_know: Report anything odd straight away. Early reports limit the damage.
+  sources:
+  - cisa-ransomware
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: phishing
+  name: Phishing and fake messages
+  category: Administrative and data threats
+  summary: Messages that pretend to come from a customer, broker, agency or colleague.
+  details:
+    what_it_can_do:
+    - Stolen passwords
+    - Payments sent to the wrong account
+    - Customers misled in the organization's name
+    how_to_prevent_it:
+    - Use sign-in methods that resist phishing
+    - Confirm changes to bank details by phone
+    - Publish how you will and will not contact customers
+    how_to_notice_it:
+    - Reports from staff and customers
+    - Sign-ins from unusual places
+    first_response:
+    - Reset the account and end its sessions
+    - Tell anyone who may have received the message
+    what_staff_should_know: A real partner will not mind if you call back on a known number.
+  sources:
+  - cisa-cpg
+  - ic3-toll
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: account-takeover
+  name: Stolen or shared accounts
+  category: Administrative and data threats
+  summary: Someone uses a real account without permission.
+  details:
+    what_it_can_do:
+    - Private rates or customer records are seen
+    - Loads or payment details are changed
+    how_to_prevent_it:
+    - One account per person
+    - Remove access on the day someone leaves
+    - Require multi-factor sign-in
+    how_to_notice_it:
+    - Sign-ins at odd hours
+    - Several people active on one account
+    first_response:
+    - Lock the account
+    - Review what it opened and changed
+    what_staff_should_know: Sharing a password means sharing the blame.
+  sources:
+  - nist-sp-800-63
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: freight-identity-fraud
+  name: Freight identity fraud
+  category: Administrative and data threats
+  summary: Someone poses as a real carrier or broker in order to obtain a load or a payment.
+  details:
+    what_it_can_do:
+    - Lost goods
+    - Payment to the wrong party
+    - A damaged reputation for the business that was copied
+    how_to_prevent_it:
+    - Check a new partner against official registration records
+    - Call the number on the official record, not the one in the message
+    - Use two people for changes to payment details
+    how_to_notice_it:
+    - Contact details that changed recently
+    - Pressure to skip checks
+    first_response:
+    - Stop the tender or payment
+    - Report to the real business and to the authorities
+    what_staff_should_know: A rushed request is a reason to slow down.
+  sources:
+  - ecfr-49
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: records-unavailable
+  name: Records unavailable
+  category: Administrative and data threats
+  summary: The systems that hold loads, receipts or schedules cannot be reached, whatever the cause.
+  details:
+    what_it_can_do:
+    - Work continues but cannot be recorded or billed
+    - A backlog builds up every day
+    - Customers get different answers
+    how_to_prevent_it:
+    - Keep a manual intake procedure
+    - Test restores
+    - Know the order in which systems should come back
+    how_to_notice_it:
+    - Monitoring alerts
+    - Staff reports
+    first_response:
+    - Declare the outage and note the time
+    - Start paper intake
+    - Publish one status message
+    what_staff_should_know: Write down the time, the shipment number and who signed. The rest can be added later.
+  sources:
+  - nist-sp-800-34
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: corrupted-records
+  name: Wrong or altered records
+  category: Administrative and data threats
+  summary: Data is changed by mistake, by a fault or on purpose.
+  details:
+    what_it_can_do:
+    - Invoices do not match receipts
+    - Decisions are based on wrong figures
+    how_to_prevent_it:
+    - Limit who can edit records
+    - Keep every version
+    - Check totals against an independent source
+    how_to_notice_it:
+    - Totals that do not match
+    - Records changed after they were approved
+    first_response:
+    - Keep both versions
+    - Ask an independent reviewer to decide
+    what_staff_should_know: Do not fix a mismatch quietly. Record it.
+  sources:
+  - nist-sp-800-53
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: supplier-outage
+  name: Supplier or cloud outage
+  category: Administrative and data threats
+  summary: A software, network or data supplier stops working.
+  details:
+    what_it_can_do:
+    - Several customers are affected at the same time
+    - The organization cannot fix the cause itself
+    how_to_prevent_it:
+    - Know which services depend on which supplier
+    - Agree notice and support terms
+    - Keep an export of essential records
+    how_to_notice_it:
+    - Supplier status pages
+    - Failed connections
+    first_response:
+    - Move to the fallback
+    - Check for scams that use the outage as bait
+    what_staff_should_know: An outage is not always an attack. Say what is known.
+  sources:
+  - nist-sp-800-161
+  - cisa-july-2024
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: software-supply-chain
+  name: Weakness in supplied software
+  category: Administrative and data threats
+  summary: A flaw or unwanted change arrives in software that the organization trusts.
+  details:
+    what_it_can_do:
+    - Many systems are affected by one component
+    - It is hard to know where the component is used
+    how_to_prevent_it:
+    - Ask suppliers for a list of components
+    - Roll updates out in stages
+    how_to_notice_it:
+    - Supplier notices
+    - The federal list of flaws known to be in use
+    first_response:
+    - Find where it is used
+    - Apply the fix in order of importance
+    what_staff_should_know: Install software only from approved sources.
+  sources:
+  - cisa-sbom
+  - cisa-kev
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: insider-misuse
+  name: Misuse by insiders
+  category: Administrative and data threats
+  summary: Someone with permission uses it wrongly, on purpose or not.
+  details:
+    what_it_can_do:
+    - Private records are copied
+    - Payments or credits are changed
+    how_to_prevent_it:
+    - Separate duties
+    - Give only the access that a role needs
+    how_to_notice_it:
+    - Large exports
+    - Changes made outside normal duties
+    first_response:
+    - Remove access
+    - Involve HR and legal before confronting anyone
+    what_staff_should_know: Rules about access protect staff as well as customers.
+  sources:
+  - nist-sp-800-53
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: privacy-loss
+  name: Exposure of personal data
+  category: Administrative and data threats
+  summary: Trip records, addresses, medical needs or payroll details are seen by the wrong people.
+  details:
+    what_it_can_do:
+    - Harm to passengers, drivers or customers
+    - Legal duties to notify
+    how_to_prevent_it:
+    - Collect less
+    - Delete on schedule
+    - Publish only totals that cannot identify anyone
+    how_to_notice_it:
+    - Files shared too widely
+    - Reports with very small groups
+    first_response:
+    - Contain the exposure
+    - Get legal advice on notification
+    what_staff_should_know: A trip history can identify a person even without a name.
+  sources:
+  - nist-privacy
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: single-person-dependency
+  name: Reliance on one person
+  category: Administrative and data threats
+  summary: Only one person knows how a job or system works.
+  details:
+    what_it_can_do:
+    - An absence stops the work
+    - Mistakes are not noticed
+    how_to_prevent_it:
+    - Write the procedure down
+    - Cross-train
+    - Have a deputy for each key role
+    how_to_notice_it:
+    - Work piles up during holidays
+    first_response:
+    - Use the written procedure
+    - Ask the supplier for help
+    what_staff_should_know: If only you can do it, teach someone else this month.
+  sources:
+  - ready-continuity
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: misinformation-during-outage
+  name: Confusing or false information during an outage
+  category: Administrative and data threats
+  summary: Customers receive different, late or fake messages while a service is down.
+  details:
+    what_it_can_do:
+    - Missed trips and deliveries
+    - Scammers copy the organization
+    how_to_prevent_it:
+    - Prepare message templates
+    - Name one source of truth
+    how_to_notice_it:
+    - Conflicting posts
+    - Rising call volume
+    first_response:
+    - Publish what is known, what is not and when the next update will come
+    what_staff_should_know: Send questions to the status page instead of guessing.
+  sources:
+  - ic3-toll
+  - ready-continuity
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'

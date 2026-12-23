@@ -1,0 +1,8 @@
+# Synthetic teaching example. Roles, not companies. Weight = documents passed.
+shipper broker 1
+broker dispatcher 2
+dispatcher carrier 1
+carrier receiving_clerk 1
+receiving_clerk billing_reviewer 1
+carrier billing_reviewer 1
+billing_reviewer shipper 1

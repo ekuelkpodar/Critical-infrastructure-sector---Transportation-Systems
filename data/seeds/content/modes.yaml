@@ -1,0 +1,549 @@
+table: transport_modes
+items:
+- slug: aviation
+  name: Aviation
+  category: Freight and passengers
+  position: 1
+  summary: Airlines, airports, air traffic services and the businesses that support flying.
+  details:
+    visitor_question: Why can one traveler account for multiple enplanements?
+    answer: An enplanement is one person boarding one flight. Someone who changes planes boards twice, so one trip can be two enplanements. A return trip with a connection
+      each way can be four.
+    service_users:
+    - People traveling for work, family and leisure
+    - Businesses shipping light, urgent or high-value goods
+    - Communities that rely on air links for medical care and supplies
+    operator_roles:
+    - 'Airline: sells seats or cargo space and operates the flight'
+    - 'Airport operator: runs the terminals and airfield'
+    - 'Air navigation provider: keeps aircraft safely apart'
+    - 'Ground handler: loads bags, freight and fuel'
+    - 'Repair station: maintains aircraft and parts'
+    occupations:
+    - Pilots and flight attendants
+    - Air traffic controllers
+    - Aircraft mechanics
+    - Reservation, ramp and customer service staff
+    ownership_models:
+    - Investor-owned airlines
+    - Airports run by cities, counties, states or public authorities
+    - A federal air navigation service
+    revenue_categories:
+    - Passenger fares
+    - Bag, seat and change fees
+    - Cargo and mail charges
+    - Airport rents, landing fees and concessions
+    cost_categories:
+    - Labor
+    - Fuel
+    - Aircraft ownership or leases
+    - Maintenance
+    - Airport and navigation charges
+    terminology:
+    - 'Enplanement :: One passenger boarding one flight.'
+    - 'Load factor :: The share of available seat-miles that were filled by paying passengers.'
+    - 'Belly cargo :: Freight carried under the floor of a passenger flight.'
+    oversight:
+    - The Federal Aviation Administration certifies aircraft, people and operators, and runs air traffic services.
+    - The Transportation Security Administration covers security.
+    - The Department of Transportation covers economic and consumer rules.
+    technology:
+    - Reservation and departure systems
+    - Aeronautical information services
+    - Electronic flight and maintenance records
+    accessibility: Airlines and airports have duties to passengers with disabilities, covering boarding help, mobility aids, communication and accessible facilities.
+      The main airline rule is 14 CFR Part 382.
+    dependencies:
+    - Energy for fuel and electricity
+    - Communications and timing
+    - Weather and aeronautical information
+    - Critical manufacturing for aircraft and parts
+    continuity_practices:
+    - Keep a paper or offline way to issue essential notices
+    - Rebook and inform passengers from one agreed script
+    - Practice restoring schedules in stages
+    primary_references:
+    - faa-enplanements
+    - ecfr-14
+    indicator:
+      metric: airline-enplanements
+      entity: service:airline-total
+  sources:
+  - cisa-transportation
+  - faa-enplanements
+  - ecfr-14
+  - bts-mts
+  - applied-insight-editorial
+  related:
+  - RELATED_TO sector:transportation-systems
+  last_verified: '2026-12-23'
+- slug: highway-motor-carrier
+  name: Highway and motor carrier
+  category: Freight and passengers
+  position: 2
+  summary: Roads, bridges, trucks, buses and cars, along with the companies and drivers who use them.
+  details:
+    visitor_question: Which miles earn revenue and which still cost money?
+    answer: A truck is usually paid for loaded miles. It also drives empty to reach the next pickup, and those miles still use fuel, tires and driver time. A rate
+      that looks good per loaded mile can look poor per total mile.
+    service_users:
+    - Shippers and receivers of almost every kind of goods
+    - Drivers, passengers and people walking or cycling
+    - Emergency services and local businesses
+    operator_roles:
+    - 'Shipper: offers the freight'
+    - 'Broker: arranges a carrier for payment'
+    - 'Motor carrier: takes responsibility for moving the load'
+    - 'Dispatcher: matches loads, drivers and hours'
+    - 'Receiver: checks and signs for the goods'
+    - 'Road agency: builds and maintains the road'
+    occupations:
+    - Heavy and light truck drivers
+    - Dispatchers
+    - Diesel technicians
+    - Freight agents and brokers
+    - Highway maintenance workers
+    ownership_models:
+    - For-hire carriers
+    - Private fleets run by manufacturers and retailers
+    - Owner-operators, who may lease on to a carrier
+    - Public ownership of most roads
+    revenue_categories:
+    - Line-haul charges
+    - Fuel surcharge
+    - Accessorial charges such as detention
+    - Tolls, fuel taxes and registration fees for road agencies
+    cost_categories:
+    - Driver pay
+    - Fuel
+    - Truck and trailer payments
+    - Insurance
+    - Tires, repairs and tolls
+    terminology:
+    - 'Deadhead :: Miles driven without a paying load.'
+    - 'Line haul :: The charge for moving freight between two points, before extras.'
+    - 'Truckload :: One shipment that fills, or pays for, the whole trailer.'
+    oversight:
+    - The Federal Motor Carrier Safety Administration sets safety rules for interstate carriers, including hours of service.
+    - The Federal Highway Administration works with states, which own most major roads.
+    - States license drivers and vehicles.
+    technology:
+    - Transportation management systems
+    - Electronic logging devices
+    - Telematics
+    - Electronic proof of delivery
+    accessibility: Accessibility covers accessible buses, kerb ramps, crossings and public notices. The Access Board publishes guidelines for vehicles and for the
+      public right-of-way.
+    dependencies:
+    - Energy for diesel, gasoline and charging
+    - Communications for dispatch and records
+    - Financial services for fuel cards, factoring and payment
+    - Critical manufacturing for vehicles and parts
+    continuity_practices:
+    - Keep a printed load sheet for every load on the road
+    - Agree how drivers report delivery when the app is down
+    - Reconcile paper records before invoicing
+    primary_references:
+    - ecfr-49
+    - bts-mts
+    indicator:
+      metric: vehicle-miles
+      entity: mode:highway-motor-carrier
+  sources:
+  - cisa-transportation
+  - ecfr-49
+  - bts-mts
+  - usc-49-13102
+  - access-board-vehicles
+  - applied-insight-editorial
+  related:
+  - RELATED_TO sector:transportation-systems
+  last_verified: '2026-12-23'
+- slug: maritime
+  name: Maritime transportation
+  category: Freight and passengers
+  position: 3
+  summary: Ships, barges, ferries, ports and waterways that carry goods and people by water.
+  details:
+    visitor_question: Why do container counts, TEUs and cargo weight differ?
+    answer: A container count adds up boxes. A TEU count adjusts for box length, so a 40-foot box counts as two. Weight depends on what is inside, and some boxes
+      are empty. No one of the three can be worked out from another.
+    service_users:
+    - Importers and exporters
+    - Producers of grain, fuels, ores and other bulk goods
+    - Ferry passengers and island communities
+    operator_roles:
+    - 'Ocean or barge carrier: operates the vessel'
+    - 'Port authority: owns or manages port land'
+    - 'Terminal operator: moves cargo between ship and shore'
+    - 'Freight forwarder: arranges shipments and paperwork'
+    - 'Vessel crew and pilots: navigate safely'
+    occupations:
+    - Captains, mates and pilots of water vessels
+    - Sailors and marine oilers
+    - Ship engineers
+    - Port and warehouse workers
+    ownership_models:
+    - Private vessel operators
+    - Public port authorities that lease terminals
+    - Public ferry agencies
+    - Federal upkeep of many channels and locks
+    revenue_categories:
+    - Freight charges per container or per ton
+    - Terminal and handling charges
+    - Passenger fares on ferries
+    - Port leases and dockage
+    cost_categories:
+    - Fuel
+    - Crew
+    - Vessel ownership or charter
+    - Terminal handling
+    - Port and canal charges
+    terminology:
+    - 'TEU :: Twenty-foot equivalent unit. One 20-foot container counts as 1 and one 40-foot container counts as 2.'
+    - 'Verified gross mass :: The weight of a packed container, which the shipper must declare before it is loaded on a ship.'
+    - 'Bill of lading :: The document that records what was handed to the carrier and on what terms.'
+    oversight:
+    - The U.S. Coast Guard covers vessel and port safety and security.
+    - The Federal Maritime Commission covers ocean shipping practices.
+    - The Maritime Administration supports the merchant marine and ports.
+    - The Army Corps of Engineers maintains many channels and locks.
+    technology:
+    - Terminal operating systems
+    - Port community systems
+    - Electronic bills of lading
+    accessibility: Ferries and terminals serve passengers with disabilities. Tides and vessel movement make boarding slopes harder to manage, so clear information
+      and staff help matter.
+    dependencies:
+    - Dams and locks on inland waterways
+    - Energy for fuel and terminal power
+    - Communications
+    - Customs and other government services
+    continuity_practices:
+    - Release cargo from paper lists agreed in advance
+    - Keep gate, yard and billing records that can be matched later
+    - Publish one status page for truckers and shippers
+    primary_references:
+    - imo-vgm
+    - ecfr-46
+    indicator:
+      metric: freight-ton-miles
+      entity: fafmode:water
+    indicator_gap: National container and waterborne tonnage counts are not loaded. The Army Corps of Engineers statistics site refused automated access. To add them,
+      request the national summary table and load national totals only.
+  sources:
+  - cisa-transportation
+  - imo-vgm
+  - ecfr-46
+  - faf5
+  - bic
+  - applied-insight-editorial
+  related:
+  - RELATED_TO sector:transportation-systems
+  last_verified: '2026-12-23'
+- slug: mass-transit-passenger-rail
+  name: Mass transit and passenger rail
+  category: Passengers
+  position: 4
+  summary: Buses, subways, light rail, commuter rail, ferries, demand-response service and intercity trains.
+  details:
+    visitor_question: Why is a boarding different from a complete journey?
+    answer: Transit agencies count a boarding every time someone gets on a vehicle. A journey is the whole trip from start to finish. A bus followed by a train is
+      one journey and two boardings.
+    service_users:
+    - People traveling to work, school, shops and care
+    - People who do not or cannot drive
+    - Visitors and event crowds
+    operator_roles:
+    - 'Transit agency: plans and runs service, or pays a contractor to'
+    - 'Bus or train operator: drives the vehicle'
+    - 'Control center staff: manage daily service'
+    - 'Maintenance team: inspects vehicles and track'
+    - 'Customer information staff: explain service and changes'
+    occupations:
+    - Transit and intercity bus drivers
+    - Rail operators and conductors
+    - Mechanics and track workers
+    - Schedulers and customer service staff
+    ownership_models:
+    - City, county, regional and state agencies
+    - Private contractors working for agencies
+    - A federally chartered intercity rail company
+    revenue_categories:
+    - Fares and passes
+    - Local, state and federal funding
+    - Advertising and property income
+    cost_categories:
+    - Operator pay
+    - Vehicle and track maintenance
+    - Fuel and power
+    - Insurance
+    - Purchased transportation
+    terminology:
+    - 'Unlinked passenger trip :: One boarding of one transit vehicle.'
+    - 'Linked trip :: One journey from start to finish, however many vehicles it uses.'
+    - 'Demand response :: Service that is booked, such as paratransit, instead of running to a timetable.'
+    oversight:
+    - The Federal Transit Administration funds transit and sets safety plan rules.
+    - State safety oversight agencies oversee rail transit.
+    - The Federal Railroad Administration covers commuter and intercity rail safety.
+    technology:
+    - Fare collection systems
+    - Passenger counters
+    - Open schedule data
+    - Service alerts
+    accessibility: The Americans with Disabilities Act requires accessible vehicles and stations and complementary paratransit. Accessible announcements and working
+      lifts decide whether a trip is possible at all.
+    dependencies:
+    - Energy for traction power and fuel
+    - Communications for control and passenger information
+    - Government funding
+    - Emergency services
+    continuity_practices:
+    - Decide in advance who can suspend fare collection
+    - Keep printed timetables and accessible notices ready
+    - Count passengers by an agreed fallback method and label the figures
+    primary_references:
+    - fta-ntd-annual
+    - ecfr-49
+    indicator:
+      metric: transit-boardings
+      entity: ntd:total
+  sources:
+  - cisa-transportation
+  - fta-ntd-annual
+  - ecfr-49
+  - access-board-vehicles
+  - gtfs
+  - applied-insight-editorial
+  related:
+  - RELATED_TO sector:transportation-systems
+  last_verified: '2026-12-23'
+- slug: pipeline
+  name: Pipeline systems
+  category: Freight
+  position: 5
+  summary: Long-distance and local pipelines that move natural gas, crude oil, fuels and other liquids.
+  details:
+    visitor_question: Why is mileage an infrastructure measure rather than a shipment volume?
+    answer: Miles of pipeline show how much of the system exists. They do not show how much moved through it, just as miles of road do not show how many trucks drove
+      by. Volume needs a separate measure such as tons or ton-miles.
+    service_users:
+    - Refiners, producers and fuel distributors
+    - Power generators and factories
+    - Homes and businesses, through local gas utilities
+    operator_roles:
+    - 'Pipeline operator: runs and maintains the line'
+    - 'Shipper: owns the product and pays for transport'
+    - 'Scheduler: agrees which product moves and when'
+    - 'Terminal operator: receives and stores product'
+    - 'Field technician: inspects equipment'
+    occupations:
+    - Pipeline transportation workers
+    - Schedulers and measurement staff
+    - Inspectors and technicians
+    - Billing and contract staff
+    ownership_models:
+    - Investor-owned interstate pipelines
+    - Intrastate and local gas utilities
+    - Joint ventures
+    revenue_categories:
+    - Transport tariffs
+    - Storage and terminal fees
+    - Reservation charges on some gas lines
+    cost_categories:
+    - Inspection and maintenance
+    - Power for pumping
+    - Property and right-of-way costs
+    - Labor and insurance
+    terminology:
+    - 'Tariff :: The published price and terms for using a pipeline.'
+    - 'Batch :: One quantity of a product sent through a shared line.'
+    - 'Transmission :: Moving product over long distances, as opposed to local delivery.'
+    oversight:
+    - The Pipeline and Hazardous Materials Safety Administration sets pipeline safety rules.
+    - The Federal Energy Regulatory Commission covers rates for many interstate lines.
+    - The Transportation Security Administration covers pipeline security.
+    technology:
+    - Measurement and billing systems
+    - Scheduling systems
+    - Inspection records
+    accessibility: Few members of the public use a pipeline directly. Accessibility applies to safety notices, call centers and public awareness material, which must
+      reach people in several languages and formats.
+    dependencies:
+    - 'Energy: pipelines both carry it and use it'
+    - Communications
+    - Critical manufacturing for pipe and equipment
+    - Emergency services
+    continuity_practices:
+    - Keep billing and scheduling recovery plans apart from operating plans
+    - Agree how customers will hear about a pause
+    - Test that archived records can be read without the main system
+    primary_references:
+    - ecfr-49
+    - faf5
+    indicator:
+      metric: freight-ton-miles
+      entity: fafmode:pipeline
+    indicator_gap: Pipeline mileage is not loaded. The federal pipeline safety data pages refused automated access. To add it, open the annual mileage table in a
+      browser, record national totals by commodity and send them for review.
+  sources:
+  - cisa-transportation
+  - ecfr-49
+  - faf5
+  - tsa-directives
+  - applied-insight-editorial
+  related:
+  - RELATED_TO sector:transportation-systems
+  last_verified: '2026-12-23'
+- slug: freight-rail
+  name: Freight rail
+  category: Freight
+  position: 6
+  summary: Railroads that move bulk goods, containers, vehicles and heavy freight on steel track.
+  details:
+    visitor_question: Why is one intermodal unit different from a railcar or ton?
+    answer: An intermodal unit is one container or trailer. A railcar is the vehicle that carries it, and some railcars carry several. A ton measures weight. The
+      three counts answer different questions and cannot be added.
+    service_users:
+    - Producers of grain, coal, chemicals, lumber and vehicles
+    - Retailers and parcel firms using containers
+    - Ports moving containers inland
+    operator_roles:
+    - 'Railroad: owns track, runs trains, or both'
+    - 'Shipper: orders cars and loads them'
+    - 'Train crew: operates the train'
+    - 'Train dispatcher: controls movements over a territory'
+    - 'Intermodal terminal: moves containers between train and truck'
+    occupations:
+    - Locomotive engineers
+    - Conductors and yardmasters
+    - Track and signal workers
+    - Car inspectors and mechanics
+    ownership_models:
+    - Investor-owned Class I railroads
+    - Regional and short line railroads
+    - Some publicly owned track
+    - Private owners of many railcars
+    revenue_categories:
+    - Freight charges by commodity and distance
+    - Intermodal charges per unit
+    - Car storage and other accessorial charges
+    cost_categories:
+    - Labor
+    - Track and structures
+    - Locomotives and cars
+    - Fuel
+    terminology:
+    - 'Carload :: One loaded railcar.'
+    - 'Intermodal unit :: One container or trailer moved by rail as part of a longer trip.'
+    - 'Interchange :: Handing cars from one railroad to another.'
+    oversight:
+    - The Federal Railroad Administration sets rail safety rules.
+    - The Surface Transportation Board covers rates, service and mergers.
+    - The Transportation Security Administration covers rail security.
+    technology:
+    - Waybill and car records
+    - Positive train control
+    - Defect detection and inspection records
+    accessibility: Freight rail has little direct contact with the public. Accessibility applies to grade crossings, public notices and workplaces.
+    dependencies:
+    - Energy for diesel
+    - Communications and signals
+    - Critical manufacturing for steel, cars and locomotives
+    - Trucking at each end of the trip
+    continuity_practices:
+    - Exchange waybill data in an agreed backup format
+    - Tell customers which cars are delayed in the records and which are delayed on the track
+    - Clear the paperwork backlog oldest first
+    primary_references:
+    - stb
+    - aar-facts
+    indicator:
+      metric: rail-intermodal-units
+      entity: mode:freight-rail
+  sources:
+  - cisa-transportation
+  - stb
+  - aar-facts
+  - bts-mts
+  - ecfr-49
+  - applied-insight-editorial
+  related:
+  - RELATED_TO sector:transportation-systems
+  last_verified: '2026-12-23'
+- slug: postal-shipping
+  name: Postal and shipping
+  category: Freight
+  position: 7
+  summary: The Postal Service, parcel carriers and couriers that collect, sort and deliver mail and packages.
+  details:
+    visitor_question: Can a package move by several transport modes but count once as delivered?
+    answer: Yes. A package may ride a van, a truck, a plane and another van. Those are four legs. It is still one package, and it is delivered once.
+    service_users:
+    - Households and small businesses
+    - Online sellers and their customers
+    - Government agencies sending benefits, ballots and notices
+    operator_roles:
+    - 'Sender: packs and labels the item'
+    - 'Carrier: accepts responsibility for delivery'
+    - 'Sorting staff: route items by address'
+    - 'Letter carrier or courier: makes the delivery'
+    - 'Claims staff: resolve loss or damage'
+    occupations:
+    - Postal carriers, clerks and mail processors
+    - Couriers and light truck drivers
+    - Sorting and stock workers
+    - Customer service staff
+    ownership_models:
+    - The U.S. Postal Service, an independent federal agency
+    - Investor-owned parcel carriers
+    - Contractors and small courier firms
+    revenue_categories:
+    - Postage
+    - Parcel charges by weight, size and zone
+    - Extra services such as signature and insurance
+    cost_categories:
+    - Labor
+    - Transport between facilities
+    - Vehicles and fuel
+    - Sorting equipment and buildings
+    terminology:
+    - 'Delivery point :: One address or box where mail can be delivered.'
+    - 'Last mile :: The final leg, from a local facility to the address.'
+    - 'Proof of delivery :: A record that shows an item was delivered, when and to whom.'
+    oversight:
+    - The Postal Regulatory Commission reviews Postal Service prices and service.
+    - The Department of Transportation covers trucks and aircraft that private carriers use.
+    technology:
+    - Barcode scanning
+    - Address databases
+    - Customer notification systems
+    accessibility: Universal mail service reaches people who cannot travel. Accessible tracking pages, clear notices and hold or redirect services matter to people
+      with disabilities.
+    dependencies:
+    - Highway, aviation and rail for transport
+    - Communications and information technology
+    - Energy for vehicles and sorting
+    continuity_practices:
+    - Accept items with a paper receipt when scanners are down
+    - Match late scans to items so that nothing is counted twice
+    - Explain delays by stage, without blaming a named site
+    primary_references:
+    - usps-facts
+    - ecfr-39
+    indicator:
+      metric: postal-daily-packages
+      entity: mode:postal-shipping
+    indicator_gap: There is no verified national total for private parcel carriers. Postal Service figures cover only the Postal Service and must not be used to estimate
+      the rest.
+  sources:
+  - cisa-transportation
+  - usps-facts
+  - ecfr-39
+  - usps-dmm
+  - prc-about
+  - applied-insight-editorial
+  related:
+  - RELATED_TO sector:transportation-systems
+  last_verified: '2026-12-23'

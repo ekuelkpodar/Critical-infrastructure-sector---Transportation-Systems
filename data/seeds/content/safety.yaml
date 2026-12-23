@@ -1,0 +1,164 @@
+table: safety_controls
+items:
+- slug: safety-management-system
+  name: Safety management system
+  category: Safety management
+  summary: A structured way to find hazards, reduce risk, check results and build a safety culture.
+  details:
+    why_it_matters: It looks for problems before someone is hurt.
+    key_elements:
+    - Policy and accountability
+    - Finding hazards and reducing risk
+    - Checking that measures work
+    - Training and open communication
+    common_pitfalls:
+    - Treating it as paperwork
+    - Counting only injuries and ignoring warnings
+    scope_note: General education. It is not a procedure and it does not replace training or the rules that apply to a job.
+  sources:
+  - faa-sms
+  - ecfr-49
+  - applied-insight-editorial
+  related:
+  - REGULATED_BY regulation:ptasp
+  - REGULATED_BY regulation:aviation-sms
+  last_verified: '2026-12-23'
+- slug: fatigue-management
+  name: Fatigue management
+  category: Safety management
+  summary: Planning work so that people are rested enough to do it safely.
+  details:
+    why_it_matters: Tired people react more slowly and misjudge how tired they are.
+    key_elements:
+    - Limits on driving and duty time
+    - Predictable schedules
+    - A way to report fatigue without blame
+    common_pitfalls:
+    - Assuming that a legal schedule is a restful one
+    scope_note: General education. It is not a procedure and it does not replace training or the rules that apply to a job.
+  sources:
+  - ecfr-49
+  - applied-insight-editorial
+  related:
+  - REGULATED_BY regulation:hours-of-service
+  last_verified: '2026-12-23'
+- slug: cargo-securement
+  name: Cargo securement
+  category: Safety management
+  summary: Making sure freight cannot shift, leak or fall.
+  details:
+    why_it_matters: Loose cargo can injure people and damage goods.
+    key_elements:
+    - Follow the rule for the cargo type
+    - Inspect before and during the trip
+    - Record who checked
+    common_pitfalls:
+    - Assuming that a sealed trailer was loaded well
+    scope_note: General education. It is not a procedure and it does not replace training or the rules that apply to a job.
+  sources:
+  - ecfr-49
+  - applied-insight-editorial
+  related:
+  - REGULATED_BY regulation:cargo-securement-rule
+  last_verified: '2026-12-23'
+- slug: inspection-and-maintenance
+  name: Inspection and maintenance
+  category: Safety management
+  summary: Checking vehicles and structures on schedule and acting on what is found.
+  details:
+    why_it_matters: Investigations often find that a defect was known before the accident.
+    key_elements:
+    - A schedule based on risk
+    - Clear defect reports
+    - Proof that the repair was done
+    - Looking for trends
+    common_pitfalls:
+    - Recording a defect and never closing it
+    scope_note: General education. It is not a procedure and it does not replace training or the rules that apply to a job.
+  sources:
+  - ntsb-hwy22mh003
+  - ntsb-rrd22lr001
+  - applied-insight-editorial
+  related:
+  - DOCUMENTED_IN case:fern-hollow-2022
+  - DOCUMENTED_IN case:metrorail-derailment-2021
+  last_verified: '2026-12-23'
+- slug: speaking-up
+  name: Speaking up
+  category: Safety management
+  summary: People report mistakes and hazards because they trust that it helps.
+  details:
+    why_it_matters: Front-line staff see problems first.
+    key_elements:
+    - No blame for honest mistakes
+    - A reply to every report
+    - Leaders who ask questions
+    common_pitfalls:
+    - Rewarding low numbers of reports
+    scope_note: General education. It is not a procedure and it does not replace training or the rules that apply to a job.
+  sources:
+  - faa-sms
+  - applied-insight-editorial
+  related:
+  - RELATED_TO safety:safety-management-system
+  last_verified: '2026-12-23'
+- slug: hazardous-goods-communication
+  name: Communicating about hazardous goods
+  category: Safety management
+  summary: Labels, papers and training that tell people what is being carried.
+  details:
+    why_it_matters: Responders and handlers need correct information quickly.
+    key_elements:
+    - Correct description on the papers
+    - Marks and labels that match
+    - Trained staff
+    - An emergency contact that answers
+    common_pitfalls:
+    - Copying an old description without checking
+    scope_note: General education. It is not a procedure and it does not replace training or the rules that apply to a job.
+  sources:
+  - ecfr-49
+  - ntsb-rrd23mr005
+  - applied-insight-editorial
+  related:
+  - REGULATED_BY regulation:hazmat-rules
+  last_verified: '2026-12-23'
+- slug: passenger-safety-information
+  name: Safety information for passengers
+  category: Safety management
+  summary: Clear announcements, signs and help for everyone on board.
+  details:
+    why_it_matters: People act sooner when they understand what is happening.
+    key_elements:
+    - Plain words
+    - Spoken and visual formats
+    - Staff who know how to help people with disabilities
+    common_pitfalls:
+    - Relying on one channel
+    scope_note: General education. It is not a procedure and it does not replace training or the rules that apply to a job.
+  sources:
+  - ada-title-ii
+  - access-board-vehicles
+  - applied-insight-editorial
+  related:
+  - RELATED_TO control:accessible-notices
+  last_verified: '2026-12-23'
+- slug: work-zone-safety
+  name: Work zone safety
+  category: Safety management
+  summary: Protecting people who work beside moving traffic, trains or vessels.
+  details:
+    why_it_matters: Workers in the Key Bridge collapse had no direct warning.
+    key_elements:
+    - Separate people from traffic
+    - A quick way to warn crews
+    - Clear authority to stop work
+    common_pitfalls:
+    - Assuming that someone else will pass on the warning
+    scope_note: General education. It is not a procedure and it does not replace training or the rules that apply to a job.
+  sources:
+  - ntsb-dca24mm031
+  - applied-insight-editorial
+  related:
+  - DOCUMENTED_IN case:key-bridge-2024
+  last_verified: '2026-12-23'

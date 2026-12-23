@@ -1,0 +1,1361 @@
+table: security_controls
+items:
+- slug: cyber-responsibility
+  name: Named cyber lead
+  category: Govern
+  summary: One person is accountable for protecting records and services.
+  details:
+    csf_function: Govern
+    objective: One person is accountable for protecting records and services.
+    owner: Senior manager
+    evidence:
+    - Signed role description
+    cadence: Every year
+    verification:
+    - Can three staff members each name the lead?
+    limitations: A name alone does not give anyone time or budget.
+    threats_addressed:
+    - ransomware
+    - single-person-dependency
+    standards:
+    - NIST CSF 2.0 GV.RR
+  sources:
+  - nist-csf-2
+  - cisa-cpg
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: risk-register
+  name: Written list of risks
+  category: Govern
+  summary: The main risks to records, service and customers are written down and reviewed.
+  details:
+    csf_function: Govern
+    objective: The main risks to records, service and customers are written down and reviewed.
+    owner: Senior manager
+    evidence:
+    - Dated risk register with owners
+    cadence: Every quarter
+    verification:
+    - Did at least one entry change since the last review?
+    limitations: A list does not reduce risk until someone acts on it.
+    threats_addressed:
+    - ransomware
+    - supplier-outage
+    standards:
+    - NIST CSF 2.0 GV.RM
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: policy-set
+  name: Short, current policies
+  category: Govern
+  summary: Staff have short written rules for access, data, devices and incidents.
+  details:
+    csf_function: Govern
+    objective: Staff have short written rules for access, data, devices and incidents.
+    owner: Operations manager
+    evidence:
+    - Policies with approval dates
+    cadence: Every year
+    verification:
+    - Can a new employee find the rules without asking?
+    limitations: Policies that nobody reads change nothing.
+    threats_addressed:
+    - insider-misuse
+    - privacy-loss
+    standards:
+    - NIST CSF 2.0 GV.PO
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: supplier-register
+  name: List of critical suppliers
+  category: Govern
+  summary: Every supplier that could stop work is listed, with a contact and a fallback.
+  details:
+    csf_function: Govern
+    objective: Every supplier that could stop work is listed, with a contact and a fallback.
+    owner: Purchasing lead
+    evidence:
+    - Supplier list with service, contact and fallback
+    cadence: Every quarter
+    verification:
+    - Does the list include the dispatch, payroll and payment providers?
+    limitations: It covers direct suppliers. Their own suppliers may be unknown.
+    threats_addressed:
+    - supplier-outage
+    - software-supply-chain
+    standards:
+    - NIST CSF 2.0 GV.SC
+  sources:
+  - nist-csf-2
+  - nist-sp-800-161
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: supplier-terms
+  name: Security terms in contracts
+  category: Govern
+  summary: Contracts say how fast a supplier must report an incident and how data is returned.
+  details:
+    csf_function: Govern
+    objective: Contracts say how fast a supplier must report an incident and how data is returned.
+    owner: Purchasing lead
+    evidence:
+    - Contract clauses
+    cadence: At each renewal
+    verification:
+    - Do the three most important contracts state a notice period?
+    limitations: Terms help after the event. They do not prevent it.
+    threats_addressed:
+    - supplier-outage
+    - software-supply-chain
+    standards:
+    - NIST CSF 2.0 GV.SC
+  sources:
+  - nist-csf-2
+  - nist-sp-800-161
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: segregation-of-duties
+  name: Separate duties for money and records
+  category: Govern
+  summary: The person who creates an invoice does not approve a change to it.
+  details:
+    csf_function: Govern
+    objective: The person who creates an invoice does not approve a change to it.
+    owner: Finance manager
+    evidence:
+    - Role matrix and approval log
+    cadence: Every quarter
+    verification:
+    - In a sample of ten adjustments, were there always two people?
+    limitations: Two people can still agree to do the wrong thing.
+    threats_addressed:
+    - insider-misuse
+    - freight-identity-fraud
+    - corrupted-records
+    standards:
+    - NIST CSF 2.0 GV.RR
+  sources:
+  - nist-csf-2
+  - nist-sp-800-53
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: legal-duties
+  name: Legal duties are known
+  category: Govern
+  summary: The organization knows which reporting and record rules apply to it.
+  details:
+    csf_function: Govern
+    objective: The organization knows which reporting and record rules apply to it.
+    owner: Compliance lead
+    evidence:
+    - List of duties, reviewed by counsel
+    cadence: Every year
+    verification:
+    - Is there a named contact for each reporting duty?
+    limitations: This Atlas cannot tell an organization what applies to it.
+    threats_addressed:
+    - privacy-loss
+    - ransomware
+    standards:
+    - NIST CSF 2.0 GV.OC
+  sources:
+  - nist-csf-2
+  - ecfr-49
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: performance-review
+  name: Regular review by leaders
+  category: Govern
+  summary: Leaders see open actions, test results and incidents.
+  details:
+    csf_function: Govern
+    objective: Leaders see open actions, test results and incidents.
+    owner: Senior manager
+    evidence:
+    - Meeting notes with decisions
+    cadence: Every quarter
+    verification:
+    - Was at least one overdue action discussed?
+    limitations: Reports can hide problems if bad news is unwelcome.
+    threats_addressed:
+    - ransomware
+    - records-unavailable
+    standards:
+    - NIST CSF 2.0 GV.OV
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: system-inventory
+  name: List of systems and owners
+  category: Identify
+  summary: Every system that holds important records is listed with an owner.
+  details:
+    csf_function: Identify
+    objective: Every system that holds important records is listed with an owner.
+    owner: IT lead
+    evidence:
+    - Inventory with owner and last check
+    cadence: Every quarter
+    verification:
+    - Pick five systems in use. Are all five listed?
+    limitations: Unapproved apps are easy to miss.
+    threats_addressed:
+    - ransomware
+    - software-supply-chain
+    standards:
+    - NIST CSF 2.0 ID.AM
+  sources:
+  - nist-csf-2
+  - cisa-cpg
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: data-inventory
+  name: List of data and where it lives
+  category: Identify
+  summary: The organization knows what personal and business data it holds, and why.
+  details:
+    csf_function: Identify
+    objective: The organization knows what personal and business data it holds, and why.
+    owner: Data owner
+    evidence:
+    - Data list with purpose and retention
+    cadence: Every year
+    verification:
+    - Can the owner say why each personal field is collected?
+    limitations: Copies in e-mail and spreadsheets are hard to track.
+    threats_addressed:
+    - privacy-loss
+    standards:
+    - NIST CSF 2.0 ID.AM
+  sources:
+  - nist-csf-2
+  - nist-privacy
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: service-dependency-map
+  name: Internal map of what depends on what
+  category: Identify
+  summary: Staff know which services stop when a system stops. The map is kept private.
+  details:
+    csf_function: Identify
+    objective: Staff know which services stop when a system stops. The map is kept private.
+    owner: Operations manager
+    evidence:
+    - Dependency list, restricted access
+    cadence: Every year
+    verification:
+    - Does the list name a manual fallback for each key service?
+    limitations: The map is sensitive. Never publish it.
+    threats_addressed:
+    - supplier-outage
+    - records-unavailable
+    standards:
+    - NIST CSF 2.0 ID.AM
+  sources:
+  - nist-csf-2
+  - nist-sp-800-34
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: impact-analysis
+  name: Decide what must come back first
+  category: Identify
+  summary: Services are ranked by how quickly an outage causes harm.
+  details:
+    csf_function: Identify
+    objective: Services are ranked by how quickly an outage causes harm.
+    owner: Operations manager
+    evidence:
+    - Ranked list with target times
+    cadence: Every year
+    verification:
+    - Do dispatch and billing staff agree with the order?
+    limitations: Rankings change with the season. Review them before busy periods.
+    threats_addressed:
+    - records-unavailable
+    - ransomware
+    standards:
+    - NIST CSF 2.0 ID.RA
+  sources:
+  - nist-csf-2
+  - nist-sp-800-34
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: vulnerability-triage
+  name: Sort software fixes by risk
+  category: Identify
+  summary: Known flaws are checked, and those already being used in attacks are fixed first.
+  details:
+    csf_function: Identify
+    objective: Known flaws are checked, and those already being used in attacks are fixed first.
+    owner: IT lead
+    evidence:
+    - Fix list with dates
+    cadence: Every week
+    verification:
+    - Are any items on the federal known-exploited list still open?
+    limitations: Some systems cannot be patched quickly and need other protection.
+    threats_addressed:
+    - ransomware
+    - software-supply-chain
+    standards:
+    - NIST CSF 2.0 ID.RA
+  sources:
+  - nist-csf-2
+  - cisa-kev
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: component-list
+  name: Ask for a software component list
+  category: Identify
+  summary: Suppliers can say which components are in their product.
+  details:
+    csf_function: Identify
+    objective: Suppliers can say which components are in their product.
+    owner: Purchasing lead
+    evidence:
+    - Component list, or a written answer
+    cadence: At purchase and renewal
+    verification:
+    - Could you tell within a day whether you use a named component?
+    limitations: Lists go out of date and vary in quality.
+    threats_addressed:
+    - software-supply-chain
+    standards:
+    - NIST CSF 2.0 ID.RA
+  sources:
+  - nist-csf-2
+  - cisa-sbom
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: lessons-log
+  name: Log of lessons learned
+  category: Identify
+  summary: Every incident and exercise leads to written changes.
+  details:
+    csf_function: Identify
+    objective: Every incident and exercise leads to written changes.
+    owner: Continuity lead
+    evidence:
+    - Actions with owner and closing date
+    cadence: After each event
+    verification:
+    - Were the last three actions closed on time?
+    limitations: Lessons fade when nobody checks them.
+    threats_addressed:
+    - records-unavailable
+    - single-person-dependency
+    standards:
+    - NIST CSF 2.0 ID.IM
+  sources:
+  - nist-csf-2
+  - nist-sp-800-61
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: partner-check
+  name: Check the identity of new partners
+  category: Identify
+  summary: New carriers, brokers and customers are checked against official records.
+  details:
+    csf_function: Identify
+    objective: New carriers, brokers and customers are checked against official records.
+    owner: Dispatch manager
+    evidence:
+    - Check record, with source and date
+    cadence: Before first use
+    verification:
+    - Was the call made to the number on the official record?
+    limitations: Real registrations can be stolen, so checks must be repeated.
+    threats_addressed:
+    - freight-identity-fraud
+    standards:
+    - NIST CSF 2.0 ID.RA
+  sources:
+  - nist-csf-2
+  - ecfr-49
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: multi-factor-sign-in
+  name: Multi-factor sign-in
+  category: Protect
+  summary: Signing in needs more than a password, starting with e-mail, remote access and finance.
+  details:
+    csf_function: Protect
+    objective: Signing in needs more than a password, starting with e-mail, remote access and finance.
+    owner: IT lead
+    evidence:
+    - Coverage report by system
+    cadence: Every month
+    verification:
+    - Which accounts are exempt, and who approved that?
+    limitations: Codes sent by text can be stolen. Phishing-resistant methods are better.
+    threats_addressed:
+    - phishing
+    - account-takeover
+    - ransomware
+    standards:
+    - NIST CSF 2.0 PR.AA
+  sources:
+  - nist-csf-2
+  - nist-sp-800-63
+  - cisa-cpg
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: unique-accounts
+  name: One account per person
+  category: Protect
+  summary: Nobody shares a sign-in.
+  details:
+    csf_function: Protect
+    objective: Nobody shares a sign-in.
+    owner: IT lead
+    evidence:
+    - Account list matched to staff list
+    cadence: Every quarter
+    verification:
+    - Is there any generic account that can change records?
+    limitations: Shared kiosks need a different approach.
+    threats_addressed:
+    - account-takeover
+    - insider-misuse
+    standards:
+    - NIST CSF 2.0 PR.AA
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: leaver-process
+  name: Remove access when people leave
+  category: Protect
+  summary: Accounts are closed on the last working day.
+  details:
+    csf_function: Protect
+    objective: Accounts are closed on the last working day.
+    owner: HR lead
+    evidence:
+    - Leaver checklist
+    cadence: Every month
+    verification:
+    - For the last five leavers, how long did removal take?
+    limitations: Supplier and app accounts are often forgotten.
+    threats_addressed:
+    - account-takeover
+    - insider-misuse
+    standards:
+    - NIST CSF 2.0 PR.AA
+  sources:
+  - nist-csf-2
+  - cisa-cpg
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: least-privilege
+  name: Access that fits the job
+  category: Protect
+  summary: People can open only what their role needs.
+  details:
+    csf_function: Protect
+    objective: People can open only what their role needs.
+    owner: Data owner
+    evidence:
+    - Access review with changes
+    cadence: Every quarter
+    verification:
+    - Can a dispatcher open payroll?
+    limitations: Overly tight access leads people to share accounts.
+    threats_addressed:
+    - insider-misuse
+    - privacy-loss
+    standards:
+    - NIST CSF 2.0 PR.AA
+  sources:
+  - nist-csf-2
+  - nist-sp-800-53
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: offline-backups
+  name: Backups kept offline
+  category: Protect
+  summary: At least one copy of essential records cannot be reached from the main network.
+  details:
+    csf_function: Protect
+    objective: At least one copy of essential records cannot be reached from the main network.
+    owner: IT lead
+    evidence:
+    - Backup log and storage record
+    cadence: Every week
+    verification:
+    - When was the last copy made that an attacker could not reach?
+    limitations: A backup that has never been restored is only a hope.
+    threats_addressed:
+    - ransomware
+    - corrupted-records
+    standards:
+    - NIST CSF 2.0 PR.DS
+  sources:
+  - nist-csf-2
+  - cisa-ransomware
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: encryption
+  name: Encrypt records in transit and at rest
+  category: Protect
+  summary: Laptops, phones, backups and connections are encrypted.
+  details:
+    csf_function: Protect
+    objective: Laptops, phones, backups and connections are encrypted.
+    owner: IT lead
+    evidence:
+    - Settings report
+    cadence: Every year
+    verification:
+    - Is every laptop that leaves the building encrypted?
+    limitations: It does not help once an authorized user is signed in.
+    threats_addressed:
+    - privacy-loss
+    standards:
+    - NIST CSF 2.0 PR.DS
+  sources:
+  - nist-csf-2
+  - nist-sp-800-53
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: data-minimization
+  name: Keep less data
+  category: Protect
+  summary: Personal data is deleted when it is no longer needed.
+  details:
+    csf_function: Protect
+    objective: Personal data is deleted when it is no longer needed.
+    owner: Data owner
+    evidence:
+    - Deletion log
+    cadence: Every quarter
+    verification:
+    - What was deleted last quarter?
+    limitations: Some records must be kept by law. Check before deleting.
+    threats_addressed:
+    - privacy-loss
+    standards:
+    - NIST CSF 2.0 PR.DS
+  sources:
+  - nist-csf-2
+  - nist-privacy
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: small-cell-rule
+  name: Do not publish very small groups
+  category: Protect
+  summary: Public figures are withheld when too few people or firms are behind them.
+  details:
+    csf_function: Protect
+    objective: Public figures are withheld when too few people or firms are behind them.
+    owner: Data owner
+    evidence:
+    - Release checklist
+    cadence: Before each release
+    verification:
+    - Could a reader work out one person's trips?
+    limitations: Two separate tables can sometimes reveal what one hides.
+    threats_addressed:
+    - privacy-loss
+    standards:
+    - NIST CSF 2.0 PR.DS
+  sources:
+  - nist-csf-2
+  - bls-qcew
+  - nist-privacy
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: staff-training
+  name: Short, regular training
+  category: Protect
+  summary: Staff practice spotting fake messages and reporting them.
+  details:
+    csf_function: Protect
+    objective: Staff practice spotting fake messages and reporting them.
+    owner: HR lead
+    evidence:
+    - Attendance and reporting rate
+    cadence: Every quarter
+    verification:
+    - Do people report faster than they did last quarter?
+    limitations: Training cannot make up for weak sign-in.
+    threats_addressed:
+    - phishing
+    - freight-identity-fraud
+    standards:
+    - NIST CSF 2.0 PR.AT
+  sources:
+  - nist-csf-2
+  - cisa-cpg
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: role-training
+  name: Training for key roles
+  category: Protect
+  summary: Dispatch, billing and customer staff practice their part in an outage.
+  details:
+    csf_function: Protect
+    objective: Dispatch, billing and customer staff practice their part in an outage.
+    owner: Operations manager
+    evidence:
+    - Exercise record
+    cadence: Every year
+    verification:
+    - Can the deputy run intake without the lead?
+    limitations: Skills fade in less than a year.
+    threats_addressed:
+    - records-unavailable
+    - single-person-dependency
+    standards:
+    - NIST CSF 2.0 PR.AT
+  sources:
+  - nist-csf-2
+  - nist-sp-800-84
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: update-in-stages
+  name: Install updates in stages
+  category: Protect
+  summary: Updates go to a small group before everyone else.
+  details:
+    csf_function: Protect
+    objective: Updates go to a small group before everyone else.
+    owner: IT lead
+    evidence:
+    - Rollout plan and results
+    cadence: Each update
+    verification:
+    - Is there a way to pause or undo an update?
+    limitations: Urgent security fixes may need to move faster.
+    threats_addressed:
+    - software-supply-chain
+    - supplier-outage
+    standards:
+    - NIST CSF 2.0 PR.PS
+  sources:
+  - nist-csf-2
+  - cisa-july-2024
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: standard-setup
+  name: Standard secure setup
+  category: Protect
+  summary: Computers and phones start from one approved configuration.
+  details:
+    csf_function: Protect
+    objective: Computers and phones start from one approved configuration.
+    owner: IT lead
+    evidence:
+    - Configuration checklist
+    cadence: Every quarter
+    verification:
+    - Do five random devices match the standard?
+    limitations: Special-purpose devices may need documented exceptions.
+    threats_addressed:
+    - ransomware
+    - software-supply-chain
+    standards:
+    - NIST CSF 2.0 PR.PS
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: separate-office-and-operations
+  name: Keep office and operating systems apart
+  category: Protect
+  summary: A problem in the office network should not reach systems that support safe movement.
+  details:
+    csf_function: Protect
+    objective: A problem in the office network should not reach systems that support safe movement.
+    owner: IT lead with the operations engineer
+    evidence:
+    - Design review, kept private
+    cadence: Every year
+    verification:
+    - Has the separation been tested by the responsible engineers?
+    limitations: This Atlas does not describe how to configure operating systems.
+    threats_addressed:
+    - ransomware
+    standards:
+    - NIST CSF 2.0 PR.IR
+  sources:
+  - nist-csf-2
+  - nist-sp-800-82
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: payment-change-callback
+  name: Call back before changing payment details
+  category: Protect
+  summary: Any change to bank details is confirmed on a known phone number.
+  details:
+    csf_function: Protect
+    objective: Any change to bank details is confirmed on a known phone number.
+    owner: Finance manager
+    evidence:
+    - Callback log
+    cadence: Each change
+    verification:
+    - Who called, which number did they use, and where did it come from?
+    limitations: It fails if the phone number comes from the same message.
+    threats_addressed:
+    - freight-identity-fraud
+    - phishing
+    standards:
+    - NIST CSF 2.0 PR.AA
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: handoff-record
+  name: Record each handoff
+  category: Protect
+  summary: Every handoff between carriers has a time, a count and two names.
+  details:
+    csf_function: Protect
+    objective: Every handoff between carriers has a time, a count and two names.
+    owner: Dispatch manager
+    evidence:
+    - Handoff records
+    cadence: Each handoff
+    verification:
+    - Can one load be traced from pickup to delivery on paper?
+    limitations: It shows what people wrote, which may not be what happened.
+    threats_addressed:
+    - corrupted-records
+    - freight-identity-fraud
+    standards:
+    - NIST CSF 2.0 PR.DS
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: version-history
+  name: Keep every version of a record
+  category: Protect
+  summary: Corrections add a version. They do not replace the old one.
+  details:
+    csf_function: Protect
+    objective: Corrections add a version. They do not replace the old one.
+    owner: Data owner
+    evidence:
+    - Version history
+    cadence: Each correction
+    verification:
+    - Can you see who changed a receipt, and why?
+    limitations: History grows and needs its own retention rule.
+    threats_addressed:
+    - corrupted-records
+    - insider-misuse
+    standards:
+    - NIST CSF 2.0 PR.DS
+  sources:
+  - nist-csf-2
+  - ecfr-49
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: central-logging
+  name: Collect logs in one place
+  category: Detect
+  summary: Sign-ins and changes to important records are logged away from the system itself.
+  details:
+    csf_function: Detect
+    objective: Sign-ins and changes to important records are logged away from the system itself.
+    owner: IT lead
+    evidence:
+    - Log coverage list
+    cadence: Every month
+    verification:
+    - Could you see who opened a customer file last month?
+    limitations: Logs hold personal data too, so limit who can read them.
+    threats_addressed:
+    - account-takeover
+    - insider-misuse
+    standards:
+    - NIST CSF 2.0 DE.CM
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: sign-in-alerts
+  name: Alerts for unusual sign-ins
+  category: Detect
+  summary: Someone is told when an account behaves oddly.
+  details:
+    csf_function: Detect
+    objective: Someone is told when an account behaves oddly.
+    owner: IT lead
+    evidence:
+    - Alert record with outcome
+    cadence: Every week
+    verification:
+    - Was every alert last week looked at?
+    limitations: Too many false alarms lead people to ignore real ones.
+    threats_addressed:
+    - account-takeover
+    - phishing
+    standards:
+    - NIST CSF 2.0 DE.CM
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: backup-alerts
+  name: Alerts when a backup fails
+  category: Detect
+  summary: A missed or unusually small backup triggers a check.
+  details:
+    csf_function: Detect
+    objective: A missed or unusually small backup triggers a check.
+    owner: IT lead
+    evidence:
+    - Backup alerts and follow-up
+    cadence: Every day
+    verification:
+    - What happened after the last failure?
+    limitations: A completed job can still contain bad data.
+    threats_addressed:
+    - ransomware
+    - records-unavailable
+    standards:
+    - NIST CSF 2.0 DE.CM
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: duplicate-check
+  name: Check for duplicate records
+  category: Detect
+  summary: The same delivery message received twice is counted once.
+  details:
+    csf_function: Detect
+    objective: The same delivery message received twice is counted once.
+    owner: Billing lead
+    evidence:
+    - Duplicate report
+    cadence: Every week
+    verification:
+    - How many duplicates were found last month, and why?
+    limitations: Two different deliveries can look alike. Compare IDs, not descriptions.
+    threats_addressed:
+    - corrupted-records
+    standards:
+    - NIST CSF 2.0 DE.AE
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: daily-totals
+  name: Daily check of totals
+  category: Detect
+  summary: Orders, deliveries and invoices are compared each day.
+  details:
+    csf_function: Detect
+    objective: Orders, deliveries and invoices are compared each day.
+    owner: Billing lead
+    evidence:
+    - Daily totals sheet
+    cadence: Every day
+    verification:
+    - Can every difference be explained?
+    limitations: Totals can agree while individual records are wrong.
+    threats_addressed:
+    - corrupted-records
+    - records-unavailable
+    standards:
+    - NIST CSF 2.0 DE.AE
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: easy-reporting
+  name: An easy way to report concerns
+  category: Detect
+  summary: Staff and customers know where to send a suspicious message.
+  details:
+    csf_function: Detect
+    objective: Staff and customers know where to send a suspicious message.
+    owner: Customer service lead
+    evidence:
+    - Reports and response times
+    cadence: Every month
+    verification:
+    - How long does a reporter wait for an answer?
+    limitations: People stop reporting if they hear nothing back.
+    threats_addressed:
+    - phishing
+    - misinformation-during-outage
+    standards:
+    - NIST CSF 2.0 DE.AE
+  sources:
+  - nist-csf-2
+  - ic3-toll
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: supplier-status-watch
+  name: Watch supplier status
+  category: Detect
+  summary: Someone follows notices from critical suppliers.
+  details:
+    csf_function: Detect
+    objective: Someone follows notices from critical suppliers.
+    owner: IT lead
+    evidence:
+    - Notice log
+    cadence: Every day
+    verification:
+    - Would you hear about an outage before your customers told you?
+    limitations: A status page may lag behind the facts.
+    threats_addressed:
+    - supplier-outage
+    standards:
+    - NIST CSF 2.0 DE.CM
+  sources:
+  - nist-csf-2
+  - nist-sp-800-161
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: incident-plan
+  name: Written incident plan
+  category: Respond
+  summary: 'The first hour is written down: who decides, who calls and who records.'
+  details:
+    csf_function: Respond
+    objective: 'The first hour is written down: who decides, who calls and who records.'
+    owner: Continuity lead
+    evidence:
+    - Plan with version date
+    cadence: Every year
+    verification:
+    - Can staff open the plan when the network is down?
+    limitations: A plan cannot cover every event.
+    threats_addressed:
+    - ransomware
+    - records-unavailable
+    standards:
+    - NIST CSF 2.0 RS.MA
+  sources:
+  - nist-csf-2
+  - nist-sp-800-61
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: contact-list-offline
+  name: Contact list on paper
+  category: Respond
+  summary: Key phone numbers are available without a computer.
+  details:
+    csf_function: Respond
+    objective: Key phone numbers are available without a computer.
+    owner: Continuity lead
+    evidence:
+    - Dated printed list
+    cadence: Every quarter
+    verification:
+    - Call two numbers at random. Do they work?
+    limitations: Personal numbers need careful handling.
+    threats_addressed:
+    - records-unavailable
+    - supplier-outage
+    standards:
+    - NIST CSF 2.0 RS.CO
+  sources:
+  - nist-csf-2
+  - ready-continuity
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: message-templates
+  name: Prepared customer messages
+  category: Respond
+  summary: Plain messages for an outage, a delay and a correction are ready to use.
+  details:
+    csf_function: Respond
+    objective: Plain messages for an outage, a delay and a correction are ready to use.
+    owner: Customer service lead
+    evidence:
+    - Approved templates
+    cadence: Every year
+    verification:
+    - Do they say what is known, what is not and when the next update comes?
+    limitations: A template sent without checking can mislead.
+    threats_addressed:
+    - misinformation-during-outage
+    - phishing
+    standards:
+    - NIST CSF 2.0 RS.CO
+  sources:
+  - nist-csf-2
+  - ready-continuity
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: accessible-notices
+  name: Accessible notices
+  category: Respond
+  summary: Outage notices work for people with low vision or hearing, and for readers of other languages.
+  details:
+    csf_function: Respond
+    objective: Outage notices work for people with low vision or hearing, and for readers of other languages.
+    owner: Customer service lead
+    evidence:
+    - Checked samples in each format
+    cadence: Every year
+    verification:
+    - Can a person who cannot see the sign get the same information?
+    limitations: Translation takes time. Prepare common messages early.
+    threats_addressed:
+    - misinformation-during-outage
+    standards:
+    - NIST CSF 2.0 RS.CO
+  sources:
+  - nist-csf-2
+  - ada-title-ii
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: evidence-preservation
+  name: Keep the evidence
+  category: Respond
+  summary: Affected systems and logs are kept for investigators.
+  details:
+    csf_function: Respond
+    objective: Affected systems and logs are kept for investigators.
+    owner: Incident lead
+    evidence:
+    - Evidence log
+    cadence: Each incident
+    verification:
+    - Does the plan say who may wipe a computer?
+    limitations: Keeping evidence can slow recovery, so decide the balance in advance.
+    threats_addressed:
+    - ransomware
+    - insider-misuse
+    standards:
+    - NIST CSF 2.0 RS.AN
+  sources:
+  - nist-csf-2
+  - nist-sp-800-61
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: reporting-contacts
+  name: Know whom to tell
+  category: Respond
+  summary: Contacts for law enforcement, regulators, insurers and partners are listed.
+  details:
+    csf_function: Respond
+    objective: Contacts for law enforcement, regulators, insurers and partners are listed.
+    owner: Compliance lead
+    evidence:
+    - Contact sheet with deadlines
+    cadence: Every year
+    verification:
+    - Which reports have a deadline measured in hours?
+    limitations: Rules differ by mode and change over time.
+    threats_addressed:
+    - ransomware
+    - privacy-loss
+    standards:
+    - NIST CSF 2.0 RS.CO
+  sources:
+  - nist-csf-2
+  - tsa-directives
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: manual-intake-procedure
+  name: Manual intake procedure
+  category: Respond
+  summary: When systems are down, staff record each receipt on a numbered form.
+  details:
+    csf_function: Respond
+    objective: When systems are down, staff record each receipt on a numbered form.
+    owner: Operations manager
+    evidence:
+    - Numbered forms and a completed drill
+    cadence: Every year
+    verification:
+    - Can a new employee complete a form correctly?
+    limitations: Paper is slower. It delays the backlog but does not remove it.
+    threats_addressed:
+    - records-unavailable
+    - ransomware
+    - supplier-outage
+    standards:
+    - NIST CSF 2.0 RS.MI
+  sources:
+  - nist-csf-2
+  - nist-sp-800-34
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: stop-automatic-changes
+  name: Pause automatic changes during a dispute
+  category: Respond
+  summary: No system changes a payment while a mismatch is under review.
+  details:
+    csf_function: Respond
+    objective: No system changes a payment while a mismatch is under review.
+    owner: Finance manager
+    evidence:
+    - Hold record
+    cadence: Each dispute
+    verification:
+    - Who can lift the hold?
+    limitations: Holds cost cash flow, so set a time limit for the review.
+    threats_addressed:
+    - corrupted-records
+    - freight-identity-fraud
+    standards:
+    - NIST CSF 2.0 RS.MI
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: recovery-test-records
+  name: Test restoring records
+  category: Recover
+  summary: A sample of real record types is restored and checked.
+  details:
+    csf_function: Recover
+    objective: A sample of real record types is restored and checked.
+    owner: IT lead
+    evidence:
+    - Restore report with time taken and errors
+    cadence: Every quarter
+    verification:
+    - How long did it take, and were the totals right?
+    limitations: A small test may not show how long a full restore takes.
+    threats_addressed:
+    - ransomware
+    - records-unavailable
+    standards:
+    - NIST CSF 2.0 RC.RP
+  sources:
+  - nist-csf-2
+  - nist-sp-800-34
+  - nist-sp-800-184
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: recovery-order
+  name: Agreed order of recovery
+  category: Recover
+  summary: Staff know which service returns first and who confirms it.
+  details:
+    csf_function: Recover
+    objective: Staff know which service returns first and who confirms it.
+    owner: Operations manager
+    evidence:
+    - Signed recovery order
+    cadence: Every year
+    verification:
+    - Would billing accept waiting behind dispatch?
+    limitations: The right order may differ in a real event.
+    threats_addressed:
+    - records-unavailable
+    - supplier-outage
+    standards:
+    - NIST CSF 2.0 RC.RP
+  sources:
+  - nist-csf-2
+  - nist-sp-800-184
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: backlog-plan
+  name: Plan to clear the backlog
+  category: Recover
+  summary: After an outage, extra time or staff clear the queue, oldest first.
+  details:
+    csf_function: Recover
+    objective: After an outage, extra time or staff clear the queue, oldest first.
+    owner: Operations manager
+    evidence:
+    - Daily count of open items
+    cadence: Each outage
+    verification:
+    - Is capacity higher than the number of new items arriving each day?
+    limitations: If it is not, the backlog never clears.
+    threats_addressed:
+    - records-unavailable
+    standards:
+    - NIST CSF 2.0 RC.RP
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: paper-reconciliation
+  name: Match paper to system records
+  category: Recover
+  summary: Every numbered form is entered once, checked and closed.
+  details:
+    csf_function: Recover
+    objective: Every numbered form is entered once, checked and closed.
+    owner: Billing lead
+    evidence:
+    - Form register with gaps explained
+    cadence: Each outage
+    verification:
+    - Are all form numbers accounted for?
+    limitations: Late entries can create duplicates.
+    threats_addressed:
+    - corrupted-records
+    - records-unavailable
+    standards:
+    - NIST CSF 2.0 RC.RP
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: recovery-updates
+  name: Say when service is back
+  category: Recover
+  summary: Customers are told what works, what is delayed and how to correct an error.
+  details:
+    csf_function: Recover
+    objective: Customers are told what works, what is delayed and how to correct an error.
+    owner: Customer service lead
+    evidence:
+    - Final notice and correction log
+    cadence: Each outage
+    verification:
+    - Can a customer find out how to fix a wrong charge?
+    limitations: Announcing too early costs trust.
+    threats_addressed:
+    - misinformation-during-outage
+    standards:
+    - NIST CSF 2.0 RC.CO
+  sources:
+  - nist-csf-2
+  - nist-sp-800-184
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'
+- slug: exercise-program
+  name: Regular exercises
+  category: Recover
+  summary: The plan is tested with a made-up event, and the results are written down.
+  details:
+    csf_function: Recover
+    objective: The plan is tested with a made-up event, and the results are written down.
+    owner: Continuity lead
+    evidence:
+    - Exercise report with actions
+    cadence: Twice a year
+    verification:
+    - Which assumption turned out to be wrong?
+    limitations: Exercises are simpler than real events.
+    threats_addressed:
+    - records-unavailable
+    - ransomware
+    - supplier-outage
+    standards:
+    - NIST CSF 2.0 ID.IM
+  sources:
+  - nist-csf-2
+  - nist-sp-800-84
+  - cisa-tabletop
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:nist-csf-2
+  last_verified: '2026-12-23'

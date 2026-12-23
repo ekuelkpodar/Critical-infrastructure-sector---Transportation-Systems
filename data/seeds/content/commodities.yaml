@@ -1,0 +1,216 @@
+table: materials
+items:
+- slug: farm-and-food
+  name: Farm products and food
+  category: Freight commodity group
+  sctg:
+  - '01'
+  - '02'
+  - '03'
+  - '04'
+  - '05'
+  - '06'
+  - '07'
+  - 08
+  - 09
+  summary: Live animals, grain, meat, prepared food and drinks.
+  details:
+    how_it_moves: Grain often goes by rail and barge. Finished food goes mostly by truck, some of it chilled.
+    counting_tip: The same grain can appear again as flour or feed after it is processed. That is a new shipment of a new product.
+  sources:
+  - faf5
+  - census-cfs
+  - applied-insight-editorial
+  related:
+  - CARRIED_BY_MODE mode:highway-motor-carrier
+  - CARRIED_BY_MODE mode:freight-rail
+  - CARRIED_BY_MODE mode:maritime
+  last_verified: '2026-12-23'
+- slug: building-materials
+  name: Stone, sand and building materials
+  category: Freight commodity group
+  sctg:
+  - '10'
+  - '11'
+  - '12'
+  - '13'
+  - '31'
+  summary: Stone, sand, gravel, cement and similar goods.
+  details:
+    how_it_moves: Heavy and low in value, so most of it travels short distances by truck.
+    counting_tip: High in tons and low in dollars.
+  sources:
+  - faf5
+  - census-cfs
+  - applied-insight-editorial
+  related:
+  - CARRIED_BY_MODE mode:highway-motor-carrier
+  - CARRIED_BY_MODE mode:freight-rail
+  - CARRIED_BY_MODE mode:maritime
+  last_verified: '2026-12-23'
+- slug: ores-and-metals
+  name: Ores and metals
+  category: Freight commodity group
+  sctg:
+  - '14'
+  - '32'
+  - '33'
+  summary: Metal ores, base metals and metal products.
+  details:
+    how_it_moves: Ore moves in bulk by rail and water. Metal products move by truck and rail.
+    counting_tip: Ore and the metal made from it are separate shipments.
+  sources:
+  - faf5
+  - census-cfs
+  - applied-insight-editorial
+  related:
+  - CARRIED_BY_MODE mode:freight-rail
+  - CARRIED_BY_MODE mode:maritime
+  - CARRIED_BY_MODE mode:highway-motor-carrier
+  last_verified: '2026-12-23'
+- slug: fuels
+  name: Coal, crude oil and fuels
+  category: Freight commodity group
+  sctg:
+  - '15'
+  - '16'
+  - '17'
+  - '18'
+  - '19'
+  summary: Coal, crude petroleum, gasoline, fuel oils and natural gas products.
+  details:
+    how_it_moves: Pipelines, rail and water carry most long trips. Trucks finish local fuel deliveries.
+    counting_tip: Pipelines count barrels. Freight statistics turn these into tons.
+  sources:
+  - faf5
+  - census-cfs
+  - applied-insight-editorial
+  related:
+  - CARRIED_BY_MODE mode:pipeline
+  - CARRIED_BY_MODE mode:freight-rail
+  - CARRIED_BY_MODE mode:maritime
+  - CARRIED_BY_MODE mode:highway-motor-carrier
+  last_verified: '2026-12-23'
+- slug: chemicals-and-medicines
+  name: Chemicals and medicines
+  category: Freight commodity group
+  sctg:
+  - '20'
+  - '21'
+  - '22'
+  - '23'
+  - '24'
+  summary: Basic chemicals, medicines, fertilizer and plastics.
+  details:
+    how_it_moves: Bulk products use rail tank cars. Medicines are light and valuable, and go by truck and air.
+    counting_tip: Medicines are few tons and many dollars. Look at both.
+  sources:
+  - faf5
+  - census-cfs
+  - applied-insight-editorial
+  related:
+  - CARRIED_BY_MODE mode:freight-rail
+  - CARRIED_BY_MODE mode:highway-motor-carrier
+  - CARRIED_BY_MODE mode:aviation
+  last_verified: '2026-12-23'
+- slug: wood-and-paper
+  name: Wood and paper
+  category: Freight commodity group
+  sctg:
+  - '25'
+  - '26'
+  - '27'
+  - '28'
+  - '29'
+  summary: Logs, lumber, pulp, paper and printed products.
+  details:
+    how_it_moves: Logs move short distances by truck. Lumber and paper also go by rail.
+    counting_tip: Wood, pulp and paper made from one tree are counted as separate shipments.
+  sources:
+  - faf5
+  - census-cfs
+  - applied-insight-editorial
+  related:
+  - CARRIED_BY_MODE mode:highway-motor-carrier
+  - CARRIED_BY_MODE mode:freight-rail
+  last_verified: '2026-12-23'
+- slug: machinery-and-electronics
+  name: Machinery and electronics
+  category: Freight commodity group
+  sctg:
+  - '34'
+  - '35'
+  - '38'
+  summary: Machines, electronics and precision instruments.
+  details:
+    how_it_moves: Truck, parcel and air. Imports arrive in containers.
+    counting_tip: High in value for each ton.
+  sources:
+  - faf5
+  - census-cfs
+  - applied-insight-editorial
+  related:
+  - CARRIED_BY_MODE mode:highway-motor-carrier
+  - CARRIED_BY_MODE mode:aviation
+  - CARRIED_BY_MODE mode:maritime
+  - CARRIED_BY_MODE mode:postal-shipping
+  last_verified: '2026-12-23'
+- slug: vehicles-and-equipment
+  name: Vehicles and transport equipment
+  category: Freight commodity group
+  sctg:
+  - '36'
+  - '37'
+  summary: Cars, trucks, parts, aircraft and rail equipment.
+  details:
+    how_it_moves: Finished cars move by rail and by car-carrier truck.
+    counting_tip: A truck on its way to a buyer is freight. A truck carrying goods is not.
+  sources:
+  - faf5
+  - census-cfs
+  - applied-insight-editorial
+  related:
+  - CARRIED_BY_MODE mode:freight-rail
+  - CARRIED_BY_MODE mode:highway-motor-carrier
+  last_verified: '2026-12-23'
+- slug: consumer-goods
+  name: Consumer and mixed goods
+  category: Freight commodity group
+  sctg:
+  - '30'
+  - '39'
+  - '40'
+  - '43'
+  summary: Clothing, furniture, manufactured goods and mixed loads for stores.
+  details:
+    how_it_moves: Containers, truckloads and parcels.
+    counting_tip: '"Mixed freight" is a real category for store deliveries, not an error.'
+  sources:
+  - faf5
+  - census-cfs
+  - applied-insight-editorial
+  related:
+  - CARRIED_BY_MODE mode:highway-motor-carrier
+  - CARRIED_BY_MODE mode:freight-rail
+  - CARRIED_BY_MODE mode:postal-shipping
+  - CARRIED_BY_MODE mode:maritime
+  last_verified: '2026-12-23'
+- slug: waste-and-other
+  name: Waste and other goods
+  category: Freight commodity group
+  sctg:
+  - '41'
+  - '99'
+  summary: Scrap, waste and goods that could not be identified.
+  details:
+    how_it_moves: Mostly local trucks. Scrap metal also moves by rail and water.
+    counting_tip: '"Unknown" is a data category. Do not share it out among other groups.'
+  sources:
+  - faf5
+  - census-cfs
+  - applied-insight-editorial
+  related:
+  - CARRIED_BY_MODE mode:highway-motor-carrier
+  - CARRIED_BY_MODE mode:freight-rail
+  - CARRIED_BY_MODE mode:maritime
+  last_verified: '2026-12-23'

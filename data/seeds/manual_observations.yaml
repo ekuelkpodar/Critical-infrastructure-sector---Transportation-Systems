@@ -1,0 +1,25 @@
+- dataset: usps-size-scope
+  version_label: "2026-12-23"
+  retrieved_at: 2026-12-23
+  release_vintage: Fiscal year 2025 figures
+  source_urls: ["https://facts.usps.com/size-and-scope/", "https://facts.usps.com/one-day/"]
+  notes: ["Transcribed by hand from the published pages. USPS only: never use these to infer private parcel volume."]
+  records:
+    - {metric: postal-delivery-points, entity_type: mode, entity_key: "mode:postal-shipping", entity_label: U.S. Postal Service, period: "FY2025", period_type: year, value: 170400000, unit: delivery points, quality_flag: rounded by source}
+    - {metric: postal-routes, entity_type: mode, entity_key: "mode:postal-shipping", entity_label: U.S. Postal Service, period: "FY2025", period_type: year, value: 236347, unit: routes}
+    - {metric: postal-vehicles, entity_type: mode, entity_key: "mode:postal-shipping", entity_label: U.S. Postal Service, period: "FY2025", period_type: year, value: 262740, unit: vehicles}
+    - {metric: postal-daily-packages, entity_type: mode, entity_key: "mode:postal-shipping", entity_label: U.S. Postal Service, period: "FY2025", period_type: year, value: 22700000, unit: packages per day, quality_flag: rounded by source}
+- dataset: epa-transport-ghg
+  version_label: "2026-12-23"
+  retrieved_at: 2026-12-23
+  release_vintage: "Inventory 1990-2022; page last updated May 18, 2026"
+  source_urls: ["https://www.epa.gov/greenvehicles/fast-facts-transportation-greenhouse-gas-emissions"]
+  notes: ["Percentages as printed. They may not add to 100 because of rounding."]
+  records:
+    - {metric: ghg-share, entity_type: sector, entity_key: "sector:transportation-systems", entity_label: Transportation, period: "2022", value: 28, unit: percent, quality_flag: rounded by source}
+    - {metric: ghg-source-share, entity_type: series, entity_key: "ghg:light-duty", entity_label: Light-duty vehicles, period: "2022", value: 57, unit: percent, quality_flag: rounded by source}
+    - {metric: ghg-source-share, entity_type: series, entity_key: "ghg:trucks", entity_label: Medium- and heavy-duty trucks, period: "2022", value: 23, unit: percent, quality_flag: rounded by source}
+    - {metric: ghg-source-share, entity_type: series, entity_key: "ghg:aircraft", entity_label: Aircraft, period: "2022", value: 9, unit: percent, quality_flag: rounded by source}
+    - {metric: ghg-source-share, entity_type: series, entity_key: "ghg:ships", entity_label: Ships and boats, period: "2022", value: 3, unit: percent, quality_flag: rounded by source}
+    - {metric: ghg-source-share, entity_type: series, entity_key: "ghg:rail", entity_label: Rail, period: "2022", value: 2, unit: percent, quality_flag: rounded by source}
+    - {metric: ghg-source-share, entity_type: series, entity_key: "ghg:other", entity_label: "Other (buses, motorcycles, pipelines, lubricants)", period: "2022", value: 6, unit: percent, quality_flag: rounded by source}

@@ -1,0 +1,1555 @@
+table: transport_archetypes
+items:
+- slug: narrow-body-airliner
+  name: Narrow-body airliner
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - aviation
+  summary: A single-aisle passenger jet used on most domestic flights.
+  details:
+    what_it_carries: Passengers, bags and some belly cargo.
+    who_runs_it: Passenger airlines.
+    how_it_is_counted: Flights, seats and available seat-miles.
+    lifecycle: Flies for decades. Parts are inspected and replaced on a fixed program.
+    who_works_on_it: Pilots, cabin crew, mechanics.
+    environment: Burns jet fuel. Fuel per seat depends on how full the flight is.
+    easily_confused_with: An aircraft count is not a flight count. One aircraft can fly many times a day.
+  sources:
+  - faa-enplanements
+  - ecfr-14
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:aviation
+  - RELATED_TO course:aviation-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: wide-body-airliner
+  name: Wide-body airliner
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - aviation
+  summary: A twin-aisle jet used mainly on long routes.
+  details:
+    what_it_carries: More passengers and much more belly cargo.
+    who_runs_it: Airlines with long routes.
+    how_it_is_counted: Flights, seats, revenue passenger-miles and cargo ton-miles.
+    lifecycle: Often starts in passenger service. Some are later converted to carry cargo.
+    who_works_on_it: Pilots, cabin crew, mechanics, load planners.
+    environment: Burns more fuel per flight, spread over more seats and cargo.
+    easily_confused_with: A larger aircraft does not mean more flights.
+  sources:
+  - faa-enplanements
+  - ecfr-14
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:aviation
+  - RELATED_TO course:aviation-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: regional-aircraft
+  name: Regional aircraft
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - aviation
+  summary: A smaller jet or turboprop that links smaller cities with hubs.
+  details:
+    what_it_carries: Fewer passengers, over shorter distances.
+    who_runs_it: Regional airlines, often under contract.
+    how_it_is_counted: Departures and enplanements.
+    lifecycle: Retired or moved to other operators as route needs change.
+    who_works_on_it: Pilots, cabin crew, mechanics.
+    environment: Short flights spend a larger share of time climbing, which uses more fuel.
+    easily_confused_with: Regional flights are often sold under a larger airline's name.
+  sources:
+  - faa-enplanements
+  - ecfr-14
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:aviation
+  - RELATED_TO course:aviation-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: freighter-aircraft
+  name: Freighter aircraft
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - aviation
+  summary: An aircraft that carries only cargo on its main deck.
+  details:
+    what_it_carries: Containers and pallets shaped to fit the aircraft.
+    who_runs_it: Cargo and express airlines.
+    how_it_is_counted: Revenue ton-miles.
+    lifecycle: Built new, or converted from an older passenger aircraft.
+    who_works_on_it: Pilots, loaders, mechanics.
+    environment: Air freight emits far more per ton-mile than ship or rail.
+    easily_confused_with: Air containers are not the same boxes that ships and trains use.
+  sources:
+  - faa-enplanements
+  - ecfr-14
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:aviation
+  - RELATED_TO course:aviation-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: commercial-service-airport
+  name: Commercial service airport
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - aviation
+  summary: An airport with scheduled passenger flights.
+  details:
+    what_it_carries: Passengers, cargo and aircraft movements.
+    who_runs_it: Mostly city, county or state authorities.
+    how_it_is_counted: Enplanements a year, reported by the airport.
+    lifecycle: Runways are resurfaced in cycles. Terminals are rebuilt over decades.
+    who_works_on_it: Airfield crews, controllers, security and customer staff.
+    environment: Noise, local air quality and stormwater are managed on site.
+    easily_confused_with: The number of airports says nothing about how busy they are.
+  sources:
+  - faa-enplanements
+  - ecfr-14
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:aviation
+  - RELATED_TO course:aviation-primer
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: general-aviation-airport
+  name: General aviation airport
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - aviation
+  summary: An airport used mainly for private, training, medical and business flying.
+  details:
+    what_it_carries: Small aircraft and local services.
+    who_runs_it: Local governments and private owners.
+    how_it_is_counted: Based aircraft and operations.
+    lifecycle: Runways and lights are renewed as funds allow.
+    who_works_on_it: Airfield staff, instructors, mechanics.
+    environment: Noise is the most common local concern.
+    easily_confused_with: Few or no enplanements does not mean no activity.
+  sources:
+  - faa-enplanements
+  - ecfr-14
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:aviation
+  - RELATED_TO course:aviation-primer
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: scheduled-passenger-service
+  name: Scheduled passenger service
+  category: Services
+  kind: service
+  modes:
+  - aviation
+  summary: Flights sold to the public on a published timetable.
+  details:
+    what_it_carries: Ticketed passengers.
+    who_runs_it: Certificated airlines.
+    how_it_is_counted: Enplanements, load factor and on-time arrivals.
+    lifecycle: Timetables are redrawn each season.
+    who_works_on_it: Crew, schedulers, gate and call-center staff.
+    environment: Emissions per traveler fall as seats fill.
+    easily_confused_with: An enplanement is not a unique traveler.
+  sources:
+  - faa-enplanements
+  - ecfr-14
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:aviation
+  - RELATED_TO course:passenger-counting-course
+  - PROTECTED_BY control:manual-intake-procedure
+  - PROTECTED_BY control:recovery-updates
+  last_verified: '2026-12-23'
+- slug: air-cargo-service
+  name: Air cargo service
+  category: Services
+  kind: service
+  modes:
+  - aviation
+  summary: Freight and express items moved by air.
+  details:
+    what_it_carries: Light, urgent or high-value goods.
+    who_runs_it: Passenger airlines, cargo airlines and express carriers.
+    how_it_is_counted: Tons and revenue ton-miles.
+    lifecycle: Capacity is planned by season and by contract.
+    who_works_on_it: Cargo agents, loaders, schedulers.
+    environment: Cargo in the hold of a passenger flight shares that flight's emissions.
+    easily_confused_with: Tons and ton-miles differ because ton-miles include distance.
+  sources:
+  - faa-enplanements
+  - ecfr-14
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:aviation
+  - RELATED_TO course:aviation-primer
+  - PROTECTED_BY control:manual-intake-procedure
+  - PROTECTED_BY control:recovery-updates
+  last_verified: '2026-12-23'
+- slug: unit-load-device
+  name: Unit load device
+  category: Cargo units
+  kind: cargo-unit
+  modes:
+  - aviation
+  summary: A container or pallet built to lock into an aircraft.
+  details:
+    what_it_carries: Bags, freight or mail.
+    who_runs_it: Airlines and leasing pools.
+    how_it_is_counted: Units and gross weight.
+    lifecycle: Inspected, repaired and reused many times.
+    who_works_on_it: Loaders, repair technicians.
+    environment: A lighter unit saves fuel on every flight.
+    easily_confused_with: It cannot travel as an ordinary ocean container.
+  sources:
+  - faa-enplanements
+  - ecfr-14
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:aviation
+  - RELATED_TO course:aviation-primer
+  - PROTECTED_BY control:handoff-record
+  - PROTECTED_BY control:duplicate-check
+  last_verified: '2026-12-23'
+- slug: tractor-trailer
+  name: Tractor-trailer
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - highway-motor-carrier
+  summary: A tractor that pulls a separate semitrailer.
+  details:
+    what_it_carries: Almost any freight, depending on the trailer.
+    who_runs_it: For-hire carriers and private fleets.
+    how_it_is_counted: Loaded miles, total miles and tons.
+    lifecycle: A tractor is replaced sooner than a trailer. Both need regular inspection.
+    who_works_on_it: Drivers, technicians, dispatchers.
+    environment: Diesel is the usual fuel. Empty miles add emissions but move no goods.
+    easily_confused_with: The tractor and trailer are two units and can have different owners.
+  sources:
+  - ecfr-49
+  - census-vius
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:highway-motor-carrier
+  - RELATED_TO course:highway-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: straight-truck
+  name: Straight truck
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - highway-motor-carrier
+  summary: A truck with its cab and cargo body on one frame.
+  details:
+    what_it_carries: Local deliveries, building materials and services.
+    who_runs_it: Local carriers and private fleets.
+    how_it_is_counted: Vehicles and miles.
+    lifecycle: Often kept for many years on short routes.
+    who_works_on_it: Drivers, technicians.
+    environment: Short city routes suit electric models.
+    easily_confused_with: It is a truck but not a tractor-trailer, and data often separates them.
+  sources:
+  - ecfr-49
+  - census-vius
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:highway-motor-carrier
+  - RELATED_TO course:highway-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: refrigerated-trailer
+  name: Refrigerated trailer
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - highway-motor-carrier
+  summary: An insulated trailer with a cooling unit.
+  details:
+    what_it_carries: Food, medicine and other goods that need a set temperature.
+    who_runs_it: Refrigerated carriers.
+    how_it_is_counted: Trailers, loads and temperature records.
+    lifecycle: The cooling unit and insulation wear out before the frame.
+    who_works_on_it: Drivers, refrigeration technicians.
+    environment: The cooling unit uses extra energy, even when parked.
+    easily_confused_with: The cooling unit burns fuel even when the trailer is parked.
+  sources:
+  - ecfr-49
+  - census-vius
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:highway-motor-carrier
+  - RELATED_TO course:highway-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: flatbed-trailer
+  name: Flatbed trailer
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - highway-motor-carrier
+  summary: An open trailer without sides or a roof.
+  details:
+    what_it_carries: Steel, lumber, machinery and oversized items.
+    who_runs_it: Specialized carriers.
+    how_it_is_counted: Loads and tons.
+    lifecycle: The deck and tie-down points are inspected and repaired.
+    who_works_on_it: Drivers trained in securing loads.
+    environment: Loads are often one way, so empty return miles matter.
+    easily_confused_with: Securing the cargo takes extra time that a mileage rate may not show.
+  sources:
+  - ecfr-49
+  - census-vius
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:highway-motor-carrier
+  - RELATED_TO course:highway-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: tank-trailer
+  name: Tank trailer
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - highway-motor-carrier
+  summary: A trailer that carries liquids, gases or dry bulk in a tank.
+  details:
+    what_it_carries: Fuel, milk, chemicals and similar goods.
+    who_runs_it: Bulk and specialized carriers.
+    how_it_is_counted: Gallons or tons.
+    lifecycle: Tanks are tested and inspected on a schedule.
+    who_works_on_it: Drivers with extra endorsements, tank cleaners.
+    environment: Cleaning between products uses water and creates waste to treat.
+    easily_confused_with: Volume and weight differ by product.
+  sources:
+  - ecfr-49
+  - census-vius
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:highway-motor-carrier
+  - RELATED_TO course:highway-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: container-chassis
+  name: Container chassis
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - highway-motor-carrier
+  summary: A wheeled frame that carries a container on the road.
+  details:
+    what_it_carries: One shipping container, or sometimes two short ones.
+    who_runs_it: Leasing pools, carriers and terminals.
+    how_it_is_counted: Chassis in service and days used.
+    lifecycle: Reused for years. Tires, brakes and lights need frequent repair.
+    who_works_on_it: Drivers, chassis mechanics.
+    environment: Extra trips to fetch or return a chassis add empty miles.
+    easily_confused_with: A chassis is not a container. The box comes off, and the wheels stay.
+  sources:
+  - ecfr-49
+  - census-vius
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:highway-motor-carrier
+  - RELATED_TO course:intermodal-transfers
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: interstate-highway
+  name: Interstate highway
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - highway-motor-carrier
+  summary: A controlled-access highway in the national Interstate system.
+  details:
+    what_it_carries: Long-distance trucks, buses and cars.
+    who_runs_it: State transportation departments, with federal funding.
+    how_it_is_counted: Route miles and vehicle-miles traveled.
+    lifecycle: Pavement is resurfaced many times before it is rebuilt.
+    who_works_on_it: Engineers, maintenance crews.
+    environment: Affects runoff, noise and land use along its path.
+    easily_confused_with: Route miles measure the road. Vehicle-miles measure its use.
+  sources:
+  - ecfr-49
+  - census-vius
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:highway-motor-carrier
+  - RELATED_TO course:highway-primer
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: local-road
+  name: Local road
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - highway-motor-carrier
+  summary: A street or rural road that gives access to homes and businesses.
+  details:
+    what_it_carries: The first and last miles of most trips.
+    who_runs_it: Counties, cities and towns.
+    how_it_is_counted: Miles of road and condition.
+    lifecycle: Patched and resurfaced as budgets allow.
+    who_works_on_it: Road crews, signal technicians.
+    environment: Design affects how safe and easy it is to walk or cycle.
+    easily_confused_with: Most road miles are local, but they do not carry most long-distance freight.
+  sources:
+  - ecfr-49
+  - census-vius
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:highway-motor-carrier
+  - RELATED_TO course:highway-primer
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: highway-bridge
+  name: Highway bridge
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - highway-motor-carrier
+  summary: A structure that carries a road over an obstacle.
+  details:
+    what_it_carries: All traffic on that road, within posted limits.
+    who_runs_it: State and local governments.
+    how_it_is_counted: Number, age and condition rating.
+    lifecycle: Inspected on a schedule, repaired, and replaced when worn out.
+    who_works_on_it: Bridge inspectors, engineers, crews.
+    environment: Work over water needs environmental review.
+    easily_confused_with: A condition rating is not a prediction of failure.
+  sources:
+  - ecfr-49
+  - census-vius
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:highway-motor-carrier
+  - RELATED_TO course:highway-primer
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: truckload-service
+  name: Truckload service
+  category: Services
+  kind: service
+  modes:
+  - highway-motor-carrier
+  summary: One shipper's freight uses the whole trailer.
+  details:
+    what_it_carries: Large shipments that go straight to the receiver.
+    who_runs_it: For-hire carriers.
+    how_it_is_counted: Loads, loaded miles and revenue per mile.
+    lifecycle: Agreed load by load, or by yearly contract.
+    who_works_on_it: Drivers, dispatchers, sales staff.
+    environment: A full trailer lowers emissions per ton-mile.
+    easily_confused_with: A truckload can be light. The trailer may fill up before it reaches its weight limit.
+  sources:
+  - ecfr-49
+  - census-vius
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:highway-motor-carrier
+  - RELATED_TO course:dispatch-economics-course
+  - PROTECTED_BY control:manual-intake-procedure
+  - PROTECTED_BY control:recovery-updates
+  last_verified: '2026-12-23'
+- slug: less-than-truckload-service
+  name: Less-than-truckload service
+  category: Services
+  kind: service
+  modes:
+  - highway-motor-carrier
+  summary: Several shippers share a trailer.
+  details:
+    what_it_carries: Smaller palletized shipments, sorted at terminals.
+    who_runs_it: Carriers with a network of terminals.
+    how_it_is_counted: Shipments and hundredweight.
+    lifecycle: Terminals and routes are redrawn as demand shifts.
+    who_works_on_it: Drivers, dock workers, dispatchers.
+    environment: Sharing a trailer fills space that would otherwise run empty.
+    easily_confused_with: One trailer trip can include dozens of shipments.
+  sources:
+  - ecfr-49
+  - census-vius
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:highway-motor-carrier
+  - RELATED_TO course:highway-primer
+  - PROTECTED_BY control:manual-intake-procedure
+  - PROTECTED_BY control:recovery-updates
+  last_verified: '2026-12-23'
+- slug: container-ship
+  name: Container ship
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - maritime
+  summary: A ship built to stack standard containers.
+  details:
+    what_it_carries: Loaded and empty containers.
+    who_runs_it: Ocean carriers and ship owners.
+    how_it_is_counted: Capacity in TEU, port calls and boxes handled.
+    lifecycle: Works for decades, with dry-dock surveys, then is recycled.
+    who_works_on_it: Officers, crew, port workers.
+    environment: Low emissions per ton-mile, but large total emissions.
+    easily_confused_with: TEU capacity is not cargo weight.
+  sources:
+  - ecfr-46
+  - imo-containers
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:maritime
+  - RELATED_TO course:maritime-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: bulk-carrier
+  name: Bulk carrier
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - maritime
+  summary: A ship with large holds for loose cargo.
+  details:
+    what_it_carries: Grain, ore, coal and similar goods.
+    who_runs_it: Ship owners, often on hire to cargo owners.
+    how_it_is_counted: Deadweight tons and tons carried.
+    lifecycle: Works for decades, with regular surveys, then is recycled.
+    who_works_on_it: Officers, crew, surveyors.
+    environment: Return trips without cargo raise emissions per ton-mile.
+    easily_confused_with: Deadweight is the most the ship can carry, not what it carried.
+  sources:
+  - ecfr-46
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:maritime
+  - RELATED_TO course:maritime-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: tanker
+  name: Tanker
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - maritime
+  summary: A ship that carries liquids in tanks.
+  details:
+    what_it_carries: Crude oil, fuels, chemicals and liquefied gases.
+    who_runs_it: Tanker companies.
+    how_it_is_counted: Barrels, cubic meters or tons.
+    lifecycle: Surveyed often. U.S. law requires double hulls for oil tankers.
+    who_works_on_it: Officers, crew, inspectors.
+    environment: A spill can cause lasting harm, so prevention rules are strict.
+    easily_confused_with: A barrel measures volume. Its weight depends on the product.
+  sources:
+  - ecfr-46
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:maritime
+  - RELATED_TO course:maritime-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: inland-barge
+  name: Inland barge
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - maritime
+  summary: A flat-bottomed vessel pushed in groups by a towboat.
+  details:
+    what_it_carries: Grain, fuels, aggregates and heavy equipment.
+    who_runs_it: Barge lines.
+    how_it_is_counted: Tons and ton-miles.
+    lifecycle: Steel hulls are repaired and reused for decades.
+    who_works_on_it: Deckhands, towboat pilots, repair crews.
+    environment: Uses little fuel per ton-mile. Low water can cut the load.
+    easily_confused_with: A tow is a group of barges, so tows and barges are different counts.
+  sources:
+  - ecfr-46
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:maritime
+  - RELATED_TO course:maritime-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: passenger-ferry
+  name: Passenger ferry
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - maritime
+  - mass-transit-passenger-rail
+  summary: A vessel that carries people, and sometimes vehicles, across water.
+  details:
+    what_it_carries: Walk-on passengers and vehicles.
+    who_runs_it: Public agencies and private operators.
+    how_it_is_counted: Boardings and vehicle crossings.
+    lifecycle: Works for decades and is inspected regularly.
+    who_works_on_it: Captains, deckhands, ticket staff.
+    environment: Some short routes now use electric or hybrid ferries.
+    easily_confused_with: A ferry can belong to both the maritime and transit counts.
+  sources:
+  - fta-ntd-annual
+  - ecfr-46
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:maritime
+  - CLASSIFIED_AS mode:mass-transit-passenger-rail
+  - RELATED_TO course:maritime-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: container-terminal
+  name: Container terminal
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - maritime
+  summary: A port area where containers move between ships and land transport.
+  details:
+    what_it_carries: Containers, chassis and equipment.
+    who_runs_it: Port authorities and private terminal companies.
+    how_it_is_counted: Boxes or TEU handled.
+    lifecycle: Cranes and pavement are renewed over decades.
+    who_works_on_it: Crane operators, longshore workers, clerks.
+    environment: Trucks, ships and equipment affect air quality nearby.
+    easily_confused_with: Boxes moved between two ships may be counted twice, once each way.
+  sources:
+  - ecfr-46
+  - imo-containers
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:maritime
+  - RELATED_TO course:maritime-primer
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: navigation-lock
+  name: Navigation lock
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - maritime
+  summary: A chamber that raises or lowers vessels between water levels.
+  details:
+    what_it_carries: Barge tows and other vessels.
+    who_runs_it: Mostly the U.S. Army Corps of Engineers.
+    how_it_is_counted: Lockages and tons passed.
+    lifecycle: Many are old. Large repairs are planned as projects.
+    who_works_on_it: Lock operators, engineers, divers.
+    environment: Works with a dam, which changes how a river flows.
+    easily_confused_with: A lock is part of a waterway. It is not a port.
+  sources:
+  - ecfr-46
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:maritime
+  - RELATED_TO course:maritime-primer
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: liner-shipping
+  name: Liner shipping
+  category: Services
+  kind: service
+  modes:
+  - maritime
+  summary: Container service that runs to a fixed schedule.
+  details:
+    what_it_carries: Containers from many shippers.
+    who_runs_it: Ocean container carriers, often sharing ships.
+    how_it_is_counted: Sailings, TEU and schedule reliability.
+    lifecycle: Schedules change with season and demand.
+    who_works_on_it: Planners, agents, ship crews.
+    environment: Slower sailing saves fuel and takes longer.
+    easily_confused_with: Several carriers can sell space on the same ship.
+  sources:
+  - ecfr-46
+  - imo-containers
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:maritime
+  - RELATED_TO course:maritime-primer
+  - PROTECTED_BY control:manual-intake-procedure
+  - PROTECTED_BY control:recovery-updates
+  last_verified: '2026-12-23'
+- slug: container
+  name: Intermodal container
+  category: Cargo units
+  kind: cargo-unit
+  modes:
+  - maritime
+  - freight-rail
+  - highway-motor-carrier
+  summary: A standard steel box that moves by ship, train and truck without being unpacked.
+  details:
+    what_it_carries: Almost any packaged goods.
+    who_runs_it: Ocean carriers and leasing companies.
+    how_it_is_counted: Boxes and nominal TEU.
+    lifecycle: Used for years, then repaired, sold for storage or recycled.
+    who_works_on_it: Inspectors, repair workers, crane operators.
+    environment: Moving empty boxes back uses fuel but delivers no goods.
+    easily_confused_with: The box has one ID from start to finish. Changing vehicle does not make a new container or new cargo.
+    explainer: One 20-foot box is 1 nominal TEU. One 40-foot box is 2 nominal TEU. Neither tells you the weight.
+  sources:
+  - bic
+  - imo-containers
+  - imo-vgm
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:maritime
+  - CLASSIFIED_AS mode:freight-rail
+  - CLASSIFIED_AS mode:highway-motor-carrier
+  - RELATED_TO course:intermodal-transfers
+  - PROTECTED_BY control:handoff-record
+  - PROTECTED_BY control:duplicate-check
+  last_verified: '2026-12-23'
+- slug: break-bulk-cargo
+  name: Break-bulk cargo
+  category: Cargo units
+  kind: cargo-unit
+  modes:
+  - maritime
+  summary: Goods loaded piece by piece, without a container.
+  details:
+    what_it_carries: Steel, lumber, machinery and project cargo.
+    who_runs_it: Shippers, with specialist carriers and terminals.
+    how_it_is_counted: Pieces and tons.
+    lifecycle: Each piece is packed, lifted and checked at every handoff.
+    who_works_on_it: Longshore workers, riggers, tally clerks.
+    environment: More packing and lifting than containers need.
+    easily_confused_with: It is not loose bulk. Every piece is handled separately.
+  sources:
+  - ecfr-46
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:maritime
+  - RELATED_TO course:maritime-primer
+  - PROTECTED_BY control:handoff-record
+  - PROTECTED_BY control:duplicate-check
+  last_verified: '2026-12-23'
+- slug: transit-bus
+  name: Transit bus
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - mass-transit-passenger-rail
+  summary: A bus used on a public route.
+  details:
+    what_it_carries: Seated and standing passengers.
+    who_runs_it: Public agencies and their contractors.
+    how_it_is_counted: Vehicle revenue miles, revenue hours and boardings.
+    lifecycle: Agencies plan replacement by age and mileage.
+    who_works_on_it: Operators, mechanics, cleaners.
+    environment: Emissions per traveler depend on ridership and fuel type.
+    easily_confused_with: Boardings count people getting on, not people.
+  sources:
+  - fta-ntd-annual
+  - access-board-vehicles
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:mass-transit-passenger-rail
+  - RELATED_TO course:transit-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: heavy-rail-car
+  name: Heavy rail car
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - mass-transit-passenger-rail
+  summary: A high-capacity electric rail car, used on subways and elevated lines.
+  details:
+    what_it_carries: Large numbers of city passengers.
+    who_runs_it: Public transit agencies.
+    how_it_is_counted: Boardings and passenger-miles.
+    lifecycle: Overhauled midway through a life of several decades.
+    who_works_on_it: Train operators, technicians.
+    environment: Electric, so emissions depend on how power is made.
+    easily_confused_with: Heavy rail means high capacity. It does not mean freight.
+  sources:
+  - fta-ntd-annual
+  - access-board-vehicles
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:mass-transit-passenger-rail
+  - RELATED_TO course:transit-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: light-rail-vehicle
+  name: Light rail vehicle
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - mass-transit-passenger-rail
+  summary: An electric rail vehicle that can run on streets or on its own track.
+  details:
+    what_it_carries: City and suburban passengers.
+    who_runs_it: Public transit agencies.
+    how_it_is_counted: Boardings and passenger-miles.
+    lifecycle: Overhauled midway through a life of several decades.
+    who_works_on_it: Operators, technicians.
+    environment: Electric, so emissions depend on how power is made.
+    easily_confused_with: Streetcars are reported separately in federal data.
+  sources:
+  - fta-ntd-annual
+  - access-board-vehicles
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:mass-transit-passenger-rail
+  - RELATED_TO course:transit-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: commuter-rail-train
+  name: Commuter rail train
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - mass-transit-passenger-rail
+  summary: A train that links suburbs with a city center.
+  details:
+    what_it_carries: Passengers on longer trips.
+    who_runs_it: Regional agencies, sometimes run by contract.
+    how_it_is_counted: Boardings and passenger-miles.
+    lifecycle: Locomotives and coaches are rebuilt during their lives.
+    who_works_on_it: Engineers, conductors, mechanics.
+    environment: Diesel or electric, depending on the line.
+    easily_confused_with: Fewer boardings can still mean many passenger-miles.
+  sources:
+  - fta-ntd-annual
+  - access-board-vehicles
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:mass-transit-passenger-rail
+  - RELATED_TO course:transit-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: bus-stop
+  name: Bus stop
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - mass-transit-passenger-rail
+  summary: A marked place where a bus picks up and sets down passengers.
+  details:
+    what_it_carries: Waiting passengers and service information.
+    who_runs_it: Transit agencies with cities or counties.
+    how_it_is_counted: Stops and share that are accessible.
+    lifecycle: Signs, shelters and pavement are checked and renewed.
+    who_works_on_it: Maintenance crews, planners.
+    environment: Shade and a good sidewalk help people choose transit.
+    easily_confused_with: An accessible bus does not help if the stop is not accessible.
+  sources:
+  - fta-ntd-annual
+  - access-board-vehicles
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:mass-transit-passenger-rail
+  - RELATED_TO course:accessible-transport
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: transit-station
+  name: Transit station
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - mass-transit-passenger-rail
+  summary: A place built for boarding trains or several bus routes.
+  details:
+    what_it_carries: Passengers changing between services.
+    who_runs_it: Transit agencies.
+    how_it_is_counted: Entries, transfers and working elevators.
+    lifecycle: Elevators and lighting need frequent care. Large rebuilds are rare.
+    who_works_on_it: Station agents, elevator technicians, cleaners.
+    environment: Homes and jobs near a station can shorten trips.
+    easily_confused_with: Entries are not boardings. Someone changing trains may enter once and board twice.
+  sources:
+  - fta-ntd-annual
+  - access-board-vehicles
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:mass-transit-passenger-rail
+  - RELATED_TO course:transit-primer
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: exclusive-guideway
+  name: Exclusive guideway
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - mass-transit-passenger-rail
+  summary: A track or lane used only by transit.
+  details:
+    what_it_carries: Rail or bus rapid transit vehicles.
+    who_runs_it: Transit agencies.
+    how_it_is_counted: Directional route miles.
+    lifecycle: Track and signals are renewed in sections.
+    who_works_on_it: Track workers, signal technicians.
+    environment: Noise and vibration are managed near homes.
+    easily_confused_with: Directional route miles count each direction, so they exceed the street length.
+  sources:
+  - fta-ntd-annual
+  - access-board-vehicles
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:mass-transit-passenger-rail
+  - RELATED_TO course:transit-primer
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: fixed-route-service
+  name: Fixed-route service
+  category: Services
+  kind: service
+  modes:
+  - mass-transit-passenger-rail
+  summary: Transit that follows a set route and timetable.
+  details:
+    what_it_carries: Anyone who boards at a stop.
+    who_runs_it: Public agencies and contractors.
+    how_it_is_counted: Boardings, revenue miles and revenue hours.
+    lifecycle: Schedules are reviewed several times a year.
+    who_works_on_it: Operators, schedulers, dispatchers.
+    environment: Fuller vehicles mean lower emissions per traveler.
+    easily_confused_with: More service supplied does not always mean more riders.
+  sources:
+  - fta-ntd-annual
+  - access-board-vehicles
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:mass-transit-passenger-rail
+  - RELATED_TO course:passenger-counting-course
+  - PROTECTED_BY control:manual-intake-procedure
+  - PROTECTED_BY control:recovery-updates
+  last_verified: '2026-12-23'
+- slug: demand-response-service
+  name: Demand-response service
+  category: Services
+  kind: service
+  modes:
+  - mass-transit-passenger-rail
+  summary: Transit that is booked, including paratransit for people who cannot use fixed routes.
+  details:
+    what_it_carries: Passengers who have booked, often with mobility aids.
+    who_runs_it: Public agencies, contractors and nonprofits.
+    how_it_is_counted: Trips, revenue hours and on-time pickups.
+    lifecycle: Trips are booked, grouped and planned daily.
+    who_works_on_it: Drivers, schedulers, call-takers.
+    environment: Few riders per vehicle, so emissions per traveler can be high.
+    easily_confused_with: Low boardings per hour are normal here. Compare it with similar service only.
+  sources:
+  - fta-ntd-annual
+  - access-board-vehicles
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:mass-transit-passenger-rail
+  - RELATED_TO course:accessible-transport
+  - PROTECTED_BY control:manual-intake-procedure
+  - PROTECTED_BY control:recovery-updates
+  last_verified: '2026-12-23'
+- slug: intercity-passenger-rail
+  name: Intercity passenger rail
+  category: Services
+  kind: service
+  modes:
+  - mass-transit-passenger-rail
+  summary: Trains that run between cities.
+  details:
+    what_it_carries: Longer-distance passengers.
+    who_runs_it: Amtrak, with some state and private services.
+    how_it_is_counted: Passenger trips and passenger-miles.
+    lifecycle: Trains are rebuilt during their lives. Funding often comes year by year.
+    who_works_on_it: Engineers, conductors, station staff.
+    environment: Electric in some corridors and diesel elsewhere.
+    easily_confused_with: It is usually left out of transit totals.
+  sources:
+  - bts-mts
+  - ecfr-49
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:mass-transit-passenger-rail
+  - RELATED_TO course:transit-primer
+  - PROTECTED_BY control:manual-intake-procedure
+  - PROTECTED_BY control:recovery-updates
+  last_verified: '2026-12-23'
+- slug: gas-transmission-pipeline
+  name: Gas transmission pipeline
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - pipeline
+  summary: A large pipeline that moves natural gas over long distances.
+  details:
+    what_it_carries: Natural gas.
+    who_runs_it: Pipeline companies.
+    how_it_is_counted: Miles of pipe and volume delivered.
+    lifecycle: Can work for decades, with inspection and repair.
+    who_works_on_it: Controllers, technicians, inspectors.
+    environment: Leaked methane is a strong greenhouse gas.
+    easily_confused_with: Miles are the size of the system. They are not the amount moved.
+  sources:
+  - ecfr-49
+  - faf5-guide
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:pipeline
+  - RELATED_TO course:pipeline-primer
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: gas-distribution-system
+  name: Gas distribution system
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - pipeline
+  summary: The local network of mains and services that reaches customers.
+  details:
+    what_it_carries: Natural gas at lower pressure.
+    who_runs_it: Local gas utilities.
+    how_it_is_counted: Miles of main and number of services.
+    lifecycle: Older pipe is replaced in long programs.
+    who_works_on_it: Service technicians, crews, emergency staff.
+    environment: Replacing leaky mains cuts methane emissions.
+    easily_confused_with: Distribution miles and transmission miles are different systems.
+  sources:
+  - ecfr-49
+  - faf5-guide
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:pipeline
+  - RELATED_TO course:pipeline-primer
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: hazardous-liquid-pipeline
+  name: Hazardous liquid pipeline
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - pipeline
+  summary: A pipeline for crude oil, fuels and other liquids.
+  details:
+    what_it_carries: Crude oil, gasoline, diesel, jet fuel and similar products.
+    who_runs_it: Pipeline companies.
+    how_it_is_counted: Miles, barrels and barrel-miles.
+    lifecycle: Can work for decades, with inspection and repair.
+    who_works_on_it: Controllers, technicians, inspectors.
+    environment: A spill can harm soil and water.
+    easily_confused_with: A barrel moved 100 miles is 100 barrel-miles, but still one barrel.
+  sources:
+  - ecfr-49
+  - faf5-guide
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:pipeline
+  - RELATED_TO course:pipeline-primer
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: gathering-line
+  name: Gathering line
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - pipeline
+  summary: A pipeline that collects product near where it is produced.
+  details:
+    what_it_carries: Raw gas or crude oil.
+    who_runs_it: Producers and gathering companies.
+    how_it_is_counted: Miles, by type.
+    lifecycle: Use rises and falls with production in the area.
+    who_works_on_it: Field technicians, inspectors.
+    environment: Small leaks can add up to large methane losses.
+    easily_confused_with: Reporting coverage has changed over time, so a jump in miles may be a rule change.
+  sources:
+  - ecfr-49
+  - faf5-guide
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:pipeline
+  - RELATED_TO course:pipeline-primer
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: product-terminal
+  name: Product terminal
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - pipeline
+  summary: A site class where fuel is received, stored and loaded for local delivery.
+  details:
+    what_it_carries: Fuels and other liquids.
+    who_runs_it: Pipeline, fuel and storage companies.
+    how_it_is_counted: Volume received and delivered.
+    lifecycle: Tanks are inspected and relined over decades.
+    who_works_on_it: Terminal operators, inspectors, drivers.
+    environment: Vapor and spill controls protect air and water.
+    easily_confused_with: Volume passing through is not volume stored.
+  sources:
+  - ecfr-49
+  - faf5-guide
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:pipeline
+  - RELATED_TO course:pipeline-primer
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: common-carrier-pipeline-service
+  name: Common-carrier pipeline service
+  category: Services
+  kind: service
+  modes:
+  - pipeline
+  summary: Transport offered to any qualified shipper under published terms.
+  details:
+    what_it_carries: Product owned by several shippers.
+    who_runs_it: Pipeline companies under published terms.
+    how_it_is_counted: Volume and tariff revenue.
+    lifecycle: Terms and rates are filed and revised.
+    who_works_on_it: Schedulers, controllers, tariff analysts.
+    environment: Pumping uses energy, but there is no vehicle to send back empty.
+    easily_confused_with: The pipeline usually does not own the product.
+  sources:
+  - ecfr-49
+  - faf5-guide
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:pipeline
+  - RELATED_TO course:pipeline-primer
+  - PROTECTED_BY control:manual-intake-procedure
+  - PROTECTED_BY control:recovery-updates
+  last_verified: '2026-12-23'
+- slug: product-batch
+  name: Product batch
+  category: Cargo units
+  kind: cargo-unit
+  modes:
+  - pipeline
+  summary: One quantity of one product sent through a shared pipeline.
+  details:
+    what_it_carries: A single grade of fuel or crude.
+    who_runs_it: The shipper owns the product. The pipeline carries it.
+    how_it_is_counted: Barrels.
+    lifecycle: Ordered, measured, moved, measured again and delivered.
+    who_works_on_it: Schedulers, gaugers, laboratory staff.
+    environment: Mixed product between two batches must be sorted or reprocessed.
+    easily_confused_with: It has no container. Documents and measurement keep it identified.
+  sources:
+  - ecfr-49
+  - faf5-guide
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:pipeline
+  - RELATED_TO course:pipeline-primer
+  - PROTECTED_BY control:handoff-record
+  - PROTECTED_BY control:duplicate-check
+  last_verified: '2026-12-23'
+- slug: boxcar
+  name: Boxcar
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - freight-rail
+  summary: An enclosed railcar with side doors.
+  details:
+    what_it_carries: Paper, packaged goods and other weather-sensitive freight.
+    who_runs_it: Railroads, leasing companies and shippers.
+    how_it_is_counted: Carloads and tons.
+    lifecycle: Works for decades, then is retired under age limits.
+    who_works_on_it: Car inspectors, loaders.
+    environment: Rail uses less fuel per ton-mile than trucks for most heavy goods.
+    easily_confused_with: A carload is one loaded car, whatever its weight.
+  sources:
+  - aar-facts
+  - stb
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:freight-rail
+  - RELATED_TO course:freight-rail-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: covered-hopper
+  name: Covered hopper
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - freight-rail
+  summary: A closed railcar that unloads from below.
+  details:
+    what_it_carries: Grain, cement, plastic pellets and similar dry goods.
+    who_runs_it: Shippers, leasing companies and railroads.
+    how_it_is_counted: Carloads and tons.
+    lifecycle: Works for decades. Liners and gates are repaired.
+    who_works_on_it: Car inspectors, loaders.
+    environment: Often returns empty, which counts against the trip.
+    easily_confused_with: Grain carloads and tons move together only if cars are loaded alike.
+  sources:
+  - aar-facts
+  - stb
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:freight-rail
+  - RELATED_TO course:freight-rail-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: rail-tank-car
+  name: Rail tank car
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - freight-rail
+  summary: A railcar for liquids and compressed gases.
+  details:
+    what_it_carries: Fuels, chemicals and food-grade liquids.
+    who_runs_it: Mostly shippers and leasing companies.
+    how_it_is_counted: Carloads and gallons.
+    lifecycle: Built, tested and repaired to federal tank car rules.
+    who_works_on_it: Tank car inspectors, loaders.
+    environment: Stronger car designs reduce the chance of a release.
+    easily_confused_with: Many tank cars belong to shippers or leasing firms, not railroads.
+  sources:
+  - aar-facts
+  - stb
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:freight-rail
+  - RELATED_TO course:freight-rail-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: well-car
+  name: Well car
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - freight-rail
+  summary: A low railcar that can carry containers stacked two high.
+  details:
+    what_it_carries: Intermodal containers.
+    who_runs_it: Railroads and shared car pools.
+    how_it_is_counted: Platforms and intermodal units carried.
+    lifecycle: Works for decades with regular wheel and brake work.
+    who_works_on_it: Car inspectors, crane operators.
+    environment: Stacking boxes moves more cargo per train.
+    easily_confused_with: One car can carry several intermodal units.
+  sources:
+  - aar-facts
+  - stb
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:freight-rail
+  - RELATED_TO course:intermodal-transfers
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: class-i-railroad-network
+  name: Class I railroad network
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - freight-rail
+  summary: The combined track of the largest freight railroads.
+  details:
+    what_it_carries: Long-distance freight.
+    who_runs_it: Private railroad companies.
+    how_it_is_counted: Route miles, carloads and ton-miles.
+    lifecycle: Rail, ties and ballast are renewed every year in sections.
+    who_works_on_it: Track workers, dispatchers, train crews.
+    environment: Land and habitat along the track need care.
+    easily_confused_with: Class I is a revenue category, not a measure of quality.
+  sources:
+  - aar-facts
+  - stb
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:freight-rail
+  - RELATED_TO course:freight-rail-primer
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: short-line-railroad
+  name: Short line railroad
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - freight-rail
+  summary: A smaller railroad that often serves the first or last miles.
+  details:
+    what_it_carries: Local shippers' freight.
+    who_runs_it: Small private companies and public owners.
+    how_it_is_counted: Carloads handled.
+    lifecycle: Often runs on track sold by a larger railroad.
+    who_works_on_it: Small crews who do several jobs.
+    environment: Can keep heavy goods off local roads.
+    easily_confused_with: A car handled by two railroads can appear in both of their counts.
+  sources:
+  - aar-facts
+  - stb
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:freight-rail
+  - RELATED_TO course:freight-rail-primer
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: intermodal-terminal
+  name: Intermodal terminal
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - freight-rail
+  summary: A place where containers and trailers move between train and truck.
+  details:
+    what_it_carries: Containers, trailers and chassis.
+    who_runs_it: Railroads and terminal contractors.
+    how_it_is_counted: Lifts.
+    lifecycle: Cranes and pavement are renewed over decades.
+    who_works_on_it: Crane operators, clerks, inspectors.
+    environment: Truck lines at the gate affect local air.
+    easily_confused_with: One box may be lifted more than once. Lifts are not shipments.
+  sources:
+  - aar-facts
+  - stb
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:freight-rail
+  - RELATED_TO course:intermodal-transfers
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: unit-train-service
+  name: Unit train service
+  category: Services
+  kind: service
+  modes:
+  - freight-rail
+  summary: One train that carries one commodity for one customer.
+  details:
+    what_it_carries: Coal, grain, crude oil or similar bulk goods.
+    who_runs_it: Freight railroads, for large shippers.
+    how_it_is_counted: Trains, carloads and tons.
+    lifecycle: Planned under contract, often for a year or more.
+    who_works_on_it: Train crews, planners.
+    environment: Fuel use per ton-mile is low, but the train often returns empty.
+    easily_confused_with: It is unrelated to an intermodal unit, although the words look alike.
+  sources:
+  - aar-facts
+  - stb
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:freight-rail
+  - RELATED_TO course:freight-rail-primer
+  - PROTECTED_BY control:manual-intake-procedure
+  - PROTECTED_BY control:recovery-updates
+  last_verified: '2026-12-23'
+- slug: rail-intermodal-service
+  name: Rail intermodal service
+  category: Services
+  kind: service
+  modes:
+  - freight-rail
+  summary: Containers and trailers carried by rail between truck trips.
+  details:
+    what_it_carries: Consumer goods, parcels and imports.
+    who_runs_it: Railroads, trucking and logistics companies.
+    how_it_is_counted: Intermodal units.
+    lifecycle: Runs on train schedules with truck trips at both ends.
+    who_works_on_it: Planners, drivers, crane operators.
+    environment: Count the truck trips at both ends when comparing.
+    easily_confused_with: Do not add units to carloads.
+  sources:
+  - aar-facts
+  - stb
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:freight-rail
+  - RELATED_TO course:intermodal-transfers
+  - PROTECTED_BY control:manual-intake-procedure
+  - PROTECTED_BY control:recovery-updates
+  last_verified: '2026-12-23'
+- slug: delivery-van
+  name: Delivery van
+  category: Vehicles
+  kind: vehicle
+  modes:
+  - postal-shipping
+  summary: A light vehicle used for local mail or parcel delivery.
+  details:
+    what_it_carries: Letters and parcels.
+    who_runs_it: The Postal Service, parcel carriers and contractors.
+    how_it_is_counted: Stops, packages and miles.
+    lifecycle: Heavy daily use, with many stops and starts.
+    who_works_on_it: Carriers, drivers, mechanics.
+    environment: Short, stop-and-go routes suit electric vans.
+    easily_confused_with: Packages per stop vary, so stops are not deliveries.
+  sources:
+  - usps-facts
+  - usps-dmm
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:postal-shipping
+  - RELATED_TO course:postal-primer
+  - PROTECTED_BY control:handoff-record
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: sorting-center
+  name: Sorting center
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - postal-shipping
+  summary: A building class where mail or parcels are sorted by address.
+  details:
+    what_it_carries: Letters, flats and parcels.
+    who_runs_it: The Postal Service and parcel carriers.
+    how_it_is_counted: Pieces sorted.
+    lifecycle: Sorting machines are replaced as mail and parcels change.
+    who_works_on_it: Mail handlers, machine technicians, supervisors.
+    environment: Lighting, conveyors and trucks are the main energy uses.
+    easily_confused_with: One parcel can be sorted several times. Sorts are not deliveries.
+  sources:
+  - usps-facts
+  - usps-dmm
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:postal-shipping
+  - RELATED_TO course:postal-primer
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: post-office
+  name: Post office
+  category: Infrastructure classes
+  kind: infrastructure
+  modes:
+  - postal-shipping
+  summary: A public counter for mailing, collection and other services.
+  details:
+    what_it_carries: Letters, parcels and post office boxes.
+    who_runs_it: The U.S. Postal Service.
+    how_it_is_counted: Locations and transactions.
+    lifecycle: Buildings are leased or owned and kept for decades.
+    who_works_on_it: Clerks, carriers, postmasters.
+    environment: One counter visit can combine many errands.
+    easily_confused_with: A post office is not a delivery point, although its boxes are.
+  sources:
+  - usps-facts
+  - usps-dmm
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:postal-shipping
+  - RELATED_TO course:postal-primer
+  - PROTECTED_BY control:service-dependency-map
+  - GUIDED_BY safety:inspection-and-maintenance
+  last_verified: '2026-12-23'
+- slug: letter-mail-service
+  name: Letter mail service
+  category: Services
+  kind: service
+  modes:
+  - postal-shipping
+  summary: Collection and delivery of letters and cards.
+  details:
+    what_it_carries: Letters, bills, ballots and notices.
+    who_runs_it: The U.S. Postal Service.
+    how_it_is_counted: Pieces and on-time share.
+    lifecycle: A letter is collected, sorted, moved and delivered.
+    who_works_on_it: Letter carriers, clerks, drivers.
+    environment: The route is driven or walked anyway, so one more letter adds little.
+    easily_confused_with: Pieces of mail are not packages.
+  sources:
+  - usps-facts
+  - usps-dmm
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:postal-shipping
+  - RELATED_TO course:postal-primer
+  - PROTECTED_BY control:manual-intake-procedure
+  - PROTECTED_BY control:recovery-updates
+  last_verified: '2026-12-23'
+- slug: parcel-delivery-service
+  name: Parcel delivery service
+  category: Services
+  kind: service
+  modes:
+  - postal-shipping
+  summary: Collection, sorting and delivery of packages.
+  details:
+    what_it_carries: Boxes and padded envelopes.
+    who_runs_it: The Postal Service and private carriers.
+    how_it_is_counted: Packages delivered and on-time share.
+    lifecycle: A parcel is picked up, sorted, moved, delivered and sometimes returned.
+    who_works_on_it: Drivers, sorters, customer service staff.
+    environment: A failed delivery means a second trip.
+    easily_confused_with: Several scans of one parcel are still one delivery.
+  sources:
+  - usps-facts
+  - usps-dmm
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:postal-shipping
+  - RELATED_TO course:postal-primer
+  - PROTECTED_BY control:manual-intake-procedure
+  - PROTECTED_BY control:recovery-updates
+  last_verified: '2026-12-23'
+- slug: parcel
+  name: Parcel
+  category: Cargo units
+  kind: cargo-unit
+  modes:
+  - postal-shipping
+  summary: One package with one address and one tracking record.
+  details:
+    what_it_carries: Goods from one sender to one address.
+    who_runs_it: The sender owns it until terms say otherwise. A carrier handles it.
+    how_it_is_counted: Pieces, weight and size.
+    lifecycle: Labeled, scanned, sorted, delivered and sometimes returned.
+    who_works_on_it: Sorters, drivers, claims staff.
+    environment: A box that fits the item saves space and packing.
+    easily_confused_with: One order can be split into several parcels.
+  sources:
+  - usps-facts
+  - usps-dmm
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS mode:postal-shipping
+  - RELATED_TO course:postal-primer
+  - PROTECTED_BY control:handoff-record
+  - PROTECTED_BY control:duplicate-check
+  last_verified: '2026-12-23'

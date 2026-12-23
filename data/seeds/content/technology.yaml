@@ -1,0 +1,329 @@
+table: technologies
+items:
+- slug: transportation-management-system
+  name: Transportation management system
+  category: Office systems
+  summary: Software that plans loads, records status and starts billing.
+  details:
+    layer: enterprise_it
+    why_it_matters: It holds the order, load and invoice in one place.
+    where_it_is_used: Shippers, brokers and carriers.
+    limits: It shows what was typed in, not what happened on the road.
+    safe_use:
+    - Limit who can change rates
+    - Export essential records every day
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - PROTECTED_BY control:least-privilege
+  - PROTECTED_BY control:offline-backups
+  last_verified: '2026-12-23'
+- slug: electronic-proof-of-delivery
+  name: Electronic proof of delivery
+  category: Office systems
+  summary: A phone or handheld record of a signature, time and photo.
+  details:
+    layer: enterprise_it
+    why_it_matters: Billing can start sooner and there are fewer lost papers.
+    where_it_is_used: Truck, parcel and courier deliveries.
+    limits: A photo can hold personal details. A repeated message is not a second delivery.
+    safe_use:
+    - Give every delivery one ID
+    - Keep a paper form for outages
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - RELATED_TO concept:proof-of-delivery
+  - PROTECTED_BY control:duplicate-check
+  last_verified: '2026-12-23'
+- slug: electronic-logging-device
+  name: Electronic logging device
+  category: Movement support
+  summary: A device that records a commercial driver's driving time.
+  details:
+    layer: cross
+    why_it_matters: It supports the federal limits on driving hours.
+    where_it_is_used: Many interstate trucks and buses.
+    limits: It records driving time. It does not measure fatigue.
+    safe_use:
+    - Know the paper fallback
+    - Protect driver data
+  sources:
+  - ecfr-49
+  - federal-register
+  - applied-insight-editorial
+  related:
+  - REGULATED_BY regulation:eld-rule
+  last_verified: '2026-12-23'
+- slug: telematics
+  name: Vehicle telematics
+  category: Movement support
+  summary: Sensors and a mobile link that report vehicle use and condition.
+  details:
+    layer: cross
+    why_it_matters: Maintenance can be planned before a breakdown.
+    where_it_is_used: Truck, bus and delivery fleets.
+    limits: Location history is personal data about the driver.
+    safe_use:
+    - Collect only what is needed
+    - Tell drivers what is recorded
+  sources:
+  - nist-privacy
+  - applied-insight-editorial
+  related:
+  - PROTECTED_BY control:data-minimization
+  last_verified: '2026-12-23'
+- slug: fare-collection
+  name: Fare collection systems
+  category: Office systems
+  summary: Ticket machines, cards, phones and gates that take fares.
+  details:
+    layer: enterprise_it
+    why_it_matters: Fares fund service, and the data shows where people board.
+    where_it_is_used: Buses, trains and ferries.
+    limits: Tap data can reveal a person's movements.
+    safe_use:
+    - Decide in advance when to open the gates
+    - Publish only totals
+  sources:
+  - fta-ntd-annual
+  - sfmta-2016
+  - applied-insight-editorial
+  related:
+  - PROTECTED_BY control:small-cell-rule
+  - DOCUMENTED_IN case:muni-ransomware-2016
+  last_verified: '2026-12-23'
+- slug: automatic-passenger-counter
+  name: Automatic passenger counter
+  category: Movement support
+  summary: Sensors at vehicle doors that count people getting on and off.
+  details:
+    layer: cross
+    why_it_matters: It gives boardings without checking tickets.
+    where_it_is_used: Buses and trains.
+    limits: Counters miss people and double-count others, so agencies check samples by hand.
+    safe_use:
+    - State the counting method with the figure
+    - Do not store images if a count is enough
+  sources:
+  - fta-ntd-annual
+  - applied-insight-editorial
+  related:
+  - MEASURED_BY metric:transit-boardings
+  last_verified: '2026-12-23'
+- slug: gtfs-schedules
+  name: Open schedule data (GTFS)
+  category: Data exchange
+  summary: A shared format for routes, stops and times that trip planners can read.
+  details:
+    layer: cross
+    why_it_matters: One file feeds many apps.
+    where_it_is_used: Transit agencies around the world.
+    limits: It says what is planned. Live changes need a separate feed.
+    safe_use:
+    - Validate before publishing
+    - Include accessibility fields
+  sources:
+  - gtfs
+  - applied-insight-editorial
+  related:
+  - USED_IN mode:mass-transit-passenger-rail
+  last_verified: '2026-12-23'
+- slug: reservation-systems
+  name: Reservation and departure systems
+  category: Office systems
+  summary: Systems that sell seats, check in passengers and produce passenger lists.
+  details:
+    layer: enterprise_it
+    why_it_matters: A failure can stop boarding even when aircraft are ready.
+    where_it_is_used: Airlines, intercity rail and buses.
+    limits: They depend on many outside suppliers.
+    safe_use:
+    - Practice manual check-in
+    - Prepare rebooking messages
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - USED_IN mode:aviation
+  - PROTECTED_BY control:message-templates
+  last_verified: '2026-12-23'
+- slug: terminal-operating-system
+  name: Terminal operating system
+  category: Office systems
+  summary: Software that records where containers are and which truck collects them.
+  details:
+    layer: enterprise_it
+    why_it_matters: It connects ship, yard, gate and billing records.
+    where_it_is_used: Ports and rail terminals.
+    limits: Yard positions are sensitive and are never shown here.
+    safe_use:
+    - Keep release lists available offline
+    - Limit access by role
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - USED_IN mode:maritime
+  - USED_IN mode:freight-rail
+  last_verified: '2026-12-23'
+- slug: electronic-bill-of-lading
+  name: Electronic bill of lading
+  category: Data exchange
+  summary: A digital version of the shipping document.
+  details:
+    layer: cross
+    why_it_matters: It is faster to send and harder to lose.
+    where_it_is_used: Ocean, rail and truck freight.
+    limits: All parties must accept the same format and rules.
+    safe_use:
+    - Keep version history
+    - Agree a paper fallback
+  sources:
+  - ecfr-49
+  - applied-insight-editorial
+  related:
+  - RELATED_TO concept:bill-of-lading
+  - PROTECTED_BY control:version-history
+  last_verified: '2026-12-23'
+- slug: electronic-data-interchange
+  name: Electronic data interchange
+  category: Data exchange
+  summary: Standard computer messages for orders, load offers, status and invoices.
+  details:
+    layer: cross
+    why_it_matters: Two firms can exchange records without retyping them.
+    where_it_is_used: Large shippers, carriers and railroads.
+    limits: A wrong mapping repeats the same error on every message.
+    safe_use:
+    - Check daily totals with partners
+    - Reject messages with unknown fields
+  sources:
+  - nist-csf-2
+  - applied-insight-editorial
+  related:
+  - PROTECTED_BY control:daily-totals
+  last_verified: '2026-12-23'
+- slug: barcode-and-rfid
+  name: Barcodes and radio tags
+  category: Movement support
+  summary: Labels that a scanner or reader can identify.
+  details:
+    layer: cross
+    why_it_matters: They link a physical item to its record.
+    where_it_is_used: Parcels, bags, pallets and railcars.
+    limits: Several scans of one item are still one item.
+    safe_use:
+    - Compare IDs, not scan counts
+  sources:
+  - usps-dmm
+  - applied-insight-editorial
+  related:
+  - USED_IN mode:postal-shipping
+  last_verified: '2026-12-23'
+- slug: smart-container
+  name: Container sensors
+  category: Movement support
+  summary: Battery devices that report temperature, door events or location.
+  details:
+    layer: cross
+    why_it_matters: They can show when goods were spoiled or opened.
+    where_it_is_used: Refrigerated and high-value containers.
+    limits: Batteries fail and coverage has gaps. Missing data is not proof that nothing happened.
+    safe_use:
+    - Record gaps as gaps
+    - Limit who can see locations
+  sources:
+  - bic
+  - applied-insight-editorial
+  related:
+  - RELATED_TO archetype:container
+  last_verified: '2026-12-23'
+- slug: positive-train-control
+  name: Positive train control
+  category: Movement support
+  summary: A safety system that can stop a train before certain types of accident.
+  details:
+    layer: safety
+    why_it_matters: It backs up the crew.
+    where_it_is_used: Required U.S. main lines.
+    limits: It does not prevent every accident. This page gives no technical settings.
+    safe_use:
+    - Leave changes to qualified engineers
+  sources:
+  - ecfr-49
+  - applied-insight-editorial
+  related:
+  - USED_IN mode:freight-rail
+  - RELATED_TO safety:safety-management-system
+  last_verified: '2026-12-23'
+- slug: electric-vehicles
+  name: Electric trucks and buses
+  category: Energy and emissions
+  summary: Vehicles that run on batteries instead of diesel.
+  details:
+    layer: cross
+    why_it_matters: They have no tailpipe emissions and use grid power.
+    where_it_is_used: City buses, delivery vans and some regional trucks.
+    limits: Range, charging time and the source of the power all matter.
+    safe_use:
+    - Plan for charging during outages
+  sources:
+  - epa-transport-ghg
+  - applied-insight-editorial
+  related:
+  - DEPENDS_ON sector:energy
+  last_verified: '2026-12-23'
+- slug: route-optimization
+  name: Route and load planning tools
+  category: Office systems
+  summary: Software that suggests which loads, stops and order to use.
+  details:
+    layer: enterprise_it
+    why_it_matters: Fewer empty miles means lower cost per load.
+    where_it_is_used: Fleets, parcel carriers and paratransit.
+    limits: The answer is only as good as the times and costs it is given.
+    safe_use:
+    - Let people override it and record why
+  sources:
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - RELATED_TO concept:empty-miles
+  last_verified: '2026-12-23'
+- slug: machine-learning-forecasting
+  name: Machine-learning forecasts
+  category: Emerging technology
+  summary: Models that estimate demand, delay or maintenance needs from past data.
+  details:
+    layer: cross
+    why_it_matters: They can help plan staff and parts.
+    where_it_is_used: Large carriers and agencies.
+    limits: They repeat patterns in old data and can fail when conditions change.
+    safe_use:
+    - Publish the error, not just the forecast
+    - Keep a person responsible for the decision
+  sources:
+  - nist-tn1297
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: automated-vehicles
+  name: Automated driving
+  category: Emerging technology
+  summary: Vehicles that do some or all of the driving for part of a trip.
+  details:
+    layer: cross
+    why_it_matters: It could change long-distance trucking and shuttle work.
+    where_it_is_used: Pilot projects and limited services.
+    limits: Rules, evidence and public acceptance are still developing.
+    safe_use:
+    - Read safety claims with their definitions
+  sources:
+  - ecfr-49
+  - applied-insight-editorial
+  related:
+  - RELATED_TO mode:highway-motor-carrier
+  last_verified: '2026-12-23'

@@ -1,0 +1,366 @@
+table: organizations
+items:
+- slug: dot
+  name: U.S. Department of Transportation
+  category: Federal agency
+  org_type: Federal agency
+  hq_country: United States
+  website: https://www.transportation.gov
+  summary: Leads federal transportation policy, and shares responsibility for this sector with DHS.
+  details:
+    what_to_use_it_for: Policy, grants and links to each modal agency.
+  sources:
+  - cisa-transportation
+  - bts-mts
+  related:
+  - RELATED_TO mode:aviation
+  - RELATED_TO mode:highway-motor-carrier
+  - RELATED_TO mode:maritime
+  - RELATED_TO mode:mass-transit-passenger-rail
+  - RELATED_TO mode:pipeline
+  - RELATED_TO mode:freight-rail
+  last_verified: '2026-12-23'
+- slug: dhs
+  name: U.S. Department of Homeland Security
+  category: Federal agency
+  org_type: Federal agency
+  hq_country: United States
+  website: https://www.dhs.gov
+  summary: Shares responsibility for the security and resilience of the sector with the Department of Transportation.
+  details:
+    what_to_use_it_for: Security policy across sectors.
+  sources:
+  - cisa-transportation
+  related: []
+  last_verified: '2026-12-23'
+- slug: cisa
+  name: Cybersecurity and Infrastructure Security Agency
+  category: Federal agency
+  org_type: Federal agency
+  hq_country: United States
+  website: https://www.cisa.gov
+  summary: Provides free cyber and infrastructure security guidance.
+  details:
+    what_to_use_it_for: Performance goals, alerts and exercise packages.
+  sources:
+  - cisa-sectors
+  - cisa-cpg
+  related: []
+  last_verified: '2026-12-23'
+- slug: tsa
+  name: Transportation Security Administration
+  category: Federal agency
+  org_type: Federal agency
+  hq_country: United States
+  website: https://www.tsa.gov
+  summary: Leads security for aviation, and covers pipelines, rail, transit and highways.
+  details:
+    what_to_use_it_for: Security directives and surface transport resources.
+  sources:
+  - tsa-directives
+  - tsa-surface
+  related:
+  - RELATED_TO mode:aviation
+  - RELATED_TO mode:pipeline
+  - RELATED_TO mode:freight-rail
+  - RELATED_TO mode:mass-transit-passenger-rail
+  last_verified: '2026-12-23'
+- slug: uscg
+  name: U.S. Coast Guard
+  category: Federal agency
+  org_type: Federal agency
+  hq_country: United States
+  website: https://www.uscg.mil
+  summary: Covers maritime safety, security and environmental protection.
+  details:
+    what_to_use_it_for: Rules for vessels and port facilities.
+  sources:
+  - ecfr-33
+  - ecfr-46
+  related:
+  - RELATED_TO mode:maritime
+  last_verified: '2026-12-23'
+- slug: faa
+  name: Federal Aviation Administration
+  category: Federal agency
+  org_type: Federal agency
+  hq_country: United States
+  website: https://www.faa.gov
+  summary: Regulates civil aviation and runs air traffic services.
+  details:
+    what_to_use_it_for: Enplanements, safety rules and notices.
+  sources:
+  - faa-enplanements
+  - ecfr-14
+  related:
+  - RELATED_TO mode:aviation
+  last_verified: '2026-12-23'
+- slug: fmcsa
+  name: Federal Motor Carrier Safety Administration
+  category: Federal agency
+  org_type: Federal agency
+  hq_country: United States
+  website: https://www.fmcsa.dot.gov
+  summary: Regulates the safety of interstate trucks and buses.
+  details:
+    what_to_use_it_for: Driver hours, carrier registration and records rules.
+  sources:
+  - ecfr-49
+  related:
+  - RELATED_TO mode:highway-motor-carrier
+  last_verified: '2026-12-23'
+- slug: fta
+  name: Federal Transit Administration
+  category: Federal agency
+  org_type: Federal agency
+  hq_country: United States
+  website: https://www.transit.dot.gov
+  summary: Funds public transit and collects national transit data.
+  details:
+    what_to_use_it_for: Ridership, service and cost data.
+  sources:
+  - fta-ntd-annual
+  - ecfr-49
+  related:
+  - RELATED_TO mode:mass-transit-passenger-rail
+  last_verified: '2026-12-23'
+- slug: fra
+  name: Federal Railroad Administration
+  category: Federal agency
+  org_type: Federal agency
+  hq_country: United States
+  website: https://railroads.dot.gov
+  summary: Sets and enforces rail safety rules.
+  details:
+    what_to_use_it_for: Track, signal and equipment rules.
+  sources:
+  - ecfr-49
+  related:
+  - RELATED_TO mode:freight-rail
+  - RELATED_TO mode:mass-transit-passenger-rail
+  last_verified: '2026-12-23'
+- slug: phmsa
+  name: Pipeline and Hazardous Materials Safety Administration
+  category: Federal agency
+  org_type: Federal agency
+  hq_country: United States
+  website: https://www.phmsa.dot.gov
+  summary: Regulates pipeline safety and the transport of hazardous materials.
+  details:
+    what_to_use_it_for: Pipeline mileage and hazardous materials rules.
+  sources:
+  - ecfr-49
+  related:
+  - RELATED_TO mode:pipeline
+  - RELATED_TO mode:highway-motor-carrier
+  - RELATED_TO mode:freight-rail
+  last_verified: '2026-12-23'
+- slug: fhwa
+  name: Federal Highway Administration
+  category: Federal agency
+  org_type: Federal agency
+  hq_country: United States
+  website: https://highways.dot.gov
+  summary: Supports state and local agencies in building and maintaining highways.
+  details:
+    what_to_use_it_for: Freight model, road miles and travel data.
+  sources:
+  - faf5
+  - bts-mts
+  related:
+  - RELATED_TO mode:highway-motor-carrier
+  last_verified: '2026-12-23'
+- slug: bts
+  name: Bureau of Transportation Statistics
+  category: Federal agency
+  org_type: Federal agency
+  hq_country: United States
+  website: https://www.bts.gov
+  summary: The federal statistical agency for transportation.
+  details:
+    what_to_use_it_for: Monthly series, economic trends and freight data.
+  sources:
+  - bts-mts
+  - bts-tet
+  related: []
+  last_verified: '2026-12-23'
+- slug: ntsb
+  name: National Transportation Safety Board
+  category: Independent agency
+  org_type: Independent agency
+  hq_country: United States
+  website: https://www.ntsb.gov
+  summary: Investigates transport accidents and makes safety recommendations. It does not regulate.
+  details:
+    what_to_use_it_for: Accident reports.
+  sources:
+  - ntsb-dca24mm031
+  - ntsb-rrd23mr005
+  related:
+  - RELATED_TO mode:aviation
+  - RELATED_TO mode:highway-motor-carrier
+  - RELATED_TO mode:maritime
+  - RELATED_TO mode:freight-rail
+  - RELATED_TO mode:pipeline
+  last_verified: '2026-12-23'
+- slug: surface-transportation-board
+  name: Surface Transportation Board
+  category: Independent agency
+  org_type: Independent agency
+  hq_country: United States
+  website: https://www.stb.gov
+  summary: Oversees rail rates, service and mergers.
+  details:
+    what_to_use_it_for: Railroad economic and service data.
+  sources:
+  - stb
+  - stb-economic
+  related:
+  - RELATED_TO mode:freight-rail
+  last_verified: '2026-12-23'
+- slug: fmc
+  name: Federal Maritime Commission
+  category: Independent agency
+  org_type: Independent agency
+  hq_country: United States
+  website: https://www.fmc.gov
+  summary: Regulates ocean shipping to and from the United States for the benefit of shippers and consumers.
+  details:
+    what_to_use_it_for: Ocean shipping rules and complaints.
+  sources:
+  - ecfr-46
+  related:
+  - RELATED_TO mode:maritime
+  last_verified: '2026-12-23'
+- slug: ferc
+  name: Federal Energy Regulatory Commission
+  category: Independent agency
+  org_type: Independent agency
+  hq_country: United States
+  website: https://www.ferc.gov
+  summary: Regulates interstate gas and oil pipeline rates.
+  details:
+    what_to_use_it_for: Pipeline tariffs.
+  sources:
+  - applied-insight-editorial
+  related:
+  - RELATED_TO mode:pipeline
+  last_verified: '2026-12-23'
+- slug: usps
+  name: U.S. Postal Service
+  category: Independent agency
+  org_type: Independent agency
+  hq_country: United States
+  website: https://www.usps.com
+  summary: Delivers mail to addresses across the country.
+  details:
+    what_to_use_it_for: Mail standards and Postal Facts.
+  sources:
+  - usps-facts
+  - usps-dmm
+  related:
+  - RELATED_TO mode:postal-shipping
+  last_verified: '2026-12-23'
+- slug: prc
+  name: Postal Regulatory Commission
+  category: Independent agency
+  org_type: Independent agency
+  hq_country: United States
+  website: https://www.prc.gov
+  summary: Reviews Postal Service prices and service.
+  details:
+    what_to_use_it_for: Yearly compliance reviews and advisory opinions.
+  sources:
+  - prc-about
+  - prc-press
+  related:
+  - RELATED_TO mode:postal-shipping
+  last_verified: '2026-12-23'
+- slug: census
+  name: U.S. Census Bureau
+  category: Federal agency
+  org_type: Federal agency
+  hq_country: United States
+  website: https://www.census.gov
+  summary: Collects data on trade, commuting, vehicles and freight.
+  details:
+    what_to_use_it_for: Commodity Flow Survey and trade data.
+  sources:
+  - census-cfs
+  - census-trade
+  related: []
+  last_verified: '2026-12-23'
+- slug: bls
+  name: Bureau of Labor Statistics
+  category: Federal agency
+  org_type: Federal agency
+  hq_country: United States
+  website: https://www.bls.gov
+  summary: Collects data on jobs, pay and prices.
+  details:
+    what_to_use_it_for: Jobs and pay by industry and occupation.
+  sources:
+  - bls-qcew
+  - bls-api
+  related: []
+  last_verified: '2026-12-23'
+- slug: epa
+  name: Environmental Protection Agency
+  category: Federal agency
+  org_type: Federal agency
+  hq_country: United States
+  website: https://www.epa.gov
+  summary: Sets vehicle and engine emission standards and tracks emissions.
+  details:
+    what_to_use_it_for: Transport emissions and SmartWay.
+  sources:
+  - epa-transport-ghg
+  - epa-smartway
+  related: []
+  last_verified: '2026-12-23'
+- slug: access-board
+  name: U.S. Access Board
+  category: Independent agency
+  org_type: Independent agency
+  hq_country: United States
+  website: https://www.access-board.gov
+  summary: Writes accessibility guidelines for buildings, vehicles and streets.
+  details:
+    what_to_use_it_for: Vehicle and street accessibility guidelines.
+  sources:
+  - access-board-vehicles
+  - access-board-prowag
+  related:
+  - RELATED_TO mode:mass-transit-passenger-rail
+  last_verified: '2026-12-23'
+- slug: imo
+  name: International Maritime Organization
+  category: International body
+  org_type: International body
+  hq_country: United Kingdom
+  website: https://www.imo.org
+  summary: The United Nations agency for the safety and security of shipping.
+  details:
+    what_to_use_it_for: Container weight and safety rules.
+  sources:
+  - imo-containers
+  - imo-vgm
+  related:
+  - RELATED_TO mode:maritime
+  last_verified: '2026-12-23'
+- slug: bic-org
+  name: Bureau International des Containers
+  category: International body
+  org_type: International body
+  hq_country: France
+  website: https://www.bic-code.org
+  summary: Registers the owner codes painted on shipping containers.
+  details:
+    what_to_use_it_for: Container codes and size basics.
+  sources:
+  - bic
+  related:
+  - RELATED_TO mode:maritime
+  - RELATED_TO mode:freight-rail
+  - RELATED_TO mode:highway-motor-carrier
+  last_verified: '2026-12-23'

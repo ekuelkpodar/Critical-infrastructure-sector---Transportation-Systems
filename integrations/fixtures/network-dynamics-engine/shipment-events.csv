@@ -1,0 +1,12 @@
+time,event,role,loaded_miles,deliveries_counted
+1,order,shipper,0,0
+2,booking,broker,0,0
+3,truck_leg_done,carrier,40,0
+4,transfer_to_rail,carrier,40,0
+5,rail_leg_done,carrier,640,0
+6,transfer_to_truck,carrier,640,0
+7,truck_leg_done,carrier,700,0
+8,receipt,receiving_clerk,700,1
+9,duplicate_receipt,receiving_clerk,700,1
+10,invoice,carrier,700,1
+11,totals_reviewed,billing_reviewer,700,1

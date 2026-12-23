@@ -1,0 +1,215 @@
+table: industry_categories
+items:
+- slug: carriers
+  name: Carriers and operators
+  category: Transportation ecosystem
+  summary: Businesses and agencies that move goods or people.
+  crosswalk:
+  - system: NAICS2022
+    code: 481-487
+    title: Air, rail, water, truck, transit, pipeline and sightseeing transportation
+    note: Core of the sector
+  details:
+    role: They run the trucks, trains, ships, aircraft, buses and pipelines.
+    examples:
+    - Airlines
+    - Railroads
+    - Trucking firms
+    - Transit agencies
+    how_it_relates_to_the_sector: Counted in NAICS 48.
+  sources:
+  - census-naics
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: freight-arrangement
+  name: Brokers and forwarders
+  category: Transportation ecosystem
+  summary: Businesses that arrange transport without owning most of the vehicles.
+  crosswalk:
+  - system: NAICS2022
+    code: '4885'
+    title: Freight transportation arrangement
+    note: Included in NAICS 488
+  details:
+    role: They match freight with carriers and manage paperwork.
+    examples:
+    - Freight brokers
+    - Freight forwarders
+    - Customs brokers
+    how_it_relates_to_the_sector: Counted in NAICS 48, but their revenue includes money passed on to carriers.
+  sources:
+  - census-naics
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: support-services
+  name: Terminals and support services
+  category: Transportation ecosystem
+  summary: Businesses that keep ports, airports, roads and rail yards working.
+  crosswalk:
+  - system: NAICS2022
+    code: '488'
+    title: Support activities for transportation
+    note: Includes 4885
+  details:
+    role: They load, tow, inspect, repair and manage terminals.
+    examples:
+    - Marine cargo handling
+    - Airport operations
+    - Towing
+    how_it_relates_to_the_sector: Counted in NAICS 48.
+  sources:
+  - census-naics
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: postal-and-couriers
+  name: Postal, courier and local delivery
+  category: Transportation ecosystem
+  summary: Organizations that deliver letters and parcels.
+  crosswalk:
+  - system: NAICS2022
+    code: '491'
+    title: Postal Service
+    note: Mostly outside private-employer counts
+  - system: NAICS2022
+    code: '492'
+    title: Couriers and messengers
+    note: ''
+  details:
+    role: They run the last mile to homes and businesses.
+    examples:
+    - U.S. Postal Service
+    - Parcel carriers
+    - Local couriers
+    how_it_relates_to_the_sector: Counted in NAICS 49.
+  sources:
+  - census-naics
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: warehousing
+  name: Warehousing and storage
+  category: Transportation ecosystem
+  summary: Businesses that store goods for others.
+  crosswalk:
+  - system: NAICS2022
+    code: '493'
+    title: Warehousing and storage
+    note: ''
+  details:
+    role: They receive, store, pick and ship.
+    examples:
+    - General warehouses
+    - Cold storage
+    how_it_relates_to_the_sector: Counted in NAICS 49. Many are linked to logistics but do not move goods between places.
+  sources:
+  - census-naics
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: vehicle-and-equipment-makers
+  name: Vehicle and equipment makers
+  category: Transportation ecosystem
+  summary: Manufacturers of vehicles, vessels, aircraft and rail cars.
+  crosswalk:
+  - system: NAICS2022
+    code: '336'
+    title: Transportation equipment manufacturing
+    note: Classified as manufacturing
+  details:
+    role: They supply new vehicles and parts.
+    examples:
+    - Truck makers
+    - Shipyards
+    - Aircraft makers
+    how_it_relates_to_the_sector: Outside NAICS 48-49. Do not add their jobs to the sector total.
+  sources:
+  - census-naics
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: infrastructure-builders
+  name: Road, bridge and rail builders
+  category: Transportation ecosystem
+  summary: Construction and engineering firms.
+  crosswalk:
+  - system: NAICS2022
+    code: '2373'
+    title: Highway, street and bridge construction
+    note: Classified as construction
+  details:
+    role: They build and repair the network.
+    examples:
+    - Highway contractors
+    - Engineering firms
+    how_it_relates_to_the_sector: Outside NAICS 48-49.
+  sources:
+  - census-naics
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: logistics-software
+  name: Logistics and mobility software
+  category: Transportation ecosystem
+  summary: Firms that make planning, tracking and payment tools.
+  crosswalk:
+  - system: NAICS2022
+    code: '5132'
+    title: Software publishers
+    note: Classified as information
+  details:
+    role: They supply software that many carriers and agencies depend on.
+    examples:
+    - Dispatch software
+    - Fare systems
+    - Load boards
+    how_it_relates_to_the_sector: Outside NAICS 48-49. They matter for supplier assurance.
+  sources:
+  - census-naics
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: finance-and-insurance
+  name: Finance and insurance services
+  category: Transportation ecosystem
+  summary: Banks, insurers and factoring firms that serve carriers.
+  crosswalk:
+  - system: NAICS2022
+    code: '52'
+    title: Finance and insurance
+    note: Only a small part serves transportation
+  details:
+    role: They cover risk and speed up payment.
+    examples:
+    - Cargo insurance
+    - Freight factoring
+    - Fuel cards
+    how_it_relates_to_the_sector: Outside NAICS 48-49.
+  sources:
+  - census-naics
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'
+- slug: public-owners-and-regulators
+  name: Public owners and regulators
+  category: Transportation ecosystem
+  summary: Governments that own roads, ports and transit, or set the rules.
+  crosswalk:
+  - system: NAICS2022
+    code: '926'
+    title: Administration of economic programs
+    note: Classified as public administration
+  details:
+    role: They fund, build, operate and oversee.
+    examples:
+    - State transportation departments
+    - Port authorities
+    - Federal agencies
+    how_it_relates_to_the_sector: Mostly outside private-employer counts.
+  sources:
+  - census-naics
+  - applied-insight-editorial
+  related: []
+  last_verified: '2026-12-23'

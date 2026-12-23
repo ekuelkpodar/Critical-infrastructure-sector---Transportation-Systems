@@ -1,0 +1,281 @@
+table: transport_concepts
+items:
+- slug: order
+  name: Order
+  category: Freight documents
+  summary: A customer's request for goods or service.
+  details:
+    what_it_means: It says what someone wants. Nothing has moved yet.
+    how_it_is_counted: Once per request. One order can become several shipments.
+  sources:
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - PRECEDES concept:shipment
+  last_verified: '2026-12-23'
+- slug: shipment
+  name: Shipment
+  category: Freight documents
+  summary: Goods sent from one shipper to one receiver under one set of papers.
+  details:
+    what_it_means: The thing being moved. It keeps its identity from pickup to delivery.
+    how_it_is_counted: Once, however many vehicles carry it.
+  sources:
+  - census-cfs
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - CONTAINS_LEG concept:leg
+  - PRECEDES concept:proof-of-delivery
+  - MEASURED_BY metric:freight-tons
+  last_verified: '2026-12-23'
+- slug: handling-unit
+  name: Handling unit
+  category: Freight documents
+  summary: A pallet, crate, drum or box that is moved as one piece.
+  details:
+    what_it_means: It is how the shipment is packed.
+    how_it_is_counted: By piece. The same units are recounted at each handoff to check that none are missing.
+  sources:
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - RELATED_TO concept:shipment
+  last_verified: '2026-12-23'
+- slug: leg
+  name: Leg
+  category: Movement
+  summary: One part of a trip by one vehicle.
+  details:
+    what_it_means: 'It is where activity happens: miles, hours, fuel and ton-miles.'
+    how_it_is_counted: Add miles and ton-miles across legs. Never add the cargo weight across legs.
+  sources:
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - CARRIED_BY_MODE mode:highway-motor-carrier
+  - CARRIED_BY_MODE mode:freight-rail
+  - TRANSFERS_TO concept:leg-handoff
+  - MEASURED_BY metric:freight-ton-miles
+  last_verified: '2026-12-23'
+- slug: leg-handoff
+  name: Handoff between legs
+  category: Movement
+  summary: The moment when goods pass from one carrier or vehicle to the next.
+  details:
+    what_it_means: Responsibility changes hands, so both sides check the count and condition.
+    how_it_is_counted: Three legs have two handoffs.
+  sources:
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - RELATED_TO control:handoff-record
+  last_verified: '2026-12-23'
+- slug: bill-of-lading
+  name: Bill of lading
+  category: Freight documents
+  summary: The document that lists the goods and records that the carrier received them.
+  details:
+    what_it_means: It is a receipt, and it sets out the terms of carriage.
+    how_it_is_counted: One per shipment. A correction gets a new version and the old one is kept.
+  sources:
+  - ecfr-49
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - RELATED_TO concept:shipment
+  - GUIDED_BY regulation:bills-of-lading
+  last_verified: '2026-12-23'
+- slug: proof-of-delivery
+  name: Proof of delivery
+  category: Freight documents
+  summary: A record that the goods arrived, when, and who accepted them.
+  details:
+    what_it_means: It allows billing to start.
+    how_it_is_counted: Once per shipment. A repeated message about the same delivery adds nothing.
+  sources:
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - PRECEDES concept:invoice
+  - RELATED_TO control:duplicate-check
+  last_verified: '2026-12-23'
+- slug: invoice
+  name: Invoice
+  category: Freight documents
+  summary: A request for payment.
+  details:
+    what_it_means: It states what is owed. It does not prove that anything was delivered.
+    how_it_is_counted: Once per charge. It must match the order and the receipt.
+  sources:
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - PRECEDES concept:reconciliation
+  last_verified: '2026-12-23'
+- slug: reconciliation
+  name: Reconciliation
+  category: Freight documents
+  summary: Comparing the order, receipt and invoice, and explaining any difference.
+  details:
+    what_it_means: Both versions are kept. A person who did not create either record decides.
+    how_it_is_counted: Matched, or under review. Never matched because someone assumed so.
+  sources:
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - PRECEDES concept:settlement
+  - PERFORMED_BY concept:billing-reviewer-role
+  last_verified: '2026-12-23'
+- slug: settlement
+  name: Settlement
+  category: Freight documents
+  summary: Payment to the carrier or driver once the records agree.
+  details:
+    what_it_means: It ends the paperwork for the load.
+    how_it_is_counted: Once per load.
+  sources:
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - RELATED_TO concept:invoice
+  last_verified: '2026-12-23'
+- slug: empty-miles
+  name: Empty miles
+  category: Movement
+  summary: Miles driven without a paying load.
+  details:
+    what_it_means: They cost money and earn none directly.
+    how_it_is_counted: Add them to loaded miles to get total miles.
+  sources:
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - MEASURED_BY simulation:empty-mile-economics
+  last_verified: '2026-12-23'
+- slug: shipper-role
+  name: Shipper
+  category: Roles
+  summary: The business that has goods to send.
+  details:
+    what_it_means: It describes the goods accurately and has them ready.
+    how_it_is_counted: Not a carrier, even if it has its own trucks for other loads.
+  sources:
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - RELATED_TO concept:order
+  last_verified: '2026-12-23'
+- slug: broker-role
+  name: Broker
+  category: Roles
+  summary: A business that arranges a carrier for payment.
+  details:
+    what_it_means: It keeps a record of each transaction. It does not carry the goods.
+    how_it_is_counted: One load can involve one broker, several or none.
+  sources:
+  - ecfr-49
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - GUIDED_BY regulation:property-brokers
+  last_verified: '2026-12-23'
+- slug: carrier-role
+  name: Carrier
+  category: Roles
+  summary: The business responsible for moving the goods.
+  details:
+    what_it_means: Its name is on the bill of lading.
+    how_it_is_counted: A trip with three legs can have one, two or three carriers.
+  sources:
+  - usc-49-13102
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - PRECEDES concept:proof-of-delivery
+  last_verified: '2026-12-23'
+- slug: dispatcher-role
+  name: Dispatcher
+  category: Roles
+  summary: The person who plans loads, drivers and times.
+  details:
+    what_it_means: The job is done by phone, message and schedule. It includes checking a driver's remaining hours.
+    how_it_is_counted: A dispatcher works for a carrier or as its agent. Arranging freight for payment on behalf of others can require broker registration.
+  sources:
+  - onet-dispatchers
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - RELATED_TO concept:leg
+  - GUIDED_BY regulation:property-brokers
+  last_verified: '2026-12-23'
+- slug: receiving-clerk-role
+  name: Receiving clerk
+  category: Roles
+  summary: The person who checks and signs for goods on arrival.
+  details:
+    what_it_means: Writes down shortages or damage before signing.
+    how_it_is_counted: One signature per delivery.
+  sources:
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - RELATED_TO concept:proof-of-delivery
+  last_verified: '2026-12-23'
+- slug: billing-reviewer-role
+  name: Billing reviewer
+  category: Roles
+  summary: The person who compares records before money moves.
+  details:
+    what_it_means: Should not be the person who created the invoice.
+    how_it_is_counted: Reviews each mismatch once and writes down the reason.
+  sources:
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - RELATED_TO control:segregation-of-duties
+  last_verified: '2026-12-23'
+- slug: journey
+  name: Journey
+  category: Passenger counts
+  summary: One person's whole trip from start to finish.
+  details:
+    what_it_means: It is what the traveler cares about.
+    how_it_is_counted: Once per person per trip, however many vehicles are used.
+  sources:
+  - fta-ntd-annual
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - CONTAINS_LEG concept:unlinked-trip
+  - RELATED_TO concept:transfer
+  last_verified: '2026-12-23'
+- slug: unlinked-trip
+  name: Unlinked trip (boarding)
+  category: Passenger counts
+  summary: One person getting on one transit vehicle.
+  details:
+    what_it_means: It is what the agency can count at the door.
+    how_it_is_counted: Every boarding counts, including transfers.
+  sources:
+  - fta-ntd-annual
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - MEASURED_BY metric:transit-boardings
+  - CARRIED_BY_MODE mode:mass-transit-passenger-rail
+  last_verified: '2026-12-23'
+- slug: transfer
+  name: Transfer
+  category: Passenger counts
+  summary: Changing from one vehicle to another during a journey.
+  details:
+    what_it_means: It adds a boarding but does not add a journey.
+    how_it_is_counted: Boardings minus one, for each journey.
+  sources:
+  - fta-ntd-annual
+  - applied-insight-synthetic
+  - applied-insight-editorial
+  related:
+  - RELATED_TO concept:unlinked-trip
+  last_verified: '2026-12-23'

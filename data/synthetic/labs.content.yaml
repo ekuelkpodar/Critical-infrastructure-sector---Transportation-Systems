@@ -1,0 +1,85 @@
+table: simulation_models
+items:
+- slug: intermodal-accounting
+  name: Intermodal accounting
+  category: Freight
+  summary: Change the rail miles and see what changes and what stays the same.
+  details:
+    question: If the rail leg grows by 10 miles, what happens to the tons and the ton-miles?
+    assumptions:
+    - The cargo weight is fixed.
+    - Every leg is fully loaded.
+    - Distances are made up.
+    invariants:
+    - The cargo is counted once
+    - Ton-miles equal tons times miles for each leg
+    - Leg totals add up to the overall total
+    limits: Fictional numbers. The result says nothing about a real carrier, agency, route or place.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - MEASURED_BY metric:freight-ton-miles
+  - RELATED_TO concept:leg
+  last_verified: '2026-12-23'
+- slug: empty-mile-economics
+  name: Empty-mile economics
+  category: Dispatch
+  summary: Compare two loads and see how empty miles change what is left.
+  details:
+    question: Can a load that pays less leave more?
+    assumptions:
+    - Each mile costs the same, loaded or empty.
+    - Fixed cost is shared equally between loads.
+    - No tax, toll or waiting time is included.
+    invariants:
+    - Total miles equal loaded plus empty miles
+    - A fuel surcharge that is already included is never added again
+    - Contribution minus fixed cost equals surplus
+    limits: Fictional numbers. The result says nothing about a real carrier, agency, route or place.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - RELATED_TO concept:empty-miles
+  last_verified: '2026-12-23'
+- slug: paperwork-continuity
+  name: Paperwork continuity
+  category: Continuity
+  summary: See how a records outage builds a backlog and how long it takes to clear.
+  details:
+    question: How long does a four-day slowdown last after the system is back?
+    assumptions:
+    - The same number of receipts arrives each day.
+    - The oldest are processed first.
+    - Deferred receipts stay visible and are never counted as done.
+    invariants:
+    - Start plus arrivals minus completed equals what is left
+    - Deferred items stay in the total
+    - The backlog is never negative
+    limits: Fictional numbers. The result says nothing about a real carrier, agency, route or place.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - RELATED_TO control:backlog-plan
+  - RELATED_TO control:manual-intake-procedure
+  last_verified: '2026-12-23'
+- slug: passenger-counting
+  name: Passenger counting
+  category: Passengers
+  summary: Change the number of travelers and transfers and compare four counts.
+  details:
+    question: Do eight boardings mean eight people?
+    assumptions:
+    - Everyone makes the same journey.
+    - A journey has one or more legs.
+    - Distances are made up.
+    invariants:
+    - Journeys equal travelers
+    - Boardings equal travelers times legs
+    - Passenger-miles equal travelers times distance
+    limits: Fictional numbers. The result says nothing about a real carrier, agency, route or place.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - RELATED_TO concept:unlinked-trip
+  - MEASURED_BY metric:transit-boardings
+  last_verified: '2026-12-23'
